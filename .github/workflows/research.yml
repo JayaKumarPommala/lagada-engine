@@ -1,4 +1,4 @@
-name: Lagadha validation and build
+name: Lagadha validation and Pages deployment
 on:
   push:
     branches: [research/lagadha-engine-v1]
@@ -20,3 +20,26 @@ jobs:
         with:
           name: lagadha-research-site
           path: public/
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/research/lagadha-engine-v1'
+        with:
+          path: public/
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/research/lagadha-engine-v1'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Deploy static atlas
+        id: deployment
+        uses: actions/deploy-pages@v4
