@@ -21,6 +21,14 @@ jobs:
           python-version: '3.12'
       - name: Build and validate research data
         run: python scripts/build.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build React and Vite frontend
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+          python scripts/finalize_frontend.py
       - name: Check published hashes and local links
         run: python scripts/validate_site.py
       - name: Independently check modern physical reference

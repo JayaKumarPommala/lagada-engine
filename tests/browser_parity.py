@@ -2,7 +2,7 @@
 import csv,json,sys,subprocess,time,logging
 from fractions import Fraction as F
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright,expect
 root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/'src'))
 import lagadha
@@ -28,12 +28,25 @@ try:
         page.on('response',lambda r:failed_requests.append(r.status) if r.url.startswith('http://127.0.0.1:8765/') and r.status>=400 else None)
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.goto('http://127.0.0.1:8765/docs/')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('main > section:visible').count()==1
         assert page.locator('#overview').is_visible()
         page.locator('#atlas-nav a[data-section="wheel"]').click()
-        assert page.locator('#wheel').is_visible()
+        expect(page.locator('#wheel')).to_be_visible()
         assert page.locator('#overview').is_hidden()
-        assert page.locator('#atlas-nav a[data-section="wheel"]').get_attribute('aria-current')=='page'
+        expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_have_attribute('aria-current','page')
+        # React expand/collapse and menu search.
+        page.get_by_role('button',name='Collapse all',exact=True).click()
+        expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_be_hidden()
+        page.get_by_role('button',name='Expand all',exact=True).click()
+        expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_be_visible()
+        page.locator('#nav-search').fill('Apollo')
+        expect(page.locator('#atlas-nav a[href="#apollo-bidirectional"]')).to_be_visible()
+        page.locator('#nav-search').fill('')
+        page.locator('#sidebar-width-toggle').click()
+        expect(page.locator('#atlas-nav')).to_be_hidden()
+        page.locator('#sidebar-width-toggle').click()
+        expect(page.locator('#atlas-nav')).to_be_visible()
         # Exercise the actual UI update callback for every day, then compare rendered table cells.
         actual=page.evaluate("""() => {const result=[]; for(let d=0;d<7320;d++){const x=document.getElementById('day');x.value=String(d);x.dispatchEvent(new Event('input'));result.push([...document.querySelectorAll('#state tr td')].map(e=>e.textContent));}return result}""")
         for d,(a,e) in enumerate(zip(actual,expected)):
@@ -78,13 +91,13 @@ try:
             assert page.locator('#quarter-table').evaluate("(e)=>e.parentElement.scrollWidth>=e.scrollWidth")
         # Verify mobile menu, selected content, deep links, and browser history.
         assert page.locator('#menu-toggle').is_visible()
-        assert page.locator('#atlas-nav').is_hidden()
+        expect(page.locator('#atlas-nav')).to_be_hidden()
         page.locator('#menu-toggle').click()
-        assert page.locator('#atlas-nav').is_visible()
+        expect(page.locator('#atlas-nav')).to_be_visible()
         page.locator('#atlas-nav a[data-section="observations"]').click()
-        assert page.locator('#observations').is_visible()
+        expect(page.locator('#observations')).to_be_visible()
         assert page.locator('#atlas-nav').is_hidden()
-        assert page.locator('#menu-toggle').get_attribute('aria-expanded')=='false'
+        expect(page.locator('#menu-toggle')).to_have_attribute('aria-expanded','false')
         page.set_viewport_size({'width':1440,'height':900})
         # R34 external evidence worksheet uses the same outcome as the Python predicate.
         page.locator('#obs-sun').fill('2025-01-29T07:11:00+05:30')
@@ -110,24 +123,40 @@ try:
         # Every menu item must resolve to exactly one visible panel.
         for section in page.locator('#atlas-nav [data-section]').evaluate_all('(es)=>es.map(e=>e.dataset.section)'):
             page.locator(f'#atlas-nav a[data-section="{section}"]').click()
-            assert page.locator(f'#{section}').is_visible(),section
+            expect(page.locator(f'#{section}')).to_be_visible()
             assert page.locator('main > section:visible').count()==1,section
         page.goto('http://127.0.0.1:8765/docs/#capability-boundary')
-        assert page.locator('#world-use-cases').is_visible()
-        assert page.locator('#atlas-nav a[data-section="world-use-cases"]').get_attribute('aria-current')=='page'
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+        expect(page.locator('#world-use-cases')).to_be_visible()
+        expect(page.locator('#atlas-nav a[data-section="world-use-cases"]')).to_have_attribute('aria-current','page')
         page.locator('#atlas-nav a[data-section="core"]').click()
         page.go_back()
-        assert page.locator('#world-use-cases').is_visible()
+        expect(page.locator('#world-use-cases')).to_be_visible()
         page.goto('http://127.0.0.1:8765/docs/corpus.html')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+        assert page.locator('.translation-text').count()==81
+        page.get_by_role('button',name='संस्कृतम्',exact=True).click()
+        expect(page.locator('#R1 .translation-column')).to_be_hidden()
+        page.get_by_role('button',name='English',exact=True).click()
+        expect(page.locator('#R1 .sanskrit-column')).to_be_hidden()
+        page.get_by_role('button',name='Parallel',exact=True).click()
+        expect(page.locator('#R1 .sanskrit-column')).to_be_visible()
+        page.locator('#reader-recension').select_option('Y')
+        expect(page.locator('#reader-count')).to_have_text('45 / 81 verses')
+        page.locator('#reader-recension').select_option('all')
+        page.locator('#reader-jump').select_option('Y14')
+        expect(page).to_have_url('http://127.0.0.1:8765/docs/corpus.html#Y14')
         wanted=[f'R{i}' for i in range(1,37)]+[f'Y{i}' for i in range(1,5)]+['Y4-0']+[f'Y{i}' for i in range(5,43)]+['Y42-0','Y43']
         assert page.locator('[data-verse]').evaluate_all("(es)=>es.map(e=>e.dataset.verse)")==wanted
-        assert page.locator('#corpus-nav').is_visible()
+        expect(page.locator('#corpus-nav')).to_be_visible()
         page.set_viewport_size({'width':390,'height':844})
-        assert page.locator('#corpus-nav').is_hidden()
+        expect(page.locator('#corpus-nav')).to_be_hidden()
         page.locator('#corpus-toggle').click()
         page.locator('#corpus-nav a[href="#yajus"]').click()
         assert page.locator('#corpus-nav').is_hidden()
-        assert page.locator('#Y1').is_visible()
+        expect(page.locator('#Y1')).to_be_visible()
+        assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
+        emit(log,logging.INFO,'browser.react_ui.passed',translations=81)
         assert not errors,errors
         assert not failed_requests,failed_requests
         emit(log,logging.INFO,'browser.validation.passed',runtime_errors=len(errors),failed_http_responses=len(failed_requests))
