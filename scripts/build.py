@@ -22,7 +22,10 @@ if out.exists(): shutil.rmtree(out)
 out.mkdir()
 for name in ['docs','data','src','research','tests']:
     shutil.copytree(root/name,out/name,ignore=shutil.ignore_patterns('__pycache__'))
-shutil.copy2(root/'README.md',out/'README.md')
+shutil.copytree(root/'data',out/'docs'/'data',dirs_exist_ok=True)
+# Publish research content only; omit implementation files from the public artifact.
+for name in ['src','tests','research']:
+    shutil.rmtree(out/name,ignore_errors=True)
 (out/'index.html').write_text('<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=docs/"><a href="docs/">Open research atlas</a>')
 manifest={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.rglob('*')) if p.is_file()}
 (out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

@@ -1,0 +1,18 @@
+{
+  "units_days": {
+    "tithi": "61/62",
+    "half_tithi": "61/124",
+    "half_civil_day": "1/2",
+    "parvan": "915/62",
+    "synodic_month": "915/31",
+    "solar_month": "61/2",
+    "rtu": "61",
+    "ayana": "183",
+    "year": "366",
+    "moon_nak": "610/603",
+    "yuga": "1830"
+  },
+  "year_tithis": 372,
+  "yuga_tithis": 1860,
+  "four_yuga_status": "experimental window"
+}
