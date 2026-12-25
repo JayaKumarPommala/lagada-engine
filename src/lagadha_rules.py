@@ -200,3 +200,29 @@ def lunar_season_state(d):
     return {'elapsed_lunar_ayanas':a,'elapsed_lunar_rtus':s,
             'lunar_ayana':('northward' if a%2==0 else 'southward'),
             'lunar_rtu_index':s%6+1}
+
+def rtusesa_half_tithi(P):
+    """R23/Y41, Sastry p65. Accumulation, NOT insertion of extra civil time."""
+    q,j=divmod(P,4)
+    return {'elapsed_parvans':P,'raw_half_tithi_accumulation':F(P,2),
+            'nominal_four_parvan_blocks':q,'block_deficit_tithis':2*q,
+            'remaining_parvans':j,'season_remaining_tithis':(-15*P)%62,
+            'civil_time_inserted':0}
+
+def parvan_entry_audit(P):
+    """Compare source sufficient conditions, commentary inference, and exact boundaries."""
+    d=event('parvan',P); b=bhamsa(P)[1]; start=bhadanakala(P)['exact_start']
+    threshold=UNITS['tithi']*124/UNITS['lunar_nak']
+    return {'P':P,'elapsed_nak_parts':b,'exact_threshold_parts':threshold,
+            'ending_tithi_start':d-UNITS['tithi'],'parvan_end':d,
+            'nak_entry':start,'entry_in_ending_tithi':d-UNITS['tithi']<=start<d,
+            'entry_previous_civil_day':floor(start)<floor(d),
+            'commentary_converse_claim':b>62,
+            'converse_disagrees':b>62 and d-UNITS['tithi']<=start<d}
+
+def daylight_example_audit(P):
+    """Compare exact conversion with the printed integer-day example at P=54."""
+    d=event('parvan',P)
+    x=min(d%366,366-d%366)
+    return {'P':P,'seasonal_day_argument':x,'exact_daylight_muhurta':daylight(d),
+            'integer_day_argument':floor(x),'integer_daylight_muhurta':12+F(2*floor(x),61)}

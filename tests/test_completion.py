@@ -49,3 +49,15 @@ class CompletionTests(unittest.TestCase):
         self.assertEqual(r.tithi_nak(36,10)['mnemonic'],'Jyeshtha')
         self.assertEqual(r.tithi_nak(36,10)['exact'],'Anuradha')
         self.assertEqual(r.tithi_nak(36,10)['exact_amsa'],114)
+
+    def test_textual_audit(self):
+        x=r.parvan_entry_audit(93)
+        self.assertEqual(x['exact_threshold_parts'],F(603,5))
+        self.assertEqual(x['nak_entry'],1371+F(447,603))
+        self.assertTrue(x['entry_previous_civil_day'])
+        self.assertTrue(x['entry_in_ending_tithi'])
+        self.assertTrue(x['converse_disagrees'])
+        self.assertEqual(r.rtusesa_half_tithi(124)['raw_half_tithi_accumulation'],62)
+        self.assertEqual(r.rtusesa_half_tithi(93)['season_remaining_tithis'],31)
+        self.assertEqual(r.daylight_example_audit(54)['seasonal_day_argument'],F(2013,31))
+        self.assertEqual(r.daylight_example_audit(54)['exact_daylight_muhurta'],F(438,31))

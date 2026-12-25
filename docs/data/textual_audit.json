@@ -1,0 +1,94 @@
+{
+  "edition": "Sastry–Sarma 1985, printed pages; digital witnesses for comparison",
+  "status": "selected lexical and rule audit; not full grammatical collation",
+  "records": [
+    {
+      "verse": "R15/Y17",
+      "page": "56–57",
+      "term": "pūrvārdhe",
+      "grammar": "locative singular: in the first half",
+      "interpretation": "First-half criterion is sufficient; previous-day criterion depends on emended wording. Neither gives an exact converse.",
+      "validation": "At P93, nakṣatra entry is previous civil day but within ending tithi; threshold 603/5 sector-parts."
+    },
+    {
+      "verse": "R23/Y41",
+      "page": "65–66",
+      "term": "ṛtuśeṣa",
+      "grammar": "ṛtu + śeṣa, remainder of a season",
+      "interpretation": "Sastry reads half-tithi accumulation per parvan. This is a seasonal remainder computation, not an intercalary-day rule.",
+      "validation": "P=92 gives 46 tithis nominal deficit; P=93 leaves 31. All 124 parvans accumulate 62 tithis."
+    },
+    {
+      "verse": "Y14",
+      "page": "52",
+      "term": "pāda",
+      "grammar": "quarter; numerical value 31 in a 124-part system",
+      "interpretation": "Quarter-yuga checkpoints and fractional metrology; wording is difficult and edition is emended.",
+      "validation": "At P31,62,93,124 lunar sector fractions 31,62,93,0 parts."
+    },
+    {
+      "verse": "Y26",
+      "page": "63–64",
+      "term": "navabhiḥ",
+      "grammar": "instrumental plural: by nine",
+      "interpretation": "Division by nine gives elapsed tithis in the solar sector; the final clause involving eleven is uncertain.",
+      "validation": "Complement reconstruction is an exact equivalent, not established original parsing."
+    },
+    {
+      "verse": "R12/Y27",
+      "page": "64–65",
+      "term": "tryaṃśa",
+      "grammar": "third part",
+      "interpretation": "Approximation adds one rotational part per half-year; not one civil day.",
+      "validation": "122 days: exact 124/3 parts, shortcut 41."
+    },
+    {
+      "verse": "R22/Y40",
+      "page": "66",
+      "term": "divasapramāṇa",
+      "grammar": "measure of daylight",
+      "interpretation": "Double seasonal day argument, divide by 61 and add 12. Printed P54 example uses integer 64 days instead of exact 66 tithis.",
+      "validation": "Exact P54 argument 2013/31 days and daylight 438/31 muhūrtas; integer-day lane 860/61."
+    },
+    {
+      "verse": "R34",
+      "page": "66–67",
+      "term": "upavasatha",
+      "grammar": "ritual fasting observance",
+      "interpretation": "Depends on observed moonrise in relation to sunrise. No numeric tolerance is specified.",
+      "validation": "Additional unreckoned day is Sastry's note 4 proposal; not mandatory textual rule."
+    },
+    {
+      "verse": "R18/Y39",
+      "page": "42",
+      "term": "navamāni",
+      "grammar": "ninths",
+      "interpretation": "Sastry adopts R reading instead of Y uttamāni; affects solar transit fraction.",
+      "validation": "13+5/9 civil days, exact."
+    },
+    {
+      "verse": "R17/Y24",
+      "page": "37–39",
+      "term": "nāḍikā",
+      "grammar": "water-clock time unit",
+      "interpretation": "R wording differs from Y relative water volume. Keep Y interpretation separate from physical instrument calibration.",
+      "validation": "One nāḍikā = 201/20 kalās; no SI mass inferred."
+    },
+    {
+      "verse": "Y after 4",
+      "page": "50",
+      "term": "rāśi",
+      "grammar": "zodiacal sign",
+      "interpretation": "Jupiter-sign identification judged interpolation by Sastry; excluded from original computational core.",
+      "validation": "No historical Jupiter-sign calibration."
+    },
+    {
+      "verse": "R29/Y unnumbered",
+      "page": "36",
+      "term": "vyākhyāna",
+      "grammar": "exposition",
+      "interpretation": "GRETIL contains R29 attribution verse; Sastry notes absence in his R witness and discusses variable Y placement/numbering.",
+      "validation": "Witness-dependent numbering; not a computational rule."
+    }
+  ]
+}
