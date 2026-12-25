@@ -4,7 +4,7 @@
   "source_pdf": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol19_3_10_SupplementVedangjyotishaofLagdha.pdf",
   "gretil_source": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_lagadha-RgvedavedAGgajyotiSa.htm",
   "gretil_credit": "Oliver Hellwig, GRETIL, SUB Göttingen, 2020-07-31, CC BY-NC-SA 4.0; line breaks collapsed, numbered records added",
-  "scope": "Ancient Sanskrit only; no modern translation copied. Y and R36 independent working transcriptions from page images, subject to proofreading; brackets partly preserved. R1–35 GRETIL witness, not critical text. Grammar notes are selective, not complete padaccheda or anvaya.",
+  "scope": "All verse text displayed in Devanagari Sanskrit; Ārca GRETIL script conversion retains witness distinctions. Y working transcription not fully proofread. Computational grammar records distinguish resolved, partial, unresolved, and parallel-only analyses. Bracketed Sanskrit is editorial supplementation, not original verse.",
   "counts": {
     "R": 36,
     "Y": 43,
@@ -17,9 +17,9 @@
       "recension": "R",
       "verse": 1,
       "printed_page": 23,
-      "text": "pañcasaṃvatsaramayaṃ yugādhyakṣaṃ prajāpatim / dinartvayanam āsāṅgaṃ praṇamya śirasā śuciḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "पञ्चसंवत्सरमयं युगाध्यक्षं प्रजापतिम् । दिनर्त्वयनम् आसाङ्गं प्रणम्य शिरसा शुचिः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y1",
       "term": "pañcasaṃvatsaramayam",
       "grammar": "Compound: consisting of five years.",
@@ -32,9 +32,9 @@
       "recension": "R",
       "verse": 2,
       "printed_page": 23,
-      "text": "praṇamya śirasā kālam abhivādya sarasvatīm / kālajñānaṃ pravakṣyāmi lagadhasya mahātmanaḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "प्रणम्य शिरसा कालम् अभिवाद्य सरस्वतीम् । कालज्ञानं प्रवक्ष्यामि लगधस्य महात्मनः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": null,
       "term": "kālajñānam",
       "grammar": "Knowledge of time; genitive lagadhasya attributes the lore.",
@@ -47,9 +47,9 @@
       "recension": "R",
       "verse": 3,
       "printed_page": 23,
-      "text": "jyotiṣām ayanaṃ kṛtsnaṃ pravakṣyāmy anupūrvaśaḥ / viprāṇāṃ sammataṃ loke yajñakālārthasiddhaye //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "ज्योतिषाम् अयनं कृत्स्नं प्रवक्ष्याम्य् अनुपूर्वशः । विप्राणां सम्मतं लोके यज्ञकालार्थसिद्धये ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y2",
       "term": "yajñakālārthasiddhaye",
       "grammar": "Dative of purpose: for determining sacrificial time.",
@@ -62,324 +62,492 @@
       "recension": "R",
       "verse": 4,
       "printed_page": 23,
-      "text": "nirekaṃ dvādaśārdhābdaṃ dviguṇaṃ gatasaṃjñikam / ṣaṣṭyā ṣaṣṭyā yutaṃ dvābhyāṃ parvaṇāṃ rāśir ucyate //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "निरेकं द्वादशार्धाब्दं द्विगुणं गतसंज्ञिकम् । षष्ट्या षष्ट्या युतं द्वाभ्यां पर्वणां राशिर् उच्यते ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y13",
       "term": "nirekam; dviguṇam",
       "grammar": "Less one; twice.",
       "interpretation": "Parvarāśi accumulation with two intercalary parvans per 60 ordinary parvans; starting coordinates must be explicit.",
       "rule": "parvarasi",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "निरेकम् | द्वादशार्धाब्दम् | द्विगुणम् | गतसंज्ञिकम् | षष्ट्या | षष्ट्या | युतम् | द्वाभ्याम् | पर्वणाम् | राशिः | उच्यते",
+        "anvaya": "[निरेकादिसंख्यासम्बन्धः याजुषपाठेन तुलनीयः।] षष्ट्या षष्ट्या द्वाभ्यां युतः पर्वणां राशिः उच्यते।",
+        "morphology": "R wording differs from Y13; द्वादशार्धाब्दम् and गतसंज्ञिकम् require witness-specific parsing.",
+        "equation": "See Y13; do not assert identical literal parsing.",
+        "interpretation": "Shared computational interpretation; first half unresolved.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R5",
       "recension": "R",
       "verse": 5,
       "printed_page": 23,
-      "text": "svar ākramete somārkau yadā sākaṃ savāsavau / syāt tadādi yugaṃ māghastapaḥ śuklo 'yanaṃ hy udak //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "स्वर् आक्रमेते सोमार्कौ यदा साकं सवासवौ । स्यात् तदादि युगं माघस्तपः शुक्लो ऽयनं ह्य् उदक् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y6",
       "term": "sākam",
       "grammar": "Together; conjunction of the luminaries.",
       "interpretation": "Epoch at Śraviṣṭhā, winter turning, Māgha bright.",
       "rule": "epoch",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: स्वः? | आक्रमेते | सोमार्कौ | यदा | साकम् | सवासवौ | स्यात् | तदादि | युगम् | माघः | तपः | शुक्लः | अयनम् | हि | उदक्",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): यदा सोमार्कौ साकं सवासवौ आक्रमेते, तदा तदादि युगं स्यात्। (उत्तरार्धस्य पाठः पुनः परीक्षणीयः।)",
+        "morphology": "आक्रमेते — present middle dual; सोमार्कौ nominative dual; साकम् indeclinable; स्यात् optative; वासव refers to Vasus.",
+        "equation": "d=0: conjunction at Śraviṣṭhā; winter turning.",
+        "interpretation": "Parallel Y6: The first word and edited final clause require a witness-specific reading. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R6",
       "recension": "R",
       "verse": 6,
       "printed_page": 23,
-      "text": "prapadyete śraviṣṭhādau sūryācandramasāv udak / sārpārdhe dakṣiṇārkas tu māghaśrāvaṇayoḥ sadā //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "प्रपद्येते श्रविष्ठादौ सूर्याचन्द्रमसाव् उदक् । सार्पार्धे दक्षिणार्कस् तु माघश्रावणयोः सदा ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y7",
       "term": "sārpārdhe",
       "grammar": "Locative: at midpoint of serpent asterism.",
       "interpretation": "Summer turning at Āśleṣā midpoint; ideal opposite point.",
       "rule": "epoch",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: प्रपद्येते | श्रविष्ठादौ | सूर्याचन्द्रमसौ | उदक् | सार्पार्धे | दक्षिणार्कः | तु | माघश्रावणयोः | सदा",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): सूर्याचन्द्रमसौ श्रविष्ठादौ उदक् प्रपद्येते। सार्पार्धे तु अर्कः दक्षिणम् [प्रपद्यते]।",
+        "morphology": "प्रपद्येते — present middle dual; श्रविष्ठादौ and सार्पार्धे locative singular; माघश्रावणयोः locative dual.",
+        "equation": "Sun: 0 sectors at d=0; 13.5 sectors at d=183.",
+        "interpretation": "Parallel Y7: Ideal solstitial asterism points; not modern observed solstice positions. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R7",
       "recension": "R",
       "verse": 7,
       "printed_page": 23,
-      "text": "gharmavṛddhir apāṃ prasthaḥ kṣapāhrāsa udaggatau / dakṣiṇe tau viparyāsaḥ ṣaṇmuhūrtyayanena tu //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "घर्मवृद्धिर् अपां प्रस्थः क्षपाह्रास उदग्गतौ । दक्षिणे तौ विपर्यासः षण्मुहूर्त्ययनेन तु ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y8",
       "term": "gharmavṛddhiḥ",
       "grammar": "Increase of warmth/daylight; kṣapāhrāsaḥ = decrease of night.",
       "interpretation": "Six muhūrtas variation per ayana; water measure as daily increment.",
       "rule": "daylight",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: घर्मवृद्धिः | अपाम् | प्रस्थः | क्षपाह्रासः | उदग्गतौ | दक्षिणे | तौ | विपर्यासः | षण्मुहूर्त्ययनेन | तु",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): उदग्गतौ घर्मवृद्धिः अपां प्रस्थः, क्षपाह्रासः [तावत्]। दक्षिणे तौ विपर्यस्तौ [भवतः]। अयनेन षण्मुहूर्ती [भवति]।",
+        "morphology": "अपाम् genitive plural; उदग्गतौ locative singular; तौ dual; षट् six, मुहूर्त time unit; verbal ellipsis.",
+        "equation": "Δdaylight over ayana=6 muhūrta; daily slope=2/61.",
+        "interpretation": "Parallel Y8: Water-volume wording and compound segmentation vary; bracketed verbs are supplied. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R8",
       "recension": "R",
       "verse": 8,
       "printed_page": 24,
-      "text": "dviguṇaṃ saptamaṃ cāhur ayanādyaṃ trayodaśam / caturthaṃ daśamaṃ ca dviryugmādyaṃ bahule 'py ṛtau //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "द्विगुणं सप्तमं चाहुर् अयनाद्यं त्रयोदशम् । चतुर्थं दशमं च द्विर्युग्माद्यं बहुले ऽप्य् ऋतौ ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y9",
       "term": "prathamam saptamam trayodaśam",
       "grammar": "Ordinal numerals: first, seventh, thirteenth.",
       "interpretation": "Ayana start labels; compare exact 186-tithi steps; later dark-half ordinals.",
       "rule": "special_days",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "द्विगुणम् | सप्तमम् | च | आहुः | अयनाद्यम् | त्रयोदशम् | चतुर्थम् | दशमम् | च | द्विर्युग्माद्यम् | बहुले | अपि | ऋतौ",
+        "anvaya": "[द्विगुणम् इति पाठः प्रथमम् इति पाठेन तुलनीयः।] सप्तमं त्रयोदशं च अयनाद्यम् आहुः।",
+        "morphology": "द्विगुणम् doubled differs from Y प्रथम्/प्रथमम् first; printed apparatus notes variant.",
+        "equation": "Ayana sequence as Y9.",
+        "interpretation": "R variant cannot be silently replaced by Y reading.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R9",
       "recension": "R",
       "verse": 9,
       "printed_page": 24,
-      "text": "vasus tvaṣṭā bhavo 'jaś ca mitraḥ sarpāśvinau jalam / dhātā kaś cāyanādyāś cārthapañcamabhas tv ṛtuḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "वसुस् त्वष्टा भवो ऽजश् च मित्रः सर्पाश्विनौ जलम् । धाता कश् चायनाद्याश् चार्थपञ्चमभस् त्व् ऋतुः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y10",
       "term": "ardhapañcamabha",
       "grammar": "Four and a half asterisms in the relevant solar division.",
       "interpretation": "Deity markers identify ayana positions; solar ṛtu = 4.5 sectors.",
       "rule": "special_days",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: वसुः | त्वष्टा | भवः | अजः | च | मित्रः | सर्पः | अश्विनौ | जलम् | धाता | कः | च | अयनाद्याः | स्युः | अर्धपञ्चमभः | तु | ऋतुः",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): वसुः त्वष्टा भवः अजः मित्रः सर्पः अश्विनौ जलं धाता कः च अयनाद्याः स्युः। ऋतुः तु अर्धपञ्चमभः।",
+        "morphology": "स्युः optative third plural; deity names nominatives; अर्धपञ्चम = four and a half.",
+        "equation": "Solar ṛtu=27/6=9/2 sectors.",
+        "interpretation": "Parallel Y10: Deity markers denote lunar nakṣatras at ayana beginnings; check names against the separate register. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R10",
       "recension": "R",
       "verse": 10,
       "printed_page": 24,
-      "text": "bhāṃśāḥ syur aṣṭakāḥ kāryāḥ pakṣadvādaśakodgatāḥ / ekādaśaguṇaś conaḥ śukle 'rdhaṃ caindavā yadi //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "भांशाः स्युर् अष्टकाः कार्याः पक्षद्वादशकोद्गताः । एकादशगुणश् चोनः शुक्ले ऽर्धं चैन्दवा यदि ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y15",
       "term": "bhāṃśa",
       "grammar": "Asterism fraction.",
       "interpretation": "Group by twelve parvans, use eight per quotient and eleven per remainder; lunar half-sector offset.",
       "rule": "bhamsa",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: भांशाः | स्युः | अष्टकाः | कार्याः | (पक्ष)द्वादशकोद्गताः | एकादशगुणः | च | ऊनः | शुक्ले | अर्धम् | च | ऐन्दवाः | यदि",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): पक्षद्वादशकोद्गताः अष्टकाः भांशाः कार्याः। ऊनः एकादशगुणः [कार्यः]। यदि ऐन्दवाः [भांशाः], शुक्ले अर्धं च [योजयेत्]।",
+        "morphology": "कार्याः gerundive plural; स्युः optative; अष्टक eight-group; द्वादश twelve; ऊन remainder; एकादश eleven; अर्ध half; शुक्ले locative.",
+        "equation": "P=12q+r; solar b=(8q+11r) mod124; lunar b=(b+62(P mod2)) mod124.",
+        "interpretation": "Parallel Y15: Half-sector addition depends on the selected parvan convention; supplied operation marked. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R11",
       "recension": "R",
       "verse": 11,
       "printed_page": 24,
-      "text": "kāryā bhāṃśāṣṭakasthāne kalā ekānnaviṃśatiḥ / ūnasthāne trisaptatim udvaped ūnasaṃmitāḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "कार्या भांशाष्टकस्थाने कला एकान्नविंशतिः । ऊनस्थाने त्रिसप्ततिम् उद्वपेद् ऊनसंमिताः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y19",
       "term": "ekānnaviṃśatiḥ; trisaptati",
       "grammar": "Nineteen; seventy-three.",
       "interpretation": "Parvan nakṣatra entry via eight-part quotient and remainder; reading emended.",
       "rule": "bhadanakala",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: कार्याः | भांशाष्टकस्थाने | कलाः | एकान्नविंशतिः | ऊनस्थाने | (त्रि)सप्ततिम् | उद्वपेत् | (ऊनसम्भवे)",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): भांशाष्टकस्थाने एकान्नविंशतिः कलाः कार्याः। ऊनस्थाने ऊनसम्भवे (त्रि)सप्ततिम् उद्वपेत्।",
+        "morphology": "कार्याः gerundive; एकान्नविंशति = 19; त्रिसप्तति = 73; उद्वपेत् optative, subtract/remove in this interpretation.",
+        "equation": "b=8q+r; clock=(19q−73r) mod603 kalās.",
+        "interpretation": "Parallel Y19: Restored त्रि affects the number; exact tests support 73, not manuscript unanimity. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R12",
       "recension": "R",
       "verse": 12,
       "printed_page": 24,
-      "text": "tryaṃśo bhaśeṣo divasāṃśabhāgaś caturdaśaś cāpy anīya bhinnam / bhārdhe 'dhike cāpi gate paro 'ṃśo dvāv uttamaikaṃ pnavakairavedyam //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "त्र्यंशो भशेषो दिवसांशभागश् चतुर्दशश् चाप्य् अनीय भिन्नम् । भार्धे ऽधिके चापि गते परो ऽंशो द्वाव् उत्तमैकं प्नवकैरवेद्यम् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y27",
       "term": "tryaṃśaḥ",
       "grammar": "A third part.",
       "interpretation": "Approximate sidereal correction with half-year adjustment; rounding not uniquely settled.",
       "rule": "sidereal_correction",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "त्र्यंशः | भशेषः | दिवसांशभागः | चतुर्दशः | च | अपि | अनीय | भिन्नम् | भार्धे | अधिके | च | अपि | गते | परः | अंशः | द्वौ | उत्तमैकम् | प्नवकैरवेद्यम्",
+        "anvaya": "[दूषितपाठः; याजुष २७ इत्यनेन तुलना अपेक्षिता।]",
+        "morphology": "Difficult final sequence in GRETIL. No certified padaccheda or anvaya.",
+        "equation": "See Y27 exact and approximate lanes.",
+        "interpretation": "Reading unresolved; no grammatical proof claimed.",
+        "reading_status": "unresolved"
+      }
     },
     {
       "id": "R13",
       "recension": "R",
       "verse": 13,
       "printed_page": 24,
-      "text": "pakṣāt pañcadaśāc cordhvaṃ tadbhuktam iti nirdiśet / navabhis tūdgato 'ṃśaḥ syād ūnāṃśadvyadhikena tu //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "पक्षात् पञ्चदशाच् चोर्ध्वं तद्भुक्तम् इति निर्दिशेत् । नवभिस् तूद्गतो ऽंशः स्याद् ऊनांशद्व्यधिकेन तु ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y16",
       "term": "navakaiḥ",
       "grammar": "By nines; instrumental plural.",
       "interpretation": "Nine-group quotient/remainder and half-circle adjustments; schematic rotation.",
       "rule": "navaka",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "पक्षात् | पञ्चदशात् | च | ऊर्ध्वम् | तत् | भुक्तम् | इति | निर्दिशेत् | नवभिः | तु | उद्गतः | अंशः | स्यात् | ऊनांशद्व्यधिकेन | तु",
+        "anvaya": "पञ्चदशात् पक्षात् ऊर्ध्वं तत् भुक्तम् इति निर्दिशेत्। नवभिः उद्गतः अंशः स्यात् … [अन्तिमपदं संदिग्धम्।]",
+        "morphology": "पक्षात् ablative; पञ्चदशात् fifteenth; निर्दिशेत् and स्यात् optatives; नवभिः instrumental.",
+        "equation": "Compare Y16 navaka; R wording not identical.",
+        "interpretation": "Last compound unresolved.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R14",
       "recension": "R",
       "verse": 14,
       "printed_page": 24,
-      "text": "jau drā ghaḥ khe śve 'hī ro ṣā cin mū ṣa ṇyaḥ sū mā dhā ṇaḥ / re mṛ ghrāḥ svā 'po 'jaḥ kṛ ṣyo ha jye ṣṭhā ittṛkṣā liṅgaiḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "जौ द्रा घः खे श्वे ऽही रो षा चिन् मू ष ण्यः सू मा धा णः । रे मृ घ्राः स्वा ऽपो ऽजः कृ ष्यो ह ज्ये ष्ठा इत्तृक्षा लिङ्गैः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y18",
       "term": "liṅgaiḥ",
       "grammar": "Instrumental plural: by signs/symbols.",
       "interpretation": "Mnemonic signs; five-sector step between entries.",
       "rule": "javadi",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: जौ | द्रा | गः | खे | श्वे | ही | रो | षा | चित् | मू | षण् | यः | सू | मा | धा | णः | रे | मृ | घ्रा | स्वा | पो | जः | कृ | ष्यो | ह | ज्ये | ष्ठा | इति | ऋक्षाः | लिङ्गैः",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): इति ऋक्षाः लिङ्गैः [निर्दिष्टाः]।",
+        "morphology": "लिङ्गैः instrumental plural; इति closes mnemonic. Syllables are signs, not a grammatical sentence.",
+        "equation": "Ordinary index=(5(j−1)) mod27 from Aśvinī.",
+        "interpretation": "Parallel Y18: Exact syllable segmentation has variant readings; preserve witness and reconstructed mapping separately. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R15",
       "recension": "R",
       "verse": 15,
       "printed_page": 24,
-      "text": "jāvādyaṃśaiḥ samaṃ vidyāt pūrvārdhe parvasūttare / bhādānaṃ syāt caturdaśyāṃ kāṣṭhānāṃ devinā kalāḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "जावाद्यंशैः समं विद्यात् पूर्वार्धे पर्वसूत्तरे । भादानं स्यात् चतुर्दश्यां काष्ठानां देविना कलाः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y17",
       "term": "pūrvārdhe",
       "grammar": "Locative: in the earlier half.",
       "interpretation": "Two sufficient nakṣatra-entry criteria; commentary converse fails in exact model.",
       "rule": "nak_entry_classification",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "जावाद्यंशैः | समम् | विद्यात् | पूर्वार्धे | पर्वसु | उत्तरे | भादानम् | स्यात् | चतुर्दश्याम् | काष्ठानाम् | देविना | कलाः",
+        "anvaya": "पूर्वार्धे जावाद्यंशैः समं विद्यात्। [उत्तरार्धः दूषितः; याजुष १७ इति तुलना।]",
+        "morphology": "विद्यात् optative; पूर्वार्धे locative; final GRETIL clause obscure, not the restored Y day-part condition.",
+        "equation": "Use Y17 for second sufficient condition; exact boundary comparator independent.",
+        "interpretation": "R second clause unresolved.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R16",
       "recension": "R",
       "verse": 16,
       "printed_page": 24,
-      "text": "kalā daśa saviṃśā syāt dve muhūrtasya nāḍike / dyutriṃśat tatkalānāṃ tu ṣaṭchatī tryadhikaṃ bhavet //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "कला दश सविंशा स्यात् द्वे मुहूर्तस्य नाडिके । द्युत्रिंशत् तत्कलानां तु षट्छती त्र्यधिकं भवेत् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y38",
       "term": "nāḍike dve",
       "grammar": "Two nāḍikās (dual).",
       "interpretation": "Time-unit conversion; textual number wording requires care.",
       "rule": "metrology",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: कलाः | दश | सविंशाः | स्यात् | (द्वे) | मुहूर्तस्य | नाडिके | द्यु(स्त्रिं)शत् | तत्कलानाम् | तु | षट्छती | त्र्यधिका | भवेत्",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): [नाडिका] दश सविंशाः कलाः स्यात्। मुहूर्तस्य द्वे नाडिके। तत्कलानां षट्छती त्र्यधिका [अह्नः] भवेत्।",
+        "morphology": "दश ten; सविंश fractional twentieth interpretation; द्वे dual; मुहूर्तस्य genitive; त्र्यधिका three additional; भवेत् optative.",
+        "equation": "1 nāḍikā=201/20 kalās; 2 per muhūrta; 603 per day.",
+        "interpretation": "Parallel Y38: Restored text and number morphology not uniform; exact unit system corroborates reading. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R17",
       "recension": "R",
       "verse": 17,
       "printed_page": 24,
-      "text": "nāḍike dve muhūrtas tu pañcāśatpalam āḍhakam / āḍhakāt kumbhako droṇaḥ kuṭapair vardhate tribhiḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "नाडिके द्वे मुहूर्तस् तु पञ्चाशत्पलम् आढकम् । आढकात् कुम्भको द्रोणः कुटपैर् वर्धते त्रिभिः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y24",
       "term": "tribhir vihīnam",
       "grammar": "Reduced by three.",
       "interpretation": "Droṇa less three kuḍavas gives relative water volume; physical calibration not established.",
       "rule": "clepsydra",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "नाडिके | द्वे | मुहूर्तः | तु | पञ्चाशत्पलम् | आढकम् | आढकात् | कुम्भकः | द्रोणः | कुटपैः | वर्धते | त्रिभिः",
+        "anvaya": "द्वे नाडिके मुहूर्तः। पञ्चाशत्पलम् आढकम्। [शेषः पाठः याजुष २४ इत्यनेन तुलनीयः।]",
+        "morphology": "द्वे नाडिके dual; पञ्चाशत् fifty; त्रिभिः instrumental; वर्धते increases, differs from Y vihīna reduced.",
+        "equation": "2 nāḍikās/muhūrta; 50 palas/āḍhaka; Y24 volume separate.",
+        "interpretation": "Do not harmonize R increase with Y decrease.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R18",
       "recension": "R",
       "verse": 18,
       "printed_page": 24,
-      "text": "sasaptakaṃ bhayuk somaḥ sūryo dyūni trayodaśa / navabhāni ca pañcāhnaḥ kāṣṭhāḥ pañcākṣarāḥ smṛtāḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "ससप्तकं भयुक् सोमः सूर्यो द्यूनि त्रयोदश । नवभानि च पञ्चाह्नः काष्ठाः पञ्चाक्षराः स्मृताः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y39",
       "term": "trayodaśa; navamāni",
       "grammar": "Thirteen; ninths.",
       "interpretation": "Solar transit 13+5/9 days; lunar transit 610 kalās; variant readings.",
       "rule": "metrology",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: ससप्तकम् | भयुक् | सोमः | सूर्यः | द्यूनि | त्रयोदश | (नवमानि) | तु | पञ्च | अह्नः | काष्ठा | पञ्चाक्षरा | भवेत्",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): सोमः ससप्तकं [कलानां षट्छतीम्] भयुक्। सूर्यः त्रयोदश द्यूनि पञ्च नवमानि च अह्नः [भयुक्]। काष्ठा पञ्चाक्षरा भवेत्।",
+        "morphology": "ससप्तक with seven; त्रयोदश thirteen; नवमानि ninths; पञ्च five; पञ्चाक्षरा five syllables; भवेत् optative.",
+        "equation": "Lunar transit=610/603 days; solar transit=13+5/9 days; kāṣṭhā=5 akṣaras.",
+        "interpretation": "Parallel Y39: Base 603 is contextual; नवमानि editorial restoration against transmitted उत्तमानि. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R19",
       "recension": "R",
       "verse": 19,
       "printed_page": 24,
-      "text": "śraviṣṭhāyāṃ gaṇābhyastān prāgvilagnān vinirdiśet / staryān māsān ṣaḍabhyastān vidyāc cāndramasān ṛtun //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "श्रविष्ठायां गणाभ्यस्तान् प्राग्विलग्नान् विनिर्दिशेत् । स्तर्यान् मासान् षडभ्यस्तान् विद्याच् चान्द्रमसान् ऋतुन् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y30",
       "term": "paurṇa/pauṣṇa; ayana",
       "grammar": "Deity/asterism-associated term; course.",
       "interpretation": "Lunar ayana and fractional-unit counts; textual details require further review.",
       "rule": "constants",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "श्रविष्ठायाम् | गणाभ्यस्तान् | प्राग्विलग्नान् | विनिर्दिशेत् | स्तर्यान् | मासान् | षडभ्यस्तान् | विद्यात् | चान्द्रमान् | ऋतून्",
+        "anvaya": "श्रविष्ठायां गणाभ्यस्तान् प्राग्विलग्नान् विनिर्दिशेत्। स्तर्यान् मासान् षडभ्यस्तान् चान्द्रमान् ऋतून् विद्यात्।",
+        "morphology": "विनिर्दिशेत् and विद्यात् optatives; षडभ्यस्तान् multiplied by six; accusative plural; स्तर्यान् difficult.",
+        "equation": "67 lunar sidereal months ×6=402 lunar ṛtus; 1835×27=49545 schematic lagnas.",
+        "interpretation": "First multiplier inferred from rise count; not physical ascendant.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R20",
       "recension": "R",
       "verse": 20,
       "printed_page": 24,
-      "text": "atītaparvabhāgebhyaḥ śodhayed dviguṇāṃ tithim / teṣu maṇḍalabhāgeṣu tithiniṣṭhāṃgato raviḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "अतीतपर्वभागेभ्यः शोधयेद् द्विगुणां तिथिम् । तेषु मण्डलभागेषु तिथिनिष्ठांगतो रविः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y22",
       "term": "śodhayet",
       "grammar": "Optative: subtract.",
       "interpretation": "Subtract twice elapsed tithis from previous parvan day-parts.",
       "rule": "tithi_end_parts",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: अतीतपर्वभागेभ्यः | शोधयेत् | (द्विगुणाम्) | तिथिम् | तेषु | मण्डलभागेषु | तिथिनिष्ठाम् | गतः | रविः",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): अतीतपर्वभागेभ्यः द्विगुणां तिथिं शोधयेत्। तेषु मण्डलभागेषु रविः तिथिनिष्ठां गतः।",
+        "morphology": "भागेभ्यः ablative plural; शोधयेत् optative subtract; द्विगुणाम् accusative feminine; गतः nominative participle.",
+        "equation": "(94P−2t) mod124 day parts.",
+        "interpretation": "Parallel Y22: The restored multiplier 2 is checked against every tithi boundary. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R21",
       "recension": "R",
       "verse": 21,
       "printed_page": 24,
-      "text": "yāḥ parvabhādānakalās tāsu saptaguṇāṃ tithim / prakṣipet tatsamūhas tu vidyād ādānikīḥ kalāḥ //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "याः पर्वभादानकलास् तासु सप्तगुणां तिथिम् । प्रक्षिपेत् तत्समूहस् तु विद्याद् आदानिकीः कलाः ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y21",
       "term": "saptaguṇām",
       "grammar": "Sevenfold; qualifying tithim.",
       "interpretation": "Advance entry clock by seven kalās per nominal successive sector.",
       "rule": "daily_bhadana",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: याः | पर्वभादानकलाः | तासु | सप्तगुणाम् | तिथिम् | (युक्त्वा) | तासाम् | विजानीयात् | तिथिभादानिकाः | कलाः",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): याः पर्वभादानकलाः, तासु सप्तगुणां तिथिं युक्त्वा तिथिभादानिकाः कलाः विजानीयात्।",
+        "morphology": "याः/तासु relative-correlative feminine plural; सप्तगुणाम् agrees with तिथिम्; युक्त्वा absolutive; विजानीयात् optative.",
+        "equation": "Clock=(base+7t) mod603.",
+        "interpretation": "Parallel Y21: Approximate sector-advance assumption; editorial युक्त्वा. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R22",
       "recension": "R",
       "verse": 22,
       "printed_page": 25,
-      "text": "yad uttarasyāyanato gataṃ syāc cheṣaṃ tu yad dakṣiṇato 'yanasya / tad ekaṣaṣṭyā dviguṇaṃ vibhaktaṃ sadvādaśaṃ syād divasapramāṇam //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "यद् उत्तरस्यायनतो गतं स्याच् छेषं तु यद् दक्षिणतो ऽयनस्य । तद् एकषष्ट्या द्विगुणं विभक्तं सद्वादशं स्याद् दिवसप्रमाणम् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y40",
       "term": "ekaṣaṣṭyā; dviguṇam",
       "grammar": "By sixty-one; doubled.",
       "interpretation": "Daylight 12+2x/61 muhūrtas.",
       "rule": "daylight",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: यत् | उत्तरस्य | अयनतः | गतम् | स्यात् | (च) | शेषम् | तथा | दक्षिणतः | अयनस्य | तत् | एकषष्ट्या | द्विगुणम् | विभक्तम् | सद्वादशम् | स्यात् | दिवसप्रमाणम्",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): उत्तरस्य अयनतः यत् गतं स्यात्, तथा दक्षिणस्य अयनस्य यत् शेषम्, तत् द्विगुणम् एकषष्ट्या विभक्तं सद्वादशं दिवसप्रमाणं स्यात्।",
+        "morphology": "यत्/तत् relative-correlative; गतम् participle; एकषष्ट्या instrumental 61; द्विगुणम् doubled; विभक्तम् divided; सद्वादशम् with 12; स्यात् optative.",
+        "equation": "L=12+2x/61 muhūrtas.",
+        "interpretation": "Parallel Y40: Clear arithmetic sequence. Day-count argument exact versus printed integer example separate. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R23",
       "recension": "R",
       "verse": 23,
       "printed_page": 25,
-      "text": "yad ardhaṃ dinabhāgānāṃ sadā parvaṇi parvaṇi / ṛtuśeṣaṃ tu tad vidyāt saṃkhyāya sahaparvaṇām //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "यद् अर्धं दिनभागानां सदा पर्वणि पर्वणि । ऋतुशेषं तु तद् विद्यात् संख्याय सहपर्वणाम् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y41",
       "term": "ardham; ṛtuśeṣam",
       "grammar": "Half; seasonal remainder.",
       "interpretation": "Half-tithi accumulation per parvan in Sastry's interpretation, not inserted civil time.",
       "rule": "rtusesa_half_tithi",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: यत् | अर्धम् | दिनभागानाम् | सदा | पर्वणि | पर्वणि | ऋतुशेषम् | तु | तत् | विद्यात् | (संख्याय) | सह | पर्वणाम्",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): पर्वणि पर्वणि दिनभागानां यदर्धं सदा [सञ्चीयते], पर्वणां [संख्यया] सह संख्याय तत् ऋतुशेषं विद्यात्।",
+        "morphology": "दिनभागानाम् genitive plural; अर्धम् half; पर्वणि repeated locative distributive; विद्यात् optative; संख्याय restored absolutive.",
+        "equation": "Interpretive accumulation P/2 tithis; exact remainder (−15P) mod62.",
+        "interpretation": "Parallel Y41: The word is दिनभाग, not अर्धतिथि. Half-tithi reading is Sastry's interpretation, not explicit literal terminology. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R24",
       "recension": "R",
       "verse": 24,
       "printed_page": 25,
-      "text": "ity upāyasamuddeśo bhūyo 'py ahnaḥ prakalpayet / jñeyarāśigatābhyastaṃ vibhajet jñānarāśinā //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "इत्य् उपायसमुद्देशो भूयो ऽप्य् अह्नः प्रकल्पयेत् । ज्ञेयराशिगताभ्यस्तं विभजेत् ज्ञानराशिना ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y42",
       "term": "vibhajet",
       "grammar": "Optative: divide.",
       "interpretation": "Proportional calculation; target times known result divided by known quantity.",
       "rule": "proportional",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: इति | उपायसमुद्देशः | भूयः | अपि | अह्नः | प्रकल्पयेत् | ज्ञेयराशिगताभ्यस्तम् | विभजेत् | ज्ञानराशिना",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): इति उपायसमुद्देशः। भूयोऽपि अह्नः [मानं] प्रकल्पयेत्। ज्ञेयराशिगताभ्यस्तं ज्ञानराशिना विभजेत्।",
+        "morphology": "प्रकल्पयेत्, विभजेत् optatives; अभ्यस्तम् multiplied; ज्ञानराशिना instrumental divisor.",
+        "equation": "known result × target quantity / known quantity.",
+        "interpretation": "Parallel Y42: Rule of proportion; missing operand supplied by context. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R25",
       "recension": "R",
       "verse": 25,
       "printed_page": 25,
-      "text": "agniḥ prajāpatiḥ somo rudro 'ditir bṛhaspatiḥ / sarpāś ca pitaraś caiva bhagaś caivāryamāpi ca //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "अग्निः प्रजापतिः सोमो रुद्रो ऽदितिर् बृहस्पतिः । सर्पाश् च पितरश् चैव भगश् चैवार्यमापि च ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y32",
       "term": "agniḥ; prajāpatiḥ",
       "grammar": "Nominative deity names.",
@@ -392,9 +560,9 @@
       "recension": "R",
       "verse": 26,
       "printed_page": 25,
-      "text": "savitā tvaṣṭātha vāyuś cendrāgnī mitra eva ca / indro niṛrtir āpo vai viśvedevās tathaiva ca //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "सविता त्वष्टाथ वायुश् चेन्द्राग्नी मित्र एव च । इन्द्रो निऋर्तिर् आपो वै विश्वेदेवास् तथैव च ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y33",
       "term": "savitā; tvaṣṭā",
       "grammar": "Nominative deity names.",
@@ -407,9 +575,9 @@
       "recension": "R",
       "verse": 27,
       "printed_page": 25,
-      "text": "viṣnur vasavo varuṇo 'ja ekapāt tathaiva ca / ahirbudhnyas tathā pūṣā aśvinau yama eva ca //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "विष्नुर् वसवो वरुणो ऽज एकपात् तथैव च । अहिर्बुध्न्यस् तथा पूषा अश्विनौ यम एव च ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y34",
       "term": "viṣṇuḥ; vasavaḥ",
       "grammar": "Nominative deity names.",
@@ -422,9 +590,9 @@
       "recension": "R",
       "verse": 28,
       "printed_page": 25,
-      "text": "nakṣatradevatā etā etābhir yajñakarmaṇi / yajamānasya śāstrajñair nāma nakṣatrajaṃ smṛtam //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "नक्षत्रदेवता एता एताभिर् यज्ञकर्मणि । यजमानस्य शास्त्रज्ञैर् नाम नक्षत्रजं स्मृतम् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y35",
       "term": "nakṣatrajam",
       "grammar": "Born of the asterism.",
@@ -437,9 +605,9 @@
       "recension": "R",
       "verse": 29,
       "printed_page": 25,
-      "text": "ity evaṃ māsavarṣāṇāṃ muhūrtodayaparvaṇām / dinartvayanam āsāṅgaṃ vyākhyānaṃ lagadho 'bravīt //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "इत्य् एवं मासवर्षाणां मुहूर्तोदयपर्वणाम् । दिनर्त्वयनम् आसाङ्गं व्याख्यानं लगधो ऽब्रवीत् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y42-0",
       "term": "vyākhyānam",
       "grammar": "Exposition; Lagadha as speaking subject.",
@@ -452,9 +620,9 @@
       "recension": "R",
       "verse": 30,
       "printed_page": 25,
-      "text": "somasūryastṛcaritaṃ lokaṃ loke ca sammatim / somasūryastṛcaritaṃ vidvān vedavid aśnute //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "सोमसूर्यस्तृचरितं लोकं लोके च सम्मतिम् । सोमसूर्यस्तृचरितं विद्वान् वेदविद् अश्नुते ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y43",
       "term": "vedavid",
       "grammar": "Knower of the Veda.",
@@ -467,69 +635,101 @@
       "recension": "R",
       "verse": 31,
       "printed_page": 25,
-      "text": "viṣuvaṃ tadguṇaṃ dvābhyāṃ rūpahīnaṃ tu ṣaḍguṇam / yal labdhaṃ tāni parvāṇi tathārdhaṃ sā tithir bhavet //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "विषुवं तद्गुणं द्वाभ्यां रूपहीनं तु षड्गुणम् । यल् लब्धं तानि पर्वाणि तथार्धं सा तिथिर् भवेत् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y23",
       "term": "dvirabhyastam; rūponam; ṣaḍguṇīkṛtam",
       "grammar": "Doubled, reduced by one, made sixfold.",
       "interpretation": "P=6(2n−1); extra tithis P/2.",
       "rule": "visuva",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "विषुवम् | तद्गुणम् | द्वाभ्याम् | रूपहीनम् | तु | षड्गुणम् | यत् | लब्धम् | तानि | पर्वाणि | तथा | अर्धम् | सा | तिथिः | भवेत्",
+        "anvaya": "विषुवं द्वाभ्यां तद्गुणं रूपहीनं षड्गुणं [कुर्यात्]। यत् लब्धं तानि पर्वाणि; तदर्धं सा तिथिः भवेत्।",
+        "morphology": "द्वाभ्याम् instrumental dual; रूपहीन reduced by one; षड्गुण sixfold; लब्धम् participle; भवेत् optative.",
+        "equation": "P=6(2n−1), extra tithis P/2; T=93(2n−1).",
+        "interpretation": "R witness तथा अर्धम् interpreted as half the resulting parvan count; compare Y23.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "R32",
       "recension": "R",
       "verse": 32,
       "printed_page": 25,
-      "text": "māghaśuklapravṛttasya pauṣakṛṣnasamāpinaḥ / yugasya pañcavarṣasya kālajñānaṃ pracakṣate //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "माघशुक्लप्रवृत्तस्य पौषकृष्नसमापिनः । युगस्य पञ्चवर्षस्य कालज्ञानं प्रचक्षते ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y5",
       "term": "pañcavarṣasya",
       "grammar": "Genitive: of five years.",
       "interpretation": "Māgha bright to Pauṣa dark defines cycle limits.",
       "rule": "epoch",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ऋक्पाठस्य पृथक् पदच्छेदः परीक्षणीयः। यजुःसमानान्तरपाठः: माघशुक्लप्रपन्नस्य | पौषकृष्णसमापिनः | युगस्य | पञ्चवर्षस्य | कालज्ञानम् | प्रचक्षते",
+        "anvaya": "यजुःसमानान्तरस्य व्याख्या (ऋक्पाठस्य पूर्णान्वयो न प्रमाणितः): माघशुक्लप्रपन्नस्य पौषकृष्णसमापिनः पञ्चवर्षस्य युगस्य कालज्ञानं प्रचक्षते।",
+        "morphology": "प्रचक्षते — present third plural; युगस्य and पञ्चवर्षस्य genitive singular; two genitive compounds qualify yuga.",
+        "equation": "5 solar years; start Māgha bright; end Pauṣa dark.",
+        "interpretation": "Parallel Y5: A temporal boundary definition, not a modern month-longitude algorithm. The R witness is not independently parsed here.",
+        "reading_status": "parallel-only"
+      }
     },
     {
       "id": "R33",
       "recension": "R",
       "verse": 33,
       "printed_page": 25,
-      "text": "tṛtīyāṃ navamīṃ caiva paurṇamāsīm athāsite / ṣaṣṭhīṃ ca viṣuvān prokto dvādaśīṃ ca samaṃ bhavet //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "तृतीयां नवमीं चैव पौर्णमासीम् अथासिते । षष्ठीं च विषुवान् प्रोक्तो द्वादशीं च समं भवेत् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": null,
       "term": "tṛtīyām; navamīm; paurṇamāsīm",
       "grammar": "Accusative ordinal labels; full moon.",
       "interpretation": "Equinox ending-tithi series 3,9,15,21,27 repeated.",
       "rule": "visuva",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "तृतीयाम् | नवमीम् | च | एव | पौर्णमासीम् | अथ | असिते | षष्ठीम् | च | विषुवान् | प्रोक्तः | द्वादशीम् | च | समम् | भवेत्",
+        "anvaya": "तृतीयां नवमीं पौर्णमासीं च, अथ असिते षष्ठीं द्वादशीं च विषुवान् [इति] प्रोक्तः। [अन्तिमपदस्य पाठः परीक्ष्यः।]",
+        "morphology": "Ordinal accusative feminine labels; असिते locative dark fortnight; प्रोक्तः past participle.",
+        "equation": "Ending tithis 3,9,15,21,27; repeat twice.",
+        "interpretation": "Enumeration matches R31/Y23 exact model; final syntax uncertain.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R34",
       "recension": "R",
       "verse": 34,
       "printed_page": 25,
-      "text": "caturdaśīm upavasathas tathā bhaved yathodito dinam upaiti candramāḥ / māghaśuklāhniko yuṅkte śraviṣṭhāyāṃ ca vārṣikīm //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "चतुर्दशीम् उपवसथस् तथा भवेद् यथोदितो दिनम् उपैति चन्द्रमाः । माघशुक्लाह्निको युङ्क्ते श्रविष्ठायां च वार्षिकीम् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": null,
       "term": "caturdaśīm; upavasathaḥ",
       "grammar": "Fourteenth tithi; ritual fast.",
       "interpretation": "Observed moonrise relative to sunrise; commentator's extra-day proposal is separate.",
       "rule": "upavasatha",
-      "status": "selected grammatical note; full padaccheda/anvaya pending"
+      "status": "selected grammatical note; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "चतुर्दशीम् | उपवसथः | तथा | भवेत् | यथा | उदितः | दिनम् | उपैति | चन्द्रमाः | माघशुक्लाह्निकः | युङ्क्ते | श्रविष्ठायाम् | च | वार्षिकीम्",
+        "anvaya": "चतुर्दशीम् उपवसथः तथा भवेत् यथा उदितः चन्द्रमाः दिनम् उपैति। [उत्तरार्धस्य अर्थः टीकासापेक्षः।]",
+        "morphology": "भवेत् optative; उदितः risen; उपैति present; चन्द्रमाः subject; श्रविष्ठायाम् locative.",
+        "equation": "Observed moonrise just after sunrise on dark 14; no numerical threshold.",
+        "interpretation": "Second half and optional unreckoned day are commentarial, not an explicit numerical rule.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "R35",
       "recension": "R",
       "verse": 35,
       "printed_page": 25,
-      "text": "yathā śikhā mayūrāṇāṃ nāgānāṃ maṇayo yathā / tadvad vedāṅgaśāstrāṇāṃ jyotiṣaṃ mūrdhani sthitam //",
-      "script": "IAST",
-      "witness": "GRETIL (Oliver Hellwig, 2020)",
+      "text": "यथा शिखा मयूराणां नागानां मणयो यथा । तद्वद् वेदाङ्गशास्त्राणां ज्योतिषं मूर्धनि स्थितम् ॥",
+      "script": "Devanagari",
+      "witness": "GRETIL (Oliver Hellwig, 2020); script converted, not a new critical reading",
       "parallel": "Y4",
       "term": "gaṇitam",
       "grammar": "Computation; compare jyotiṣam in R35 and Y variant.",
@@ -625,7 +825,15 @@
       "grammar": "Genitive: of five years.",
       "interpretation": "Māgha bright to Pauṣa dark defines cycle limits.",
       "rule": "epoch",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "माघशुक्लप्रपन्नस्य | पौषकृष्णसमापिनः | युगस्य | पञ्चवर्षस्य | कालज्ञानम् | प्रचक्षते",
+        "anvaya": "माघशुक्लप्रपन्नस्य पौषकृष्णसमापिनः पञ्चवर्षस्य युगस्य कालज्ञानं प्रचक्षते।",
+        "morphology": "प्रचक्षते — present third plural; युगस्य and पञ्चवर्षस्य genitive singular; two genitive compounds qualify yuga.",
+        "equation": "5 solar years; start Māgha bright; end Pauṣa dark.",
+        "interpretation": "A temporal boundary definition, not a modern month-longitude algorithm.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y6",
@@ -640,7 +848,15 @@
       "grammar": "Together; conjunction of the luminaries.",
       "interpretation": "Epoch at Śraviṣṭhā, winter turning, Māgha bright.",
       "rule": "epoch",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "स्वः? | आक्रमेते | सोमार्कौ | यदा | साकम् | सवासवौ | स्यात् | तदादि | युगम् | माघः | तपः | शुक्लः | अयनम् | हि | उदक्",
+        "anvaya": "यदा सोमार्कौ साकं सवासवौ आक्रमेते, तदा तदादि युगं स्यात्। (उत्तरार्धस्य पाठः पुनः परीक्षणीयः।)",
+        "morphology": "आक्रमेते — present middle dual; सोमार्कौ nominative dual; साकम् indeclinable; स्यात् optative; वासव refers to Vasus.",
+        "equation": "d=0: conjunction at Śraviṣṭhā; winter turning.",
+        "interpretation": "The first word and edited final clause require a witness-specific reading.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y7",
@@ -655,7 +871,15 @@
       "grammar": "Locative: at midpoint of serpent asterism.",
       "interpretation": "Summer turning at Āśleṣā midpoint; ideal opposite point.",
       "rule": "epoch",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "प्रपद्येते | श्रविष्ठादौ | सूर्याचन्द्रमसौ | उदक् | सार्पार्धे | दक्षिणार्कः | तु | माघश्रावणयोः | सदा",
+        "anvaya": "सूर्याचन्द्रमसौ श्रविष्ठादौ उदक् प्रपद्येते। सार्पार्धे तु अर्कः दक्षिणम् [प्रपद्यते]।",
+        "morphology": "प्रपद्येते — present middle dual; श्रविष्ठादौ and सार्पार्धे locative singular; माघश्रावणयोः locative dual.",
+        "equation": "Sun: 0 sectors at d=0; 13.5 sectors at d=183.",
+        "interpretation": "Ideal solstitial asterism points; not modern observed solstice positions.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y8",
@@ -670,7 +894,15 @@
       "grammar": "Increase of warmth/daylight; kṣapāhrāsaḥ = decrease of night.",
       "interpretation": "Six muhūrtas variation per ayana; water measure as daily increment.",
       "rule": "daylight",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "घर्मवृद्धिः | अपाम् | प्रस्थः | क्षपाह्रासः | उदग्गतौ | दक्षिणे | तौ | विपर्यासः | षण्मुहूर्त्ययनेन | तु",
+        "anvaya": "उदग्गतौ घर्मवृद्धिः अपां प्रस्थः, क्षपाह्रासः [तावत्]। दक्षिणे तौ विपर्यस्तौ [भवतः]। अयनेन षण्मुहूर्ती [भवति]।",
+        "morphology": "अपाम् genitive plural; उदग्गतौ locative singular; तौ dual; षट् six, मुहूर्त time unit; verbal ellipsis.",
+        "equation": "Δdaylight over ayana=6 muhūrta; daily slope=2/61.",
+        "interpretation": "Water-volume wording and compound segmentation vary; bracketed verbs are supplied.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y9",
@@ -685,7 +917,15 @@
       "grammar": "Ordinal numerals: first, seventh, thirteenth.",
       "interpretation": "Ayana start labels; compare exact 186-tithi steps; later dark-half ordinals.",
       "rule": "special_days",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "प्रथमम् | सप्तमम् | च | आहुः | अयनाद्यम् | त्रयोदशम् | चतुर्थम् | दशमम् | (च द्वि) | युग्माद्यम् | बहुले | अपि | ऋतौ",
+        "anvaya": "प्रथमं सप्तमं त्रयोदशं च अयनाद्यम् आहुः। बहुले चतुर्थं दशमं च [इति]। [शेषपाठः संदिग्धः।]",
+        "morphology": "आहुः — perfect third plural; ordinals accusative singular; बहुले locative denotes dark fortnight.",
+        "equation": "186 tithis per ayana; current tithi labels 1,7,13,19,25 repeat.",
+        "interpretation": "Dark-fortnight labels 4 and 10; final phrase and R variant not fully resolved.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y10",
@@ -700,7 +940,15 @@
       "grammar": "Four and a half asterisms in the relevant solar division.",
       "interpretation": "Deity markers identify ayana positions; solar ṛtu = 4.5 sectors.",
       "rule": "special_days",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "वसुः | त्वष्टा | भवः | अजः | च | मित्रः | सर्पः | अश्विनौ | जलम् | धाता | कः | च | अयनाद्याः | स्युः | अर्धपञ्चमभः | तु | ऋतुः",
+        "anvaya": "वसुः त्वष्टा भवः अजः मित्रः सर्पः अश्विनौ जलं धाता कः च अयनाद्याः स्युः। ऋतुः तु अर्धपञ्चमभः।",
+        "morphology": "स्युः optative third plural; deity names nominatives; अर्धपञ्चम = four and a half.",
+        "equation": "Solar ṛtu=27/6=9/2 sectors.",
+        "interpretation": "Deity markers denote lunar nakṣatras at ayana beginnings; check names against the separate register.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y11",
@@ -715,7 +963,15 @@
       "grammar": "At an interval; passage difficult.",
       "interpretation": "Compare the ideal 62-tithi seasonal grid; do not claim complete literal reconstruction.",
       "rule": "special_days",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "एकान्तरे | अह्नि | मासे | च | पूर्वान् | कृत्वा | आदि(म्) | उत्तरः | अर्धयोः | पञ्चवर्षाणाम् | (ऋतू) | पञ्चदशाष्टमे",
+        "anvaya": "पूर्वान् कृत्वा … [पाठः संदिग्धः; पूर्णान्वयो न निश्चितः।]",
+        "morphology": "कृत्वा absolutive of कृ; अह्नि, मासे locatives; पञ्चवर्षाणाम् genitive plural; numerical ending is difficult.",
+        "equation": "Exact comparator only: d=61i; T=62i.",
+        "interpretation": "Do not attribute the exact seasonal grid to a settled grammatical parsing of this verse.",
+        "reading_status": "unresolved"
+      }
     },
     {
       "id": "Y12",
@@ -730,7 +986,15 @@
       "grammar": "Quarter; thirty-one parts of 124.",
       "interpretation": "Ritual parvan omission indicator; not physical tithi-kṣaya.",
       "rule": "ritual_parvan",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "(द्यु)हेयम् | पर्व | चेत् | पादे | पादः | त्रिंशत् | तु | सैकिका | भागात्मना | अपवृज्य | अंशान् | निर्दिशेत् | अधिकः | यदि",
+        "anvaya": "यदि पर्व पादे [भवति], तर्हि (द्यु)हेयम्। पादः सैकिका त्रिंशत् [भागाः]। यदि अधिकः, अंशान् अपवृज्य निर्दिशेत्।",
+        "morphology": "चेत्/यदि conditional; हेयम् gerundive of हा; पादे locative; सैकिका thirty plus one; निर्दिशेत् optative.",
+        "equation": "B=94P mod 124; B<31 ritual indicator.",
+        "interpretation": "The restored first word and subtraction clause require source interpretation; not physical tithi omission.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y13",
@@ -745,7 +1009,15 @@
       "grammar": "Less one; twice.",
       "interpretation": "Parvarāśi accumulation with two intercalary parvans per 60 ordinary parvans; starting coordinates must be explicit.",
       "rule": "parvarasi",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "निरेकम् | द्वादशाभ्यस्तम् | द्विगुणम् | (गतसंयुतम्) | षष्ट्या | षष्ट्या | युतम् | द्वाभ्याम् | पर्वणाम् | राशिः | उच्यते",
+        "anvaya": "[गतवर्षसंख्यां] निरेकां द्वादशाभ्यस्तां [गतमासैः संयुक्तां] द्विगुणां [करोतु]। षष्ट्या षष्ट्या द्वाभ्यां युतः पर्वणां राशिः उच्यते।",
+        "morphology": "निरेक = reduced by one; द्वादशाभ्यस्त = multiplied by twelve; द्विगुण = doubled; षष्ट्या instrumental repeated; द्वाभ्याम् instrumental dual; उच्यते passive.",
+        "equation": "For elapsed ordinary years y, months m, fortnights p: B=24y+2m+p; P=B+2⌊B/60⌋.",
+        "interpretation": "Ordinal versus elapsed inputs and emended गतसंयुतम् must be explicit; bracketed operands are inferred.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y14",
@@ -760,7 +1032,15 @@
       "grammar": "Quarter, half, three quarters.",
       "interpretation": "Quarter-yuga checkpoint readings; difficult emendation, exact comparator not full original parsing.",
       "rule": "quarter_asterism",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "स्युः | पादः | अर्धम् | त्रिपाद्या | या | त्रिद्वयेकाह्नः | (कृता) | स्थितिम् | साम्येन्दोः | (स्तृ)णः | अन्ये | तु | पर्वकाः | पञ्चसम्मिताः",
+        "anvaya": "[पाद, अर्ध, त्रिपाद इत्यादयः स्पष्टाः; समग्रान्वयः संदिग्धः।]",
+        "morphology": "स्युः optative; पाद, अर्ध, त्रिपाद denote quarter, half, three quarters. Remaining syntax and restored words uncertain.",
+        "equation": "Exact checks P=31,62,93,124 → lunar fraction 31,62,93,0.",
+        "interpretation": "The checkpoint table is an exact reconstruction, not full translation.",
+        "reading_status": "unresolved"
+      }
     },
     {
       "id": "Y15",
@@ -775,7 +1055,15 @@
       "grammar": "Asterism fraction.",
       "interpretation": "Group by twelve parvans, use eight per quotient and eleven per remainder; lunar half-sector offset.",
       "rule": "bhamsa",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "भांशाः | स्युः | अष्टकाः | कार्याः | (पक्ष)द्वादशकोद्गताः | एकादशगुणः | च | ऊनः | शुक्ले | अर्धम् | च | ऐन्दवाः | यदि",
+        "anvaya": "पक्षद्वादशकोद्गताः अष्टकाः भांशाः कार्याः। ऊनः एकादशगुणः [कार्यः]। यदि ऐन्दवाः [भांशाः], शुक्ले अर्धं च [योजयेत्]।",
+        "morphology": "कार्याः gerundive plural; स्युः optative; अष्टक eight-group; द्वादश twelve; ऊन remainder; एकादश eleven; अर्ध half; शुक्ले locative.",
+        "equation": "P=12q+r; solar b=(8q+11r) mod124; lunar b=(b+62(P mod2)) mod124.",
+        "interpretation": "Half-sector addition depends on the selected parvan convention; supplied operation marked.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y16",
@@ -790,7 +1078,15 @@
       "grammar": "By nines; instrumental plural.",
       "interpretation": "Nine-group quotient/remainder and half-circle adjustments; schematic rotation.",
       "rule": "navaka",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "नवकैः | उद्गतः | अंशः | स्यात् | ऊनः | सप्तगुणः | भवेत् | आवापः | तु | अयुजे | अर्धम् | स्यात् | पौलस्त्ये | अस्तंगते | अपरम्",
+        "anvaya": "नवकैः उद्गतः अंशः स्यात्। ऊनः सप्तगुणः भवेत्। अयुजे अर्धम् आवापः स्यात्। पौलस्त्ये अस्तंगते अपरम् [अर्धम्]।",
+        "morphology": "नवकैः instrumental plural; उद्गतः past participle; ऊन remainder; सप्तगुण sevenfold; अयुजे locative odd; स्यात्/भवेत् optatives.",
+        "equation": "P=9q+r; H=(q+7r+62(q mod2)+62(P mod2)) mod124.",
+        "interpretation": "Which half-circle correction refers to which parity is an interpretive mapping; schematic coordinate, not physical ascendant.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y17",
@@ -805,7 +1101,15 @@
       "grammar": "Locative: in the earlier half.",
       "interpretation": "Two sufficient nakṣatra-entry criteria; commentary converse fails in exact model.",
       "rule": "nak_entry_classification",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "जावाद्यंशैः | समम् | विद्यात् | पूर्वार्धे | पर्वसु | उत्तराः | भादानम् | स्यात् | चतुर्दश्याम् | (द्यु)भागेभ्यः | अधिकः | यदि",
+        "anvaya": "पूर्वार्धे [स्थितान्] जावाद्यंशैः समं विद्यात्। यदि [भांशः] (द्यु)भागेभ्यः अधिकः, चतुर्दश्यां भादानं स्यात्।",
+        "morphology": "विद्यात् optative of विद्; पूर्वार्धे and चतुर्दश्याम् locatives; अधिकः comparative with ablative भागेभ्यः.",
+        "equation": "b≤62 sufficient for entry within ending tithi (nonendpoint); b>A sufficient for previous civil day.",
+        "interpretation": "Restored day-part comparison is not the converse of the first condition. Exact threshold is 603/5 sector parts.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y18",
@@ -820,7 +1124,15 @@
       "grammar": "Instrumental plural: by signs/symbols.",
       "interpretation": "Mnemonic signs; five-sector step between entries.",
       "rule": "javadi",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "जौ | द्रा | गः | खे | श्वे | ही | रो | षा | चित् | मू | षण् | यः | सू | मा | धा | णः | रे | मृ | घ्रा | स्वा | पो | जः | कृ | ष्यो | ह | ज्ये | ष्ठा | इति | ऋक्षाः | लिङ्गैः",
+        "anvaya": "इति ऋक्षाः लिङ्गैः [निर्दिष्टाः]।",
+        "morphology": "लिङ्गैः instrumental plural; इति closes mnemonic. Syllables are signs, not a grammatical sentence.",
+        "equation": "Ordinary index=(5(j−1)) mod27 from Aśvinī.",
+        "interpretation": "Exact syllable segmentation has variant readings; preserve witness and reconstructed mapping separately.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y19",
@@ -835,7 +1147,15 @@
       "grammar": "Nineteen; seventy-three.",
       "interpretation": "Parvan nakṣatra entry via eight-part quotient and remainder; reading emended.",
       "rule": "bhadanakala",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "कार्याः | भांशाष्टकस्थाने | कलाः | एकान्नविंशतिः | ऊनस्थाने | (त्रि)सप्ततिम् | उद्वपेत् | (ऊनसम्भवे)",
+        "anvaya": "भांशाष्टकस्थाने एकान्नविंशतिः कलाः कार्याः। ऊनस्थाने ऊनसम्भवे (त्रि)सप्ततिम् उद्वपेत्।",
+        "morphology": "कार्याः gerundive; एकान्नविंशति = 19; त्रिसप्तति = 73; उद्वपेत् optative, subtract/remove in this interpretation.",
+        "equation": "b=8q+r; clock=(19q−73r) mod603 kalās.",
+        "interpretation": "Restored त्रि affects the number; exact tests support 73, not manuscript unanimity.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y20",
@@ -850,7 +1170,15 @@
       "grammar": "Multiplied by eleven; agreeing with tithim.",
       "interpretation": "Add 11 per elapsed tithi and reduce by 27; approximate.",
       "rule": "tithi_nak",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "तिथिम् | एकादशाभ्यस्ताम् | पर्वभांशसमन्विताम् | विभज्य | भसमूहेन | तिथिनक्षत्रम् | आदिशेत्",
+        "anvaya": "तिथिम् एकादशाभ्यस्तां पर्वभांशसमन्वितां भसमूहेन विभज्य तिथिनक्षत्रम् आदिशेत्।",
+        "morphology": "तिथिम् accusative feminine; अभ्यस्ताम् and समन्विताम् agree; विभज्य absolutive; भसमूहेन instrumental; आदिशेत् optative.",
+        "equation": "J=(b+11t) mod27, interpreted in Jāvādi order.",
+        "interpretation": "Clear sequence multiply → add → divide → indicate. Approximation differs from exact mean motion in 363 of 1860 states.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y21",
@@ -865,7 +1193,15 @@
       "grammar": "Sevenfold; qualifying tithim.",
       "interpretation": "Advance entry clock by seven kalās per nominal successive sector.",
       "rule": "daily_bhadana",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "याः | पर्वभादानकलाः | तासु | सप्तगुणाम् | तिथिम् | (युक्त्वा) | तासाम् | विजानीयात् | तिथिभादानिकाः | कलाः",
+        "anvaya": "याः पर्वभादानकलाः, तासु सप्तगुणां तिथिं युक्त्वा तिथिभादानिकाः कलाः विजानीयात्।",
+        "morphology": "याः/तासु relative-correlative feminine plural; सप्तगुणाम् agrees with तिथिम्; युक्त्वा absolutive; विजानीयात् optative.",
+        "equation": "Clock=(base+7t) mod603.",
+        "interpretation": "Approximate sector-advance assumption; editorial युक्त्वा.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y22",
@@ -880,7 +1216,15 @@
       "grammar": "Optative: subtract.",
       "interpretation": "Subtract twice elapsed tithis from previous parvan day-parts.",
       "rule": "tithi_end_parts",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "अतीतपर्वभागेभ्यः | शोधयेत् | (द्विगुणाम्) | तिथिम् | तेषु | मण्डलभागेषु | तिथिनिष्ठाम् | गतः | रविः",
+        "anvaya": "अतीतपर्वभागेभ्यः द्विगुणां तिथिं शोधयेत्। तेषु मण्डलभागेषु रविः तिथिनिष्ठां गतः।",
+        "morphology": "भागेभ्यः ablative plural; शोधयेत् optative subtract; द्विगुणाम् accusative feminine; गतः nominative participle.",
+        "equation": "(94P−2t) mod124 day parts.",
+        "interpretation": "The restored multiplier 2 is checked against every tithi boundary.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y23",
@@ -895,7 +1239,15 @@
       "grammar": "Doubled, reduced by one, made sixfold.",
       "interpretation": "P=6(2n−1); extra tithis P/2.",
       "rule": "visuva",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "विषुवन्तम् | द्विः | अभ्यस्तम् | रूपोनम् | षड्गुणीकृतम् | पक्षाः | यत् | अर्धम् | पक्षाणाम् | तिथिः | सः | विषुवान् | स्मृतः",
+        "anvaya": "विषुवन्तं द्विरभ्यस्तं रूपोनं षड्गुणीकृतं [कुर्यात्]। यत् [लब्धम्], [ते] पक्षाः। पक्षाणाम् अर्धं तिथिः। सः विषुवान् स्मृतः।",
+        "morphology": "द्विः twice; रूपोन reduced by one; षड्गुणीकृत sixfold; participles describe ordered operations; अर्धम् half.",
+        "equation": "P=6(2n−1); extra tithis=P/2; elapsed T=93(2n−1).",
+        "interpretation": "Supplied verb/elliptic syntax marked; R31 more explicit.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y24",
@@ -910,7 +1262,15 @@
       "grammar": "Reduced by three.",
       "interpretation": "Droṇa less three kuḍavas gives relative water volume; physical calibration not established.",
       "rule": "clepsydra",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "पलानि | पञ्चाशत् | अपाम् | धृतानि | तत् | आढकम् | द्रोणम् | अतः | प्रमेयम् | त्रिभिः | विहीनम् | कुडवैः | तु | कार्यम् | तत् | नाडिकायाः | तु | भवेत् | प्रमाणम्",
+        "anvaya": "अपां पञ्चाशत् पलानि धृतानि तत् आढकम्। अतः द्रोणं प्रमेयम्। त्रिभिः कुडवैः विहीनं [द्रोणं] कार्यम्। तत् नाडिकायाः प्रमाणं भवेत्।",
+        "morphology": "पञ्चाशत् fifty; अपाम् genitive plural; धृतानि participle; त्रिभिः कुडवैः instrumental; कार्यम् gerundive; भवेत् optative.",
+        "equation": "1 āḍhaka=50 water palas; 1 droṇa=4 āḍhakas (external conventional conversion); nāḍikā volume=61/16 āḍhaka.",
+        "interpretation": "Only relative metrology; apparatus and absolute mass not specified.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y25",
@@ -925,7 +1285,15 @@
       "grammar": "By eleven; by nine.",
       "interpretation": "Solar sector P+(11P+9t)/124.",
       "rule": "solar_sector_rule",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "एकादशभिः | अभ्यस्य | पर्वाणि | नवभिः | तिथिम् | युगलब्धम् | सपर्व | स्यात् | वर्तमानार्कभम् | क्रमात्",
+        "anvaya": "पर्वाणि एकादशभिः, तिथिं नवभिः अभ्यस्य, युगलब्धं सपर्व वर्तमानार्कभं क्रमात् स्यात्।",
+        "morphology": "एकादशभिः and नवभिः instrumentals; अभ्यस्य absolutive; पर्वाणि accusative plural; सपर्व with parvan; स्यात् optative.",
+        "equation": "S=P+(11P+9t)/124 sectors.",
+        "interpretation": "Division by 124 comes from asterism metrology, not an explicit numeral in this verse.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y26",
@@ -940,7 +1308,15 @@
       "grammar": "Having divided by nine.",
       "interpretation": "Solar entry complement; final clause is uncertain.",
       "rule": "solar_entry_shortcut",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "सूर्यर्क्षभागान् | नवभिः | विभज्य | शेषम् | द्विः | अभ्यस्य | दिनोपभुक्तिः | ति(थेः) | युता | भुक्तिदिनेषु | कालः | (योगः) | दिनैकादशकेन | तत् | भम्",
+        "anvaya": "सूर्यर्क्षभागान् नवभिः विभज्य, शेषं द्विरभ्यस्य … [उत्तरार्धः संदिग्धः।]",
+        "morphology": "विभज्य/अभ्यस्य absolutives; नवभिः instrumental nine; शेषम् remainder; द्विः twice; uncertain last clause.",
+        "equation": "Exact equivalent: subtract b/9 tithis from instant; complement lane separate.",
+        "interpretation": "Do not claim the full original complement algorithm is grammatically settled.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y27",
@@ -955,7 +1331,15 @@
       "grammar": "A third part.",
       "interpretation": "Approximate sidereal correction with half-year adjustment; rounding not uniquely settled.",
       "rule": "sidereal_correction",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "(त्र्यंशः) | भशेषः | दिवसांशभागः | चतुर्दशः | च | अपि | अपनीय | भिन्नम् | भार्धे | अधिके | च | अपि | गते | परः | अंशः | द्वौ | उत्तमे | तत् | नवकैः | अवे(त्य)",
+        "anvaya": "[त्र्यंश, भशेष, अंश इत्यादयः स्पष्टाः; समग्रान्वयो न निश्चितः।]",
+        "morphology": "अपनीय absolutive subtract/remove; गते locative participle; द्वौ dual; restored त्र्यंश and last phrase problematic.",
+        "equation": "Exact 124d/366 parts; approximate rounded d/3 + floor(d/183) is a reconstruction.",
+        "interpretation": "No extra civil days are implied. R12 and Y27 require independent collation.",
+        "reading_status": "unresolved"
+      }
     },
     {
       "id": "Y28",
@@ -970,7 +1354,15 @@
       "grammar": "Sixty-six; with three hundred.",
       "interpretation": "366-day year; five such years form the yuga.",
       "rule": "constants",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "त्रिंशत्यह्नाम् | सषट्षष्टिः | अब्दः | षट् | च | ऋतवः | अयने | मासाः | द्वादश | सूर्याः | स्युः | एतत् | पञ्चगुणम् | युगम्",
+        "anvaya": "[अब्दः, द्वादश सूर्याः मासाः, एतत् पञ्चगुणं युगम् इत्यर्थः। प्रथमपादः पुनः परीक्षणीयः।]",
+        "morphology": "अब्दः year; द्वादश twelve; पञ्चगुण fivefold; printed first clause and ऋतु/ayana wording need careful collation.",
+        "equation": "366 days/year, 12 solar months/year, 5 years/yuga; six solar ṛtus per year derived from the model.",
+        "interpretation": "Do not translate the problematic transmitted त्रिंशत्यह्नाम् as 300 without source verification.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y29",
@@ -985,7 +1377,15 @@
       "grammar": "Risings, plural.",
       "interpretation": "Distinguish sidereal rise counts and lunar risings from solar-day count.",
       "rule": "constants",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "उदयाः | वासवस्य | स्युः | दिनराशिः | (स)पञ्चकः | ऋषेः | द्विषष्टिहीनः | स्यात् | विंशत्या | (सै)कया | स्तृणाम्",
+        "anvaya": "वासवस्य उदयाः दिनराशिः सपञ्चकः स्युः। ऋषेः द्विषष्टिहीनः स्यात्। [अन्तिमपादः संदिग्धः।]",
+        "morphology": "उदयाः rises; वासवस्य/ऋषेः genitives; सपञ्चक with five; द्विषष्टिहीन less sixty-two; स्यात् optative.",
+        "equation": "1835 sidereal risings; 1768 lunar risings; 1809 lunar sector traversals.",
+        "interpretation": "Last numerical relation needs source comparison; these constants are not all literal translations.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y30",
@@ -1000,7 +1400,15 @@
       "grammar": "Deity/asterism-associated term; course.",
       "interpretation": "Lunar ayana and fractional-unit counts; textual details require further review.",
       "rule": "constants",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "पञ्चत्रिंशम् | शतम् | पौष्णम् | एकोनम् | अयनानि | ऋषेः | पर्वणाम् | स्यात् | चतुष्पादी | काष्ठानाम् | च | एव | ताः | कलाः",
+        "anvaya": "[पञ्चत्रिंशं शतम्, एकोनम्, चतुष्पादी इत्यादीनां संख्यासम्बन्धः टीकानुसारं परीक्षणीयः।]",
+        "morphology": "पञ्चत्रिंशम् शतम् 135; एकोन reduced by one; चतुष्पादी quarter/four-part expression; uncertain relations.",
+        "equation": "135 solar sectors; 134 lunar ayanas; 124 kāṣṭhās/kalā as model constants.",
+        "interpretation": "Do not pretend each term is unambiguously mapped without commentary.",
+        "reading_status": "unresolved"
+      }
     },
     {
       "id": "Y31",
@@ -1015,7 +1423,15 @@
       "grammar": "Civil-day reckoning.",
       "interpretation": "Civil, synodic and sidereal month counts; 30 civil days per sāvana month.",
       "rule": "constants",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "सावन | इन्दु | (स्तृ)मासानाम् | षष्टिः | (सैक)द्विसप्तिका | द्युस्त्रिंशत् | सावनः | सार्धः | सूर्यः | (स्तृ)णाम् | सः | पर्ययः",
+        "anvaya": "[सावन, ऐन्दव, नाक्षत्र मासानां संख्याः; सावनः त्रिंशद्दिनात्मकः इति व्याख्या।]",
+        "morphology": "मासानाम् genitive plural; सावन civil; इन्दु lunar; षष्टिः sixty; त्रिंशत् thirty; restored numerals difficult.",
+        "equation": "61 civil months, 62 synodic months, 67 lunar sidereal months; 30 days/civil month.",
+        "interpretation": "Numerical compound segmentation remains uncertain; preserve model identity separately.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y32",
@@ -1090,7 +1506,15 @@
       "grammar": "Neuter plural classifications.",
       "interpretation": "Five fierce and five harsh asterisms; historical ritual classification.",
       "rule": "classification",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "उग्राणि | आर्द्रा | च | चित्रा | च | विशाखा | श्रवणः | अश्वयुक् | क्रूराणि | तु | मघा | (स्वाती) | ज्येष्ठा | मूलम् | यमस्य | यत्",
+        "anvaya": "आर्द्रा चित्रा विशाखा श्रवणः अश्वयुक् च उग्राणि। मघा स्वाती ज्येष्ठा मूलं यमस्य यत् च क्रूराणि।",
+        "morphology": "उग्राणि/क्रूराणि neuter plural predicates; यमस्य genitive denotes Bharaṇī by deity.",
+        "equation": "Five names in each class.",
+        "interpretation": "Ritual classification, not an astronomical equation; स्वाती restored.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y37",
@@ -1105,7 +1529,15 @@
       "grammar": "In middle and end; dual extra months.",
       "interpretation": "Two additional lunations per yuga; exact month label is a convention.",
       "rule": "intercalation",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "(द्यु)नम् | द्विषष्टिभागेन | हेयम् | सौरात् | सपार्वणम् | यत्कृतौ | उपजायेते | मध्ये | अन्ते | च | अधिमासकौ",
+        "anvaya": "[सौरात् द्विषष्टिभागेन हेयम् इति गणना] यत्कृतौ मध्ये अन्ते च अधिमासकौ उपजायेते।",
+        "morphology": "द्विषष्टिभागेन instrumental fraction; हेयम् gerundive subtract; सौरात् ablative; मध्ये/अन्ते locatives; अधिमासकौ nominative dual; उपजायेते present middle dual.",
+        "equation": "Two intercalary lunations, middle/end; 60 ordinary months vs 62 total.",
+        "interpretation": "Opening restored wording and conversion not fully parsed; final clause explicit.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y38",
@@ -1120,7 +1552,15 @@
       "grammar": "Two nāḍikās (dual).",
       "interpretation": "Time-unit conversion; textual number wording requires care.",
       "rule": "metrology",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "कलाः | दश | सविंशाः | स्यात् | (द्वे) | मुहूर्तस्य | नाडिके | द्यु(स्त्रिं)शत् | तत्कलानाम् | तु | षट्छती | त्र्यधिका | भवेत्",
+        "anvaya": "[नाडिका] दश सविंशाः कलाः स्यात्। मुहूर्तस्य द्वे नाडिके। तत्कलानां षट्छती त्र्यधिका [अह्नः] भवेत्।",
+        "morphology": "दश ten; सविंश fractional twentieth interpretation; द्वे dual; मुहूर्तस्य genitive; त्र्यधिका three additional; भवेत् optative.",
+        "equation": "1 nāḍikā=201/20 kalās; 2 per muhūrta; 603 per day.",
+        "interpretation": "Restored text and number morphology not uniform; exact unit system corroborates reading.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y39",
@@ -1135,7 +1575,15 @@
       "grammar": "Thirteen; ninths.",
       "interpretation": "Solar transit 13+5/9 days; lunar transit 610 kalās; variant readings.",
       "rule": "metrology",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "ससप्तकम् | भयुक् | सोमः | सूर्यः | द्यूनि | त्रयोदश | (नवमानि) | तु | पञ्च | अह्नः | काष्ठा | पञ्चाक्षरा | भवेत्",
+        "anvaya": "सोमः ससप्तकं [कलानां षट्छतीम्] भयुक्। सूर्यः त्रयोदश द्यूनि पञ्च नवमानि च अह्नः [भयुक्]। काष्ठा पञ्चाक्षरा भवेत्।",
+        "morphology": "ससप्तक with seven; त्रयोदश thirteen; नवमानि ninths; पञ्च five; पञ्चाक्षरा five syllables; भवेत् optative.",
+        "equation": "Lunar transit=610/603 days; solar transit=13+5/9 days; kāṣṭhā=5 akṣaras.",
+        "interpretation": "Base 603 is contextual; नवमानि editorial restoration against transmitted उत्तमानि.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y40",
@@ -1150,7 +1598,15 @@
       "grammar": "By sixty-one; doubled.",
       "interpretation": "Daylight 12+2x/61 muhūrtas.",
       "rule": "daylight",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "यत् | उत्तरस्य | अयनतः | गतम् | स्यात् | (च) | शेषम् | तथा | दक्षिणतः | अयनस्य | तत् | एकषष्ट्या | द्विगुणम् | विभक्तम् | सद्वादशम् | स्यात् | दिवसप्रमाणम्",
+        "anvaya": "उत्तरस्य अयनतः यत् गतं स्यात्, तथा दक्षिणस्य अयनस्य यत् शेषम्, तत् द्विगुणम् एकषष्ट्या विभक्तं सद्वादशं दिवसप्रमाणं स्यात्।",
+        "morphology": "यत्/तत् relative-correlative; गतम् participle; एकषष्ट्या instrumental 61; द्विगुणम् doubled; विभक्तम् divided; सद्वादशम् with 12; स्यात् optative.",
+        "equation": "L=12+2x/61 muhūrtas.",
+        "interpretation": "Clear arithmetic sequence. Day-count argument exact versus printed integer example separate.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y41",
@@ -1165,7 +1621,15 @@
       "grammar": "Half; seasonal remainder.",
       "interpretation": "Half-tithi accumulation per parvan in Sastry's interpretation, not inserted civil time.",
       "rule": "rtusesa_half_tithi",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "यत् | अर्धम् | दिनभागानाम् | सदा | पर्वणि | पर्वणि | ऋतुशेषम् | तु | तत् | विद्यात् | (संख्याय) | सह | पर्वणाम्",
+        "anvaya": "पर्वणि पर्वणि दिनभागानां यदर्धं सदा [सञ्चीयते], पर्वणां [संख्यया] सह संख्याय तत् ऋतुशेषं विद्यात्।",
+        "morphology": "दिनभागानाम् genitive plural; अर्धम् half; पर्वणि repeated locative distributive; विद्यात् optative; संख्याय restored absolutive.",
+        "equation": "Interpretive accumulation P/2 tithis; exact remainder (−15P) mod62.",
+        "interpretation": "The word is दिनभाग, not अर्धतिथि. Half-tithi reading is Sastry's interpretation, not explicit literal terminology.",
+        "reading_status": "partial"
+      }
     },
     {
       "id": "Y42",
@@ -1180,7 +1644,15 @@
       "grammar": "Optative: divide.",
       "interpretation": "Proportional calculation; target times known result divided by known quantity.",
       "rule": "proportional",
-      "status": "working transcription; full padaccheda/anvaya pending"
+      "status": "working transcription; full padaccheda/anvaya pending",
+      "grammar_audit": {
+        "padaccheda": "इति | उपायसमुद्देशः | भूयः | अपि | अह्नः | प्रकल्पयेत् | ज्ञेयराशिगताभ्यस्तम् | विभजेत् | ज्ञानराशिना",
+        "anvaya": "इति उपायसमुद्देशः। भूयोऽपि अह्नः [मानं] प्रकल्पयेत्। ज्ञेयराशिगताभ्यस्तं ज्ञानराशिना विभजेत्।",
+        "morphology": "प्रकल्पयेत्, विभजेत् optatives; अभ्यस्तम् multiplied; ज्ञानराशिना instrumental divisor.",
+        "equation": "known result × target quantity / known quantity.",
+        "interpretation": "Rule of proportion; missing operand supplied by context.",
+        "reading_status": "resolved"
+      }
     },
     {
       "id": "Y43",
