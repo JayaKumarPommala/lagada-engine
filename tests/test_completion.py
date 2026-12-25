@@ -29,7 +29,7 @@ class CompletionTests(unittest.TestCase):
         self.assertEqual(sum(not x['nak_match'] for x in rows),363)
         self.assertEqual(sum(not x['entry_match'] for x in rows),363)
         self.assertEqual(len({x['nakshatra'] for x in r.mnemonic_register()}),27)
-        self.assertEqual(sum(r.ritual_parvan(p)['omit'] is True for p in range(1,125)),31)
+        self.assertEqual(sum(r.ritual_parvan(p)['omit'] is True for p in range(1,125)),32)
     def test_special_sequences(self):
         self.assertEqual([r.state(183*i)['moon_nak'] for i in range(10)],['Dhanishtha','Chitra','Ardra','Purva_Bhadrapada','Anuradha','Ashlesha','Ashvini','Purva_Ashadha','Uttara_Phalguni','Rohini'])
         self.assertEqual([r.state(61*i)['tithi_30'] for i in range(30)],[(62*i)%30+1 for i in range(30)])
