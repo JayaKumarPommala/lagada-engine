@@ -24,3 +24,18 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(len({(x['verse'],x['pada']) for x in d['loci']}),len(d['loci']))
         self.assertEqual(d['verse_entries'],len({x['verse'] for x in d['loci']}))
         self.assertTrue(all(x['printed_page'] in (26,27,31,32) for x in d['loci']))
+
+    def test_variant_discriminator(self):
+        from lagadha_rules import bhamsa,bhadanakala
+        rows=json.loads((root/'docs/data/variant_numeric_audit.json').read_text())['rows']
+        self.assertEqual(len(rows),124)
+        matches={72:0,73:0}
+        for x in rows:
+            p=x['P']; q,r=divmod(bhamsa(p)[1],8)
+            exact=bhadanakala(p)['exact_kala']
+            self.assertEqual(x['exact'],exact)
+            for k in (72,73):
+                value=(19*q-k*r)%603
+                self.assertEqual(x[f'reading_{k}'],value)
+                matches[k]+=value==exact
+        self.assertEqual(matches,{72:16,73:124})
