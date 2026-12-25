@@ -170,6 +170,13 @@
         "equation": "Ayana sequence as Y9.",
         "interpretation": "R variant cannot be silently replaced by Y reading.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          46
+        ],
+        "note": "Part B uses प्रथमम् and proposes a correction to the repetition wording; Part A R8 prints द्विगुणम् in parentheses. The five tithi labels are corroborated by Y9 and the exact grid, not by silently changing R.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -193,6 +200,14 @@
         "equation": "Solar ṛtu=27/6=9/2 sectors.",
         "interpretation": "Deity markers denote lunar nakṣatras at ayana beginnings; check names against the separate register. R witness-specific analysis above.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          38,
+          46
+        ],
+        "note": "The Part B reading अर्धपञ्चमभः means four-and-a-half sectors, applies to solar or lunar nominal ṛtu. GRETIL's अर्थपञ्चम differs.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -257,11 +272,21 @@
       "status": "selected grammatical note; full padaccheda/anvaya pending",
       "grammar_audit": {
         "padaccheda": "त्र्यंशः | भशेषः | दिवसांशभागः | चतुर्दशः | च | अपि | अनीय | भिन्नम् | भार्धे | अधिके | च | अपि | गते | परः | अंशः | द्वौ | उत्तमैकम् | प्नवकैरवेद्यम्",
-        "anvaya": "[दूषितपाठः; याजुष २७ इत्यनेन तुलना अपेक्षिता।]",
-        "morphology": "Difficult final sequence in GRETIL. No certified padaccheda or anvaya.",
-        "equation": "See Y27 exact and approximate lanes.",
-        "interpretation": "Reading unresolved; no grammatical proof claimed.",
-        "reading_status": "unresolved"
+        "anvaya": "[सम्पादितार्थः] दिवसांशभागेषु भशेषः त्र्यंशः [स्यात्]। भार्धे गते परः अंशः [योज्यः], उत्तमे द्वौ [इति]। [चतुर्दशसम्बन्धः अन्तिमपाठश्च संदिग्धौ।]",
+        "morphology": "त्र्यंशः — third part; भशेषः — excess associated with asterisms; गते — locative absolute; परः अंशः — one further part; द्वौ — two (dual). GRETIL's last words remain corrupt. INSA Part A prints restored words and Part B uses a shared R12/Y27 reading.",
+        "equation": "Exact: 124d/366 parts. Tested approximations: floor(d/3)+floor(d/183), or round(d/3)+floor(d/183).",
+        "interpretation": "Sastry explains the extra annual sidereal rotation of 124 parts. The daily third misses two parts over a year; compensate at the two half-year boundaries. His 122-day result is 41. That example does not uniquely establish an integer rounding algorithm for every day. No civil days are inserted.",
+        "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          24,
+          26,
+          64,
+          65
+        ],
+        "variant": "Printed R12 has multiple editorial restorations; retain GRETIL as a distinct witness. The clause containing fourteen and the final navaka expression are not independently resolved.",
+        "certainty": "computational interpretation supported; grammar remains marked according to reading_status"
       }
     },
     {
@@ -354,6 +379,13 @@
         "equation": "1 nāḍikā=201/20 kalās; 2 per muhūrta; 603 per day.",
         "interpretation": "Restored text and number morphology not uniform; exact unit system corroborates reading. R witness-specific analysis above.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          37
+        ],
+        "note": "The 603-kalā system is corroborated by two nāḍikās per muhūrta and thirty muhūrtas per civil day. Keep witness-specific irregularities.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -377,6 +409,13 @@
         "equation": "2 nāḍikās/muhūrta; 50 palas/āḍhaka; Y24 volume separate.",
         "interpretation": "Do not harmonize R increase with Y decrease.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          37
+        ],
+        "note": "The R wording says वर्धते; Y24 reduces the droṇa by three kuḍavas. Sastry notes lack of adequate relations in the R text. Do not force identical volume rules.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -400,6 +439,13 @@
         "equation": "Lunar transit=610/603 days; solar transit=13+5/9 days; kāṣṭhā=5 akṣaras.",
         "interpretation": "Base 603 is contextual; नवमानि editorial restoration against transmitted उत्तमानि. R witness-specific analysis above.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          42
+        ],
+        "note": "Sastry adopts नवमानि over the transmitted Y उत्तमानि; the GRETIL नवभानि is a separate reading. 122/9 days follows from the cycle.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -423,6 +469,14 @@
         "equation": "67 lunar sidereal months ×6=402 lunar ṛtus; 1835×27=49545 schematic lagnas.",
         "interpretation": "First multiplier inferred from rise count; not physical ascendant.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          42,
+          43
+        ],
+        "note": "गण replaces गुण in the edition and स्तर्यान् is restored from a solar-related reading. The numbers are verified independently; lunar ṛtus are nominal.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -515,6 +569,13 @@
         "equation": "Interpretive accumulation P/2 tithis; exact remainder (−15P) mod62.",
         "interpretation": "The word is दिनभाग, not अर्धतिथि. Half-tithi reading is Sastry's interpretation, not explicit literal terminology. R witness-specific analysis above.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          65
+        ],
+        "note": "दिनभागानाम् is not अर्धतिथि. Sastry's P/2 accumulation pertains to a nominal four-parvan season. Use the normalized exact remainder, not an addition to elapsed civil time.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -925,6 +986,13 @@
         "equation": "186 tithis per ayana; current tithi labels 1,7,13,19,25 repeat.",
         "interpretation": "Dark-fortnight labels 4 and 10; final phrase and R variant not fully resolved.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          46
+        ],
+        "note": "युग्माद्यम् in the printed verse explains why the even-numbered starts occur in the dark fortnight; repeated five-item sequence is the editor's reconstruction.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -948,6 +1016,14 @@
         "equation": "Solar ṛtu=27/6=9/2 sectors.",
         "interpretation": "Deity markers denote lunar nakṣatras at ayana beginnings; check names against the separate register.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          38,
+          46
+        ],
+        "note": "The deity markers name lunar nakṣatras at ayana beginnings. The final half-fifth expression denotes 4½ sectors per ṛtu.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -966,11 +1042,21 @@
       "status": "working transcription; full padaccheda/anvaya pending",
       "grammar_audit": {
         "padaccheda": "एकान्तरे | अह्नि | मासे | च | पूर्वान् | कृत्वा | आदि(म्) | उत्तरः | अर्धयोः | पञ्चवर्षाणाम् | (ऋतू) | पञ्चदशाष्टमे",
-        "anvaya": "पूर्वान् कृत्वा … [पाठः संदिग्धः; पूर्णान्वयो न निश्चितः।]",
-        "morphology": "कृत्वा absolutive of कृ; अह्नि, मासे locatives; पञ्चवर्षाणाम् genitive plural; numerical ending is difficult.",
-        "equation": "Exact comparator only: d=61i; T=62i.",
-        "interpretation": "Do not attribute the exact seasonal grid to a settled grammatical parsing of this verse.",
-        "reading_status": "unresolved"
+        "anvaya": "[व्याख्यानानुसारम्] पञ्चवर्षाणाम् अर्धयोः पूर्वाम् [ऋतुं] कृत्वा एकान्तरे मासे अह्नि च उत्तरः [ऋतुः] [भवति]। अष्टमे पञ्चदश [तिथिः]। [पाठभेदाः सन्ति।]",
+        "morphology": "अर्धयोः dual genitive/locative, both halves; कृत्वा absolutive; उत्तरः next; एकान्तरे मासे अह्नि च interpreted as alternate month and day/tithi; अष्टमे locative eighth; पञ्चदश fifteen. INSA commentary proposes ऋदु from मृदु, understood as a contraction of ऋतुद्यु.",
+        "equation": "One ṛtu = 2 lunations + 2 tithis = 62 tithis = 61 days; ordinal n begins at T=62(n−1).",
+        "interpretation": "Within each half-yuga, 15 seasons span 930 tithis. The eighth begins after 434 elapsed tithis, on Śukla Pūrṇimā; the first is Śiśira, the next Vasanta. This validates the numerical grid but not every word of the reconstructed verse.",
+        "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          28,
+          31,
+          47,
+          48
+        ],
+        "variant": "Part A gives a restored ऋदु/ऋतु reading; Part B explains the conjecture from मृदु. The apparatus reports competing forms, including a variant for पूर्वान्; supplied words marked in brackets.",
+        "certainty": "computational interpretation supported; grammar remains marked according to reading_status"
       }
     },
     {
@@ -994,6 +1080,13 @@
         "equation": "B=94P mod 124; B<31 ritual indicator.",
         "interpretation": "The restored first word and subtraction clause require source interpretation; not physical tithi omission.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          48
+        ],
+        "note": "The commentary takes the first pāda as a before-midday ritual criterion. It is fixed 31/124 civil day from reference sunrise, not a physical location-specific noon. Each parvan moves 30 day-parts earlier modulo 124.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1024,7 +1117,7 @@
       "recension": "Y",
       "verse": 14,
       "printed_page": 28,
-      "text": "स्युः पादोऽर्धं त्रिपाद्या या त्रिद्वयेकाह्नः (कृता) स्थितिम् । साम्येन्दोः (स्तृ)णोऽन्ये तु पर्वकाः पञ्चसम्मिताः ॥",
+      "text": "स्युः पादोऽर्धं त्रिपाद्या या त्रिद्व्येकेऽह्नः (कृता) स्थितिम् । साम्येनेन्दोः (स्तृ)णोऽन्ये तु पर्वकाः पञ्चसम्मिताः ॥",
       "script": "Devanagari",
       "witness": "Working transcription of INSA image; not diplomatic",
       "parallel": null,
@@ -1034,13 +1127,23 @@
       "rule": "quarter_asterism",
       "status": "working transcription; full padaccheda/anvaya pending",
       "grammar_audit": {
-        "padaccheda": "स्युः | पादः | अर्धम् | त्रिपाद्या | या | त्रिद्वयेकाह्नः | (कृता) | स्थितिम् | साम्येन्दोः | (स्तृ)णः | अन्ये | तु | पर्वकाः | पञ्चसम्मिताः",
-        "anvaya": "[पाद, अर्ध, त्रिपाद इत्यादयः स्पष्टाः; समग्रान्वयः संदिग्धः।]",
-        "morphology": "स्युः optative; पाद, अर्ध, त्रिपाद denote quarter, half, three quarters. Remaining syntax and restored words uncertain.",
-        "equation": "Exact checks P=31,62,93,124 → lunar fraction 31,62,93,0.",
-        "interpretation": "The checkpoint table is an exact reconstruction, not full translation.",
-        "reading_status": "unresolved"
-      }
+        "padaccheda": "स्युः | पादः | अर्धम् | त्रिपाद्या | या | त्रिद्व्येके | अह्नः | (कृता) | स्थितिम् | साम्येन | इन्दोः | (स्तृ)णः | अन्ये | तु | पर्वकाः | पञ्चसम्मिताः",
+        "anvaya": "[व्याख्यानानुसारम्] अह्नः [युगदिनराशेः] पादे अर्धे त्रिपाद्यां च इन्दोः [भांशाः] साम्येन [भवन्ति]। अन्ये तु [अंशाः] पञ्चसम्मिताः [कलाभिः मीयन्ते]। [समग्रपाठः संदिग्धः।]",
+        "morphology": "पाद, अर्ध, त्रिपाद्या — quarter, half and three quarters; इन्दोः genitive singular; साम्येन instrumental; पञ्चसम्मिताः five-measured, interpreted with the 610-kalā transit. Several restored words and syntax remain uncertain.",
+        "equation": "D=1830P/124; lunar sectors=1809P/124. At P=31,62,93,124: day parts 62,0,62,0; lunar parts 31,62,93,0; 610 kalās = 5×122.",
+        "interpretation": "Sastry explains the coincidence of whole quarter-yuga subdivisions and the need for the 603-kalā day to express lunar entry moments. The two coordinate systems have different units: 124 day parts, 124 sector parts, and 603 kalās per day. An asterism transit is 610 kalās.",
+        "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          28,
+          31,
+          52
+        ],
+        "variant": "Part A and commentary preserve emendations around कृता and स्तृणः; no diplomatic manuscript reconstruction claimed. Correct working transcription साम्येनेन्दोः according to the printed image.",
+        "certainty": "computational interpretation supported; grammar remains marked according to reading_status"
+      },
+      "previous_working_transcription": "स्युः पादोऽर्धं त्रिपाद्या या त्रिद्वयेकाह्नः (कृता) स्थितिम् । साम्येन्दोः (स्तृ)णोऽन्ये तु पर्वकाः पञ्चसम्मिताः ॥"
     },
     {
       "id": "Y15",
@@ -1270,6 +1373,13 @@
         "equation": "1 āḍhaka=50 water palas; 1 droṇa=4 āḍhakas (external conventional conversion); nāḍikā volume=61/16 āḍhaka.",
         "interpretation": "Only relative metrology; apparatus and absolute mass not specified.",
         "reading_status": "resolved"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          37
+        ],
+        "note": "The relation four āḍhakas per droṇa and 1/16 āḍhaka per kuḍava is supplied from conventional metrology; 61/16 follows.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1316,6 +1426,14 @@
         "equation": "Exact equivalent: subtract b/9 tithis from instant; complement lane separate.",
         "interpretation": "Do not claim the full original complement algorithm is grammatically settled.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          63,
+          64
+        ],
+        "note": "Sastry gives both a fuller interpretation and a simplified exact complement; the latter does not settle the final division-by-eleven phrase. Preserve the uncertainty.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1334,11 +1452,21 @@
       "status": "working transcription; full padaccheda/anvaya pending",
       "grammar_audit": {
         "padaccheda": "(त्र्यंशः) | भशेषः | दिवसांशभागः | चतुर्दशः | च | अपि | अपनीय | भिन्नम् | भार्धे | अधिके | च | अपि | गते | परः | अंशः | द्वौ | उत्तमे | तत् | नवकैः | अवे(त्य)",
-        "anvaya": "[त्र्यंश, भशेष, अंश इत्यादयः स्पष्टाः; समग्रान्वयो न निश्चितः।]",
-        "morphology": "अपनीय absolutive subtract/remove; गते locative participle; द्वौ dual; restored त्र्यंश and last phrase problematic.",
-        "equation": "Exact 124d/366 parts; approximate rounded d/3 + floor(d/183) is a reconstruction.",
-        "interpretation": "No extra civil days are implied. R12 and Y27 require independent collation.",
-        "reading_status": "unresolved"
+        "anvaya": "[सम्पादितार्थः] दिवसांशभागेषु भशेषः त्र्यंशः [स्यात्]। भिन्नम् अपनीय, भार्धे गते परः अंशः [योज्यः], उत्तमे द्वौ [इति]। [चतुर्दशसम्बन्धः पुनः परीक्षणीयः।]",
+        "morphology": "अपनीय — absolutive of apa-nī, remove; भिन्नम् fraction; भार्धे and गते locatives; द्वौ numeral dual; त्र्यंशः restored. Printed apparatus gives several alternate forms; last expression not fully transparent.",
+        "equation": "124d/366 = d/3 + d/183; compare integer shortcuts separately.",
+        "interpretation": "Shared computational interpretation with R12: daily third plus annual correction. Sastry's 122-day example obtains 41 whole parts from the exact 41⅓. The rounding and nearly-half-year language do not establish an exact unique historical algorithm.",
+        "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          29,
+          32,
+          64,
+          65
+        ],
+        "variant": "Part A Y27 and Part B text 36 are not a uniform manuscript reading. Treat integer shortcut as reconstruction, not uniquely prescribed.",
+        "certainty": "computational interpretation supported; grammar remains marked according to reading_status"
       }
     },
     {
@@ -1346,7 +1474,7 @@
       "recension": "Y",
       "verse": 28,
       "printed_page": 29,
-      "text": "त्रिंशत्यह्नां सषट्षष्टिरब्दः षट् चर्तवोऽयने । मासा द्वादश सूर्याः स्युः एतत्पञ्चगुणं युगम् ॥",
+      "text": "त्रिशत्यह्नां सषट्षष्टिरब्दः षट् चर्तवोऽयने । मासा द्वादश सूर्याः स्युः एतत्पञ्चगुणं युगम् ॥",
       "script": "Devanagari",
       "witness": "Working transcription of INSA image; not diplomatic",
       "parallel": null,
@@ -1356,13 +1484,24 @@
       "rule": "constants",
       "status": "working transcription; full padaccheda/anvaya pending",
       "grammar_audit": {
-        "padaccheda": "त्रिंशत्यह्नाम् | सषट्षष्टिः | अब्दः | षट् | च | ऋतवः | अयने | मासाः | द्वादश | सूर्याः | स्युः | एतत् | पञ्चगुणम् | युगम्",
-        "anvaya": "[अब्दः, द्वादश सूर्याः मासाः, एतत् पञ्चगुणं युगम् इत्यर्थः। प्रथमपादः पुनः परीक्षणीयः।]",
-        "morphology": "अब्दः year; द्वादश twelve; पञ्चगुण fivefold; printed first clause and ऋतु/ayana wording need careful collation.",
-        "equation": "366 days/year, 12 solar months/year, 5 years/yuga; six solar ṛtus per year derived from the model.",
-        "interpretation": "Do not translate the problematic transmitted त्रिंशत्यह्नाम् as 300 without source verification.",
-        "reading_status": "partial"
-      }
+        "padaccheda": "त्रिशति | अह्नाम् | सषट्षष्टिः | अब्दः | षट् | च | ऋतवः | अयने | मासाः | द्वादश | सूर्याः | स्युः | एतत् | पञ्चगुणम् | युगम्",
+        "anvaya": "अह्नां त्रिशति सषट्षष्टिः अब्दः [भवति]। षट् ऋतवः, अयने [द्वे], द्वादश सूर्याः मासाः स्युः। एतत् पञ्चगुणं युगम्।",
+        "morphology": "त्रिशति locative of a three-hundred expression (edited text triśatyahnām); सषट्षष्टिः with sixty-six; अयने neuter dual interpreted as two ayanas, not a locative singular governing six seasons; द्वादश twelve; पञ्चगुणम् fivefold.",
+        "equation": "366 days = 1 year = 6 solar ṛtus = 2 ayanas = 12 solar months; 5 years = 1830 days.",
+        "interpretation": "Printed Part B text 11 and translation pp38–39 support 300+66. Correct the former working transcription त्रिंशत्यह्नां (thirty) to त्रिशत्यह्नां. The dual अयने is coordinated with six seasons; the number two is implicit in the dual.",
+        "reading_status": "resolved"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          29,
+          32,
+          38,
+          39
+        ],
+        "variant": "Part A image p29 and Part B p38 consulted. Retain prior transcription in history, not as a manuscript variant.",
+        "certainty": "computational interpretation supported; grammar remains marked according to reading_status"
+      },
+      "previous_working_transcription": "त्रिंशत्यह्नां सषट्षष्टिरब्दः षट् चर्तवोऽयने । मासा द्वादश सूर्याः स्युः एतत्पञ्चगुणं युगम् ॥"
     },
     {
       "id": "Y29",
@@ -1385,6 +1524,14 @@
         "equation": "1835 sidereal risings; 1768 lunar risings; 1809 lunar sector traversals.",
         "interpretation": "Last numerical relation needs source comparison; these constants are not all literal translations.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          41,
+          42
+        ],
+        "note": "Three counts are independent: 1835 fixed-star risings, 1768 lunar risings, 1809 lunar sector transits. Last clause explained as day count less 21.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1403,11 +1550,21 @@
       "status": "working transcription; full padaccheda/anvaya pending",
       "grammar_audit": {
         "padaccheda": "पञ्चत्रिंशम् | शतम् | पौष्णम् | एकोनम् | अयनानि | ऋषेः | पर्वणाम् | स्यात् | चतुष्पादी | काष्ठानाम् | च | एव | ताः | कलाः",
-        "anvaya": "[पञ्चत्रिंशं शतम्, एकोनम्, चतुष्पादी इत्यादीनां संख्यासम्बन्धः टीकानुसारं परीक्षणीयः।]",
-        "morphology": "पञ्चत्रिंशम् शतम् 135; एकोन reduced by one; चतुष्पादी quarter/four-part expression; uncertain relations.",
-        "equation": "135 solar sectors; 134 lunar ayanas; 124 kāṣṭhās/kalā as model constants.",
-        "interpretation": "Do not pretend each term is unambiguously mapped without commentary.",
-        "reading_status": "unresolved"
+        "anvaya": "पौष्णं [भसंख्यामानम्] पञ्चत्रिंशं शतम्। ऋषेः अयनानि [तस्मात्] एकोनम्। पर्वणां चतुष्पादी स्यात्। काष्ठानां च एव ताः [चतुष्पाद्यः] कलाः।",
+        "morphology": "पञ्चत्रिंशं शतम् denotes 135; पौष्णम् denotes solar asterism count through the deity association; एकोनम् one less; ऋषेः genitive (Moon in context); चतुष्पादी four pādas; ताः refers back to the four-pāda count, per Sastry p38.",
+        "equation": "135 solar sectors; 134 lunar ayanas; 4×31=124 parvans; 4×31=124 kāṣṭhās per kalā.",
+        "interpretation": "Both the calendrical count and the time-unit count use the numerical pāda=31 established at Y12b. These are different dimensions, not an identification of a parvan with a kāṣṭhā.",
+        "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          30,
+          32,
+          38,
+          41
+        ],
+        "variant": "Part A Y30 has चतुष्पादी; Part B Text 15 uses चतुष्पादो in its reading. Numerical interpretation is clear from pp38 and 41; precise compound agreement remains open.",
+        "certainty": "computational interpretation supported; grammar remains marked according to reading_status"
       }
     },
     {
@@ -1431,6 +1588,13 @@
         "equation": "61 civil months, 62 synodic months, 67 lunar sidereal months; 30 days/civil month.",
         "interpretation": "Numerical compound segmentation remains uncertain; preserve model identity separately.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          42
+        ],
+        "note": "Civil, synodic, lunar sidereal month counts 61,62,67 are interpreted in the printed commentary; sāvana month =30 days, solar month=30½. Distinguish months from solar sidereal revolutions (5).",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1537,6 +1701,13 @@
         "equation": "Two intercalary lunations, middle/end; 60 ordinary months vs 62 total.",
         "interpretation": "Opening restored wording and conversion not fully parsed; final clause explicit.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          65
+        ],
+        "note": "Half-yuga compares 900 schematic solar days, 915 civil days and 930 tithis. Text's extra months at middle/end are explicit; month labels remain convention.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1560,6 +1731,13 @@
         "equation": "1 nāḍikā=201/20 kalās; 2 per muhūrta; 603 per day.",
         "interpretation": "Restored text and number morphology not uniform; exact unit system corroborates reading.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          37
+        ],
+        "note": "सविंशा is interpreted as 10+1/20, not 10+20, and matches 603/60.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1583,6 +1761,13 @@
         "equation": "Lunar transit=610/603 days; solar transit=13+5/9 days; kāṣṭhā=5 akṣaras.",
         "interpretation": "Base 603 is contextual; नवमानि editorial restoration against transmitted उत्तमानि.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          42
+        ],
+        "note": "Solar 13+5/9 is supported by the edited reading and 135 transits per 1830 days; five akṣaras per kāṣṭhā is separately stated.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {
@@ -1629,6 +1814,13 @@
         "equation": "Interpretive accumulation P/2 tithis; exact remainder (−15P) mod62.",
         "interpretation": "The word is दिनभाग, not अर्धतिथि. Half-tithi reading is Sastry's interpretation, not explicit literal terminology.",
         "reading_status": "partial"
+      },
+      "source_reaudit": {
+        "printed_pages": [
+          65
+        ],
+        "note": "Same distinction as R23, with संख्याय restored. At P=92, nominal deficit 46; after P=93, remaining 31. Full-yuga raw 62 is not the intercalation deficit 60.",
+        "certainty": "targeted commentary recheck; not a full critical apparatus"
       }
     },
     {

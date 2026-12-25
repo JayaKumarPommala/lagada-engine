@@ -226,3 +226,35 @@ def daylight_example_audit(P):
     x=min(d%366,366-d%366)
     return {'P':P,'seasonal_day_argument':x,'exact_daylight_muhurta':daylight(d),
             'integer_day_argument':floor(x),'integer_daylight_muhurta':12+F(2*floor(x),61)}
+
+def seasonal_y11(n):
+    """Ordinal 1..30. Exact grid corroborates Sastry pp47–48; grammar emended."""
+    if not 1<=n<=30: raise ValueError('season ordinal 1..30')
+    t=62*(n-1)
+    return {'ordinal':n,'half_yuga':(n-1)//15+1,'ordinal_in_half':(n-1)%15+1,
+            'day':F(t)*UNITS['tithi'],'elapsed_tithis':t,
+            'current_tithi_30':t%30+1,'ending_tithi_30':(t-1)%30+1 if t else None,
+            'state':state(F(t)*UNITS['tithi'])}
+
+def y14_quarter_table():
+    """Printed p52 checkpoints; day and sector parts are distinct quantities."""
+    return [quarter_asterism_rule(p) for p in (0,31,62,93,124)]
+
+def y30_relations():
+    """Printed pp38,41; numerical pada=31, not a physical unit conversion."""
+    pada=31
+    return {'solar_nakshatra_traversals':135,'lunar_ayanas':135-1,
+            'numerical_pada':pada,'parvans':4*pada,'kasthas_per_kala':4*pada}
+
+def sidereal_rounding_audit(d):
+    """R12/Y27: compare exact rotation and explicit modern rounding choices."""
+    d=F(d)
+    if not 0<=d<=366: raise ValueError('elapsed day within year')
+    exact=F(124)*d/366
+    correction=floor(d/183)
+    floor_lane=floor(d/3)+correction
+    round_lane=floor(d/3+F(1,2))+correction
+    return {'day':d,'exact_parts':exact,'floor_third_plus_step':floor_lane,
+            'rounded_third_plus_step':round_lane,'rounded_exact':floor(exact+F(1,2)),
+            'floor_error':floor_lane-exact,'round_error':round_lane-exact,
+            'continuous_identity':d/3+d/183}
