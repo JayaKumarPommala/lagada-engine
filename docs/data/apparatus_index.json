@@ -1,0 +1,1482 @@
+{
+  "edition": "Sastry–Sarma INSA 1985 Part A",
+  "source": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol19_3_10_SupplementVedangjyotishaofLagdha.pdf",
+  "scope": "All separately numbered printed apparatus entries indexed at verse and pāda level; selected variant readings only. Not all witness readings transcribed; no independent manuscript images.",
+  "pages": [
+    26,
+    27,
+    31,
+    32
+  ],
+  "manuscript_groups": {
+    "R": "A–N (14)",
+    "Y": "A–F (6)"
+  },
+  "verse_entries": 74,
+  "pada_loci": 197,
+  "loci": [
+    {
+      "verse": "R1",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R1",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R4",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R4",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R5",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R5",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R6",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R7",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R7",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R7",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R7",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R8",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R8",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R8",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R9",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R9",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R10",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R11",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R11",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R11",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R11",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R12",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R12",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R12",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R12",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R13",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R14",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R14",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R14",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R14",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R15",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R15",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R16",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R16",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R16",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R16",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R17",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R17",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R17",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R18",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R18",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R18",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R18",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R19",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R19",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R19",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R20",
+      "pada": "a",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R20",
+      "pada": "b",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R21",
+      "pada": "c",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R21",
+      "pada": "d",
+      "printed_page": 26,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R22",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R23",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R23",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R24",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R24",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R24",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R24",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R25",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R25",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R26",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R28",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R28",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R29",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R29",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R29",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R30",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R30",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R30",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R30",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R31",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R31",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R31",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R31",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R32",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R32",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R32",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R33",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R33",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R33",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R34",
+      "pada": "a",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R34",
+      "pada": "b",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R34",
+      "pada": "c",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R34",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "R35",
+      "pada": "d",
+      "printed_page": 27,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y2",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y3",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y4",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y4-0",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y5",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y8",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y9",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y9",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y9",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y10",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y10",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y10",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y10",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y11",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y11",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y11",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y12",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y12",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y12",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y12",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y13",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y13",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y13",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y13",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y14",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y14",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y14",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y14",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y15",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y15",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y15",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y16",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y16",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y16",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y16",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y17",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y17",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y17",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y17",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y18",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y18",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y18",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y18",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y19",
+      "pada": "a",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y19",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y19",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y19",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y20",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y21",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y21",
+      "pada": "c",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y22",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y22",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y23",
+      "pada": "b",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y23",
+      "pada": "d",
+      "printed_page": 31,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y24",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y25",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y25",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y25",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y26",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y26",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y26",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y26",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y27",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y27",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y27",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y27",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y28",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y28",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y28",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y28",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y29",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y29",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y29",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y29",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y30",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y30",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y30",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y31",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y31",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y31",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y31",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y32",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y33",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y34",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y34",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y34",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y34",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y35",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y36",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y36",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y37",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y37",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y37",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y37",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y38",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y38",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y38",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y38",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y39",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y39",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y39",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y40",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y40",
+      "pada": "b",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y40",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y41",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y41",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y42",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y42",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y42-0",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y42-0",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y43",
+      "pada": "a",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y43",
+      "pada": "c",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    },
+    {
+      "verse": "Y43",
+      "pada": "d",
+      "printed_page": 32,
+      "transcription_status": "indexed"
+    }
+  ],
+  "selected_variants": [
+    {
+      "verse": "R1",
+      "pada": "b",
+      "witness": "I",
+      "reading": "प्रजा",
+      "impact": "repeated word",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R1",
+      "pada": "d",
+      "witness": "M",
+      "reading": "लगधस्य",
+      "impact": "attribution reading",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R5",
+      "pada": "d",
+      "witness": "all",
+      "reading": "शुक्लो दिनं त्यजः",
+      "impact": "corrupt ending; editorial restoration",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R6",
+      "pada": "c",
+      "witness": "G",
+      "reading": "चन्द्र",
+      "impact": "lunar wording",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R8",
+      "pada": "a",
+      "witness": "all",
+      "reading": "प्रथम",
+      "impact": "in place of द्विगुणं",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R8",
+      "pada": "c",
+      "witness": "all",
+      "reading": "चैव",
+      "impact": "in place of च",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R11",
+      "pada": "c",
+      "witness": "all",
+      "reading": "द्वि",
+      "impact": "in place of त्रि",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R14",
+      "pada": "c",
+      "witness": "H,L",
+      "reading": "स्था",
+      "impact": "in place of स्वा",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R16",
+      "pada": "b",
+      "witness": "all",
+      "reading": "द्वि",
+      "impact": "in place of द्वे",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R19",
+      "pada": "b",
+      "witness": "all",
+      "reading": "गुणा",
+      "impact": "in place of emended गण",
+      "printed_page": 26,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R22",
+      "pada": "c",
+      "witness": "all",
+      "reading": "तदेव षष्ट्या",
+      "impact": "editorial restoration of sixty-one",
+      "printed_page": 27,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R22",
+      "pada": "c",
+      "witness": "F",
+      "reading": "द्विभक्तं",
+      "impact": "division wording",
+      "printed_page": 27,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R31",
+      "pada": "d",
+      "witness": "all",
+      "reading": "तथोर्ध्वं",
+      "impact": "edited half instruction",
+      "printed_page": 27,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R32",
+      "pada": "b",
+      "witness": "N",
+      "reading": "समापिनः",
+      "impact": "cycle endpoint",
+      "printed_page": 27,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R33",
+      "pada": "b",
+      "witness": "all",
+      "reading": "मासीं त्रयोदशीम्",
+      "impact": "edited full-moon/dark fortnight passage",
+      "printed_page": 27,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "R33",
+      "pada": "d",
+      "witness": "all",
+      "reading": "द्वादश्यां च",
+      "impact": "edited ordinal",
+      "printed_page": 27,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y3",
+      "pada": "d",
+      "witness": "F",
+      "reading": "यज्ञान्",
+      "impact": "plural ritual knowledge",
+      "printed_page": 31,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y4",
+      "pada": "d",
+      "witness": "E",
+      "reading": "ज्योतिषं",
+      "impact": "in place of गणितं",
+      "printed_page": 31,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y5",
+      "pada": "c",
+      "witness": "E,F",
+      "reading": "पञ्च वर्षाणि",
+      "impact": "duration wording",
+      "printed_page": 31,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y11",
+      "pada": "d",
+      "witness": "all",
+      "reading": "मृदु",
+      "impact": "in place of conjectured ऋदु",
+      "printed_page": 31,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y19",
+      "pada": "c",
+      "witness": "all",
+      "reading": "द्वि सप्तति",
+      "impact": "in place of restored त्रि",
+      "printed_page": 31,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y23",
+      "pada": "d",
+      "witness": "B",
+      "reading": "तिथि",
+      "impact": "variant of tithi wording",
+      "printed_page": 31,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y26",
+      "pada": "d",
+      "witness": "all",
+      "reading": "योगं",
+      "impact": "A reads योगो; final clause disputed",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y33",
+      "pada": "c",
+      "witness": "B,C,D",
+      "reading": "वै",
+      "impact": "omitted",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y36",
+      "pada": "c",
+      "witness": "all",
+      "reading": "स्वातिः",
+      "impact": "edited स्वाती",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y39",
+      "pada": "c",
+      "witness": "all",
+      "reading": "उत्तमानि",
+      "impact": "in place of नवमानि",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y39",
+      "pada": "c",
+      "witness": "A,E",
+      "reading": "च",
+      "impact": "in place of तु",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y40",
+      "pada": "c",
+      "witness": "all",
+      "reading": "तदेव",
+      "impact": "editorial expression",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y41",
+      "pada": "d",
+      "witness": "A",
+      "reading": "संख्या",
+      "impact": "in place of edited संख्याय",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y41",
+      "pada": "d",
+      "witness": "B-F",
+      "reading": "संख्याय",
+      "impact": "reading reported; spacing may vary",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    },
+    {
+      "verse": "Y43",
+      "pada": "d",
+      "witness": "B,C,D",
+      "reading": "सन्ततं",
+      "impact": "closing wording",
+      "printed_page": 32,
+      "status": "working selective transcription; verify against image"
+    }
+  ]
+}

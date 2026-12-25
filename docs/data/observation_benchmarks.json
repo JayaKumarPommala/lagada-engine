@@ -1,0 +1,31 @@
+{
+  "scope": "published calculations only",
+  "records": [
+    {
+      "id": "delhi-2025-01-29",
+      "type": "published_calculation",
+      "place": "New Delhi, India",
+      "date": "2025-01-29",
+      "timezone": "+05:30",
+      "sunrise": "2025-01-29T07:11:00+05:30",
+      "moonrise": "2025-01-29T07:14:00+05:30",
+      "tithi_at_sunrise": 30,
+      "source": "https://www.drikpanchang.com/panchang/day-panchang.html?date=29%2F01%2F2025",
+      "precision_minutes": 1,
+      "note": "Calculated rise times, not witnessed. Amavasya at sunrise; fails Caturdashi condition despite 3-minute delay."
+    },
+    {
+      "id": "delhi-2025-01-28",
+      "type": "published_calculation",
+      "place": "New Delhi, India",
+      "date": "2025-01-28",
+      "timezone": "+05:30",
+      "sunrise": "2025-01-28T07:11:00+05:30",
+      "moonrise": null,
+      "tithi_at_sunrise": 29,
+      "source": "https://www.drikpanchang.com/panchang/month-panchang.html?date=28%2F01%2F2025&time-format=24plushour",
+      "precision_minutes": 1,
+      "note": "Panchang sunrise-day table lists no moonrise; do not infer an observation or prior-rise time from missing event."
+    }
+  ]
+}

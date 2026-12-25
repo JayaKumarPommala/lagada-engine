@@ -33,7 +33,21 @@
         "source": "INSA 1985 Part A",
         "page": 23,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 23,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "b",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -57,7 +71,18 @@
         "source": "INSA 1985 Part A",
         "page": 23,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 23,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": false,
+        "page": null,
+        "padas": [],
+        "note": "No separately labelled variant entry located on the printed apparatus pages; this does not prove manuscript unanimity."
       }
     },
     {
@@ -81,7 +106,18 @@
         "source": "INSA 1985 Part A",
         "page": 23,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 23,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": false,
+        "page": null,
+        "padas": [],
+        "note": "No separately labelled variant entry located on the printed apparatus pages; this does not prove manuscript unanimity."
       }
     },
     {
@@ -113,7 +149,12 @@
         "source": "INSA 1985 Part A",
         "page": 23,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 23,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -124,6 +165,15 @@
         "worked_check": "(3×12+9)×2+1+2=93; use elapsed years rather than subtracting twice.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "b",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -155,7 +205,12 @@
         "source": "INSA 1985 Part A",
         "page": 23,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 23,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -166,6 +221,15 @@
         "worked_check": "Epoch conjunction in Śraviṣṭhā region; exact starting boundary is a civil-calendar convention.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -197,7 +261,20 @@
         "source": "INSA 1985 Part A",
         "page": 23,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 23,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -229,7 +306,12 @@
         "source": "INSA 1985 Part A",
         "page": 23,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 23,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -240,6 +322,17 @@
         "worked_check": "1 prastha = 4/61 nāḍikā under the relative volume model; 183×4/61=12 nāḍikās=6 muhūrtas.",
         "classification": "instruction clear; compound variant",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -278,7 +371,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -288,6 +386,16 @@
         "worked_check": "Start labels 1,7,13,19,25 repeated; not six elapsed tithis added to the civil clock.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -327,7 +435,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -338,6 +451,15 @@
         "worked_check": "27/6=9/2 sectors per nominal ṛtu; lunar nakṣatras at ayana boundaries form a separate list.",
         "classification": "instruction clear; witness variant",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "b",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -369,7 +491,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -380,6 +507,14 @@
         "worked_check": "P=93: 7×8+9×11=155→31; lunar 93. P=92 gives 20 for both.",
         "classification": "instruction clear; original wording elliptic",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -411,7 +546,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -422,6 +562,17 @@
         "worked_check": "93=11×8+5; 11×19−5×73 ≡447 mod603. Using 72 gives 452, not the exact clock value.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -463,7 +614,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -474,6 +630,17 @@
         "worked_check": "At 122 days, exact 41⅓ parts; at 183 and 366 days, 62 and 124 parts.",
         "classification": "historical rounding uncertain",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -505,7 +672,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -516,6 +688,14 @@
         "worked_check": "P=93: q=10,r=3 →31 before full-moon adjustment; full sum 93; subtract solar day-parts 62→31.",
         "classification": "instruction clear in context; R clause elliptic",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "b"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -547,7 +727,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -558,6 +743,17 @@
         "worked_check": "Five-sector progression; remainder 31 mod27=4 Viśākhā; 93 mod27=12 Bharaṇī.",
         "classification": "mnemonic variants",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -589,7 +785,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -601,6 +802,15 @@
         "worked_check": "For b=44,A=4: previous civil day and ending tithi can both hold. P93 demonstrates the same distinction.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "b",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -639,7 +849,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -650,6 +865,17 @@
         "worked_check": "603/60=201/20; 603/30=201/10.",
         "classification": "instruction clear; restored wording",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -688,7 +914,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -698,6 +929,16 @@
         "worked_check": "Two nāḍikās per muhūrta; 50 water palas per āḍhaka; no independent R droṇa-volume derivation.",
         "classification": "under-specified text",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -736,7 +977,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -746,6 +992,17 @@
         "worked_check": "Moon 60+7=67 contacts per asterism; solar 13+5/9 days; kāṣṭhā 5 gurvakṣaras.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -785,7 +1042,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -797,6 +1059,16 @@
         "worked_check": "1835×27=49,545 schematic lagna traversals; 67×6=402 lunar nominal ṛtus.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -828,7 +1100,21 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "a",
+          "b"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -860,7 +1146,12 @@
         "source": "INSA 1985 Part A",
         "page": 24,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 24,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -871,6 +1162,15 @@
         "worked_check": "447+8×7=503 kalās at P93,t8; 363 intermediate-state differences retained.",
         "classification": "instruction clear; approximation",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 26,
+        "padas": [
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -902,7 +1202,20 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -941,7 +1254,12 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -951,6 +1269,15 @@
         "worked_check": "92/2=46 tithis nominal shortfall, minus 15=31 remaining at P93.",
         "classification": "interpretive operand",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -982,7 +1309,23 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1006,7 +1349,21 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "b",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1030,7 +1387,20 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "b"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1054,7 +1424,18 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": false,
+        "page": null,
+        "padas": [],
+        "note": "No separately labelled variant entry located on the printed apparatus pages; this does not prove manuscript unanimity."
       }
     },
     {
@@ -1078,7 +1459,21 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1102,7 +1497,22 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "b",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1126,7 +1536,23 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1158,7 +1584,23 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1190,7 +1632,22 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "b",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1222,7 +1679,12 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1232,6 +1694,16 @@
         "worked_check": "Ending labels 3,9,15,21,27, twice; current labels differ by one.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1263,7 +1735,12 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1273,6 +1750,17 @@
         "worked_check": "No numeric threshold for just after sunrise. Optional clock reset requires observation.",
         "classification": "observation and commentary dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1296,7 +1784,20 @@
         "source": "INSA 1985 Part A",
         "page": 25,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 25,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 27,
+        "padas": [
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1320,7 +1821,18 @@
         "source": "INSA 1985 Part A",
         "page": 26,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 26,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": false,
+        "page": null,
+        "padas": [],
+        "note": "No separately labelled variant entry located on the printed apparatus pages; this does not prove manuscript unanimity."
       }
     },
     {
@@ -1344,7 +1856,18 @@
         "source": "INSA 1985 Part A",
         "page": 27,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 27,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": false,
+        "page": null,
+        "padas": [],
+        "note": "No separately labelled variant entry located on the printed apparatus pages; this does not prove manuscript unanimity."
       }
     },
     {
@@ -1368,7 +1891,20 @@
         "source": "INSA 1985 Part A",
         "page": 27,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 27,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1392,7 +1928,20 @@
         "source": "INSA 1985 Part A",
         "page": 27,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 27,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "b"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1416,7 +1965,20 @@
         "source": "INSA 1985 Part A",
         "page": 27,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 27,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1440,7 +2002,20 @@
         "source": "INSA 1985 Part A",
         "page": 27,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 27,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1472,7 +2047,20 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1504,7 +2092,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "previous_working_transcription": "स्वराक्रमेते सोमाकौ यदा साकं सवासवौ । स्यात्तदादि युगं माघस्तपः शुक्लोऽयनं ह्युदक् ॥",
       "independent_review": {
@@ -1516,6 +2109,12 @@
         "worked_check": "Māgha bright, Tapas, northward course; mean epoch not historical physical conjunction.",
         "classification": "instruction clear; elliptical",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": false,
+        "page": null,
+        "padas": [],
+        "note": "No separately labelled variant entry located on the printed apparatus pages; this does not prove manuscript unanimity."
       }
     },
     {
@@ -1547,7 +2146,18 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": false,
+        "page": null,
+        "padas": [],
+        "note": "No separately labelled variant entry located on the printed apparatus pages; this does not prove manuscript unanimity."
       }
     },
     {
@@ -1579,7 +2189,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1590,6 +2205,14 @@
         "worked_check": "183 days × 4/61 nāḍikā/day=12 nāḍikās; 6 muhūrtas.",
         "classification": "instruction clear; compound variant",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1628,7 +2251,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1638,6 +2266,16 @@
         "worked_check": "186 tithis per ayana; current labels 1,7,13,19,25.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1677,7 +2315,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1688,6 +2331,17 @@
         "worked_check": "27 sectors divided into six nominal ṛtus; ayana starts follow lunar sector sequence.",
         "classification": "instruction clear; contextual names",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1729,7 +2383,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "previous_working_transcription": "एकान्तरेऽह्नि मासे च पूर्वान् कृत्वादि(मु)त्तरः । अर्धयोः पञ्चवर्षाणां (ऋतू) पञ्चदशाष्टमे ॥",
       "independent_review": {
@@ -1741,6 +2400,16 @@
         "worked_check": "Two lunar months + 2 tithis; 8th start after 434 elapsed tithis.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1779,7 +2448,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "previous_working_transcription": "(द्यु)हेयं पर्व चेत्पादे पादस्त्रिंशत्तु सैकिका । भागात्मनापवृज्यां(शान्) निर्दिशेदधिको यदि ॥",
       "independent_review": {
@@ -1792,6 +2466,17 @@
         "worked_check": "Subtract 30 per parvan modulo 124; before-quarter threshold produces 32 indicators, not 30 sunrise skips.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1823,7 +2508,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1834,6 +2524,17 @@
         "worked_check": "Anuvatsara 4th year, Kārttika dark: (3×12+9)×2+1+2=93.",
         "classification": "instruction clear under emendation",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1875,7 +2576,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1886,6 +2592,17 @@
         "worked_check": "At P31,62,93 lunar parts 31,62,93; 610 kalās=5×122; other readings are not independently established.",
         "classification": "obscure syntax",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1917,7 +2634,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1928,6 +2650,16 @@
         "worked_check": "P93: 31 solar, 93 lunar; P92: 20 each.",
         "classification": "instruction clear under emendation",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -1959,7 +2691,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -1971,6 +2708,17 @@
         "worked_check": "P93: 10+21+62=93; Sun's day parts 62; rising coordinate 31.",
         "classification": "instruction clear; physical interpretation schematic",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2002,7 +2750,12 @@
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2014,6 +2767,17 @@
         "worked_check": "P93: exact entry 1371+447/603, within ending tithi despite prior civil day.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2021,7 +2785,7 @@
       "recension": "Y",
       "verse": 18,
       "printed_page": 28,
-      "text": "जौ द्रा गः खे श्वे ही रो षा । चित् मू षण् यः सू मा धा णः । रे मृ घ्रा स्वा पो जः कृ ष्यो । ह ज्ये ष्ठा इत्यृक्षा लिङ्गैः ॥",
+      "text": "जौ द्रा गः खे श्वे ही रो षा । चिन् मू षण् यः सू मा धा णः । रे मृ घ्रा स्वा पो जः कृ ष्यो । ह ज्ये ष्ठा इत्यृक्षा लिङ्गैः ॥",
       "script": "Devanagari",
       "witness": "Working transcription of INSA image; not diplomatic",
       "parallel": "R14",
@@ -2038,14 +2802,19 @@
         "interpretation": "Exact syllable segmentation has variant readings; preserve witness and reconstructed mapping separately.",
         "reading_status": "partial"
       },
-      "insa_text": "जौ द्रा गः खे श्वे ही रो षा । चित् मू षण् यः सू मा धा णः । रे मृ घ्रा स्वा पो जः कृ ष्यो । ह ज्ये ष्ठा इत्यृक्षा लिङ्गैः ॥",
+      "insa_text": "जौ द्रा गः खे श्वे ही रो षा । चिन् मू षण् यः सू मा धा णः । रे मृ घ्रा स्वा पो जः कृ ष्यो । ह ज्ये ष्ठा इत्यृक्षा लिङ्गैः ॥",
       "insa_printed_page": 28,
       "proofreading": {
         "status": "first-pass-image-comparison",
         "source": "INSA 1985 Part A",
         "page": 28,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 28,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2056,7 +2825,19 @@
         "worked_check": "27 positions; modular step five; exact parvan mapping.",
         "classification": "mnemonic variants",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
-      }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
+      },
+      "previous_insa_text": "जौ द्रा गः खे श्वे ही रो षा । चित् मू षण् यः सू मा धा णः । रे मृ घ्रा स्वा पो जः कृ ष्यो । ह ज्ये ष्ठा इत्यृक्षा लिङ्गैः ॥"
     },
     {
       "id": "Y19",
@@ -2087,7 +2868,12 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2098,6 +2884,17 @@
         "worked_check": "P93 gives 447 with 73; 452 with 72; the exact comparator supports 73.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2129,7 +2926,20 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "b"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2161,7 +2971,21 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "b",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2193,7 +3017,21 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "b",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2225,7 +3063,21 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 31,
+        "padas": [
+          "b",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2264,7 +3116,20 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2296,7 +3161,22 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2336,7 +3216,12 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2347,6 +3232,17 @@
         "worked_check": "103/9=11+4/9; complement 206/9; subtract elapsed mean tithi duration.",
         "classification": "final clause unresolved",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2388,7 +3284,12 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2399,6 +3300,17 @@
         "worked_check": "124d/366; 122 gives 41⅓, reported as 41; alternative integer lanes retained.",
         "classification": "historical rounding uncertain",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2441,7 +3353,23 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2481,7 +3409,12 @@
         "source": "INSA 1985 Part A",
         "page": 29,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 29,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2492,6 +3425,17 @@
         "worked_check": "1830+5=1835; 1830−62=1768; 1830−21=1809.",
         "classification": "instruction clear under emendation",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2533,7 +3477,12 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2544,6 +3493,16 @@
         "worked_check": "135 solar sectors, 134 lunar ayanas, 124 parvans, 124 kāṣṭhās/kalā.",
         "classification": "instruction clear; agreement uncertain",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2582,7 +3541,12 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2593,6 +3557,17 @@
         "worked_check": "61 sāvana,62 synodic,67 lunar sidereal months; 30 vs 30½ days.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2616,7 +3591,20 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2640,7 +3628,20 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2664,7 +3665,23 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2688,7 +3705,20 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2720,7 +3750,21 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "b",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2759,7 +3803,12 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2769,6 +3818,17 @@
         "worked_check": "61/62 day tithi; half-yuga 900 schematic solar days,915 civil,930 tithis. No separate half-year day insertion.",
         "classification": "instruction clear under emendation",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2807,7 +3867,12 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2818,6 +3883,17 @@
         "worked_check": "1 nāḍikā=10+1/20 kalās, not 10+20.",
         "classification": "instruction clear under emendation",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2856,7 +3932,12 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2868,6 +3949,16 @@
         "worked_check": "67 lunar sidereal revolutions; solar 122/9 days; kāṣṭhā five heavy syllables.",
         "classification": "emendation-dependent",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2899,7 +3990,22 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "b",
+          "c"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2938,7 +4044,12 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
       },
       "independent_review": {
         "printed_pages": [
@@ -2948,6 +4059,15 @@
         "worked_check": "P/2 raw accumulation; exact remaining (−15P) mod62; separate from 60-tithi intercalation deficit.",
         "classification": "interpretive operand",
         "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -2979,7 +4099,21 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": true,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -3003,7 +4137,21 @@
         "source": "INSA 1985 Part A",
         "page": 30,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 30,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     },
     {
@@ -3027,7 +4175,22 @@
         "source": "INSA 1985 Part A",
         "page": 31,
         "uncertain": false,
-        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+        "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification.",
+        "second_pass": {
+          "kind": "same-assistant fresh visual comparison, not independent human reader",
+          "pdf_page": 31,
+          "scope": "line and verse inventory; difficult glyphs not certified"
+        }
+      },
+      "apparatus_index": {
+        "printed_entry": true,
+        "page": 32,
+        "padas": [
+          "a",
+          "c",
+          "d"
+        ],
+        "note": "Printed apparatus entry located; selected readings transcribed separately. Not a complete diplomatic collation."
       }
     }
   ],
