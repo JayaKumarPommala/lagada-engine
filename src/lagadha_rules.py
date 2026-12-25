@@ -183,3 +183,20 @@ def audit_data():
             n=15*p+t
             rows.append({'P':p,'t':t,'elapsed_tithis':n,'current_tithi_30':n%30+1,'ending_tithi_30':(n-1)%30+1 if n else None,'mnemonic':a['mnemonic'],'exact':a['exact'],'nak_match':a['mnemonic']==a['exact'],'entry_match':b['shortcut_kala']==b['exact_kala']})
     return rows
+
+def solar_sector_rule(P,t=0):
+    """Y25, p62: keep the whole parvan term saparva."""
+    return F(P)+F(11*P+9*t,124)
+def quarter_asterism_rule(P):
+    """Y14, p52: quarter-yuga checkpoints and exact kala/bhaga conversion."""
+    d=event('parvan',P)
+    return {'P':P,'day_parts':124*(d%1),'lunar_parts':bhamsa(P)[1],
+            'quarter_yuga':P%31==0,'elapsed_lunar_sectors':F(1809*P,124),
+            'kala_per_day_part':F(603,124)}
+def lunar_season_state(d):
+    """Nominal lunar ayana/rtu, not terrestrial seasons, R19/Y30."""
+    d=F(d)
+    a=floor(d/UNITS['lunar_ayana']); s=floor(d/UNITS['lunar_rtu'])
+    return {'elapsed_lunar_ayanas':a,'elapsed_lunar_rtus':s,
+            'lunar_ayana':('northward' if a%2==0 else 'southward'),
+            'lunar_rtu_index':s%6+1}

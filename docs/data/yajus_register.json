@@ -1,0 +1,276 @@
+{
+  "edition": "Sastry–Sarma 1985 and digital witnesses; subject-level index only",
+  "yajus": [
+    {
+      "verse": 1,
+      "topic": "Five-year framework",
+      "status": "Context / constants",
+      "arca_parallel": "R1"
+    },
+    {
+      "verse": 2,
+      "topic": "Ritual purpose",
+      "status": "Context",
+      "arca_parallel": "R3"
+    },
+    {
+      "verse": 3,
+      "topic": "Sacrifice timing",
+      "status": "Context",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 4,
+      "topic": "Status of Jyotiṣa",
+      "status": "Context",
+      "arca_parallel": "R35"
+    },
+    {
+      "verse": 5,
+      "topic": "Yuga limits",
+      "status": "Epoch",
+      "arca_parallel": "R32"
+    },
+    {
+      "verse": 6,
+      "topic": "Conjunction epoch",
+      "status": "Epoch",
+      "arca_parallel": "R5"
+    },
+    {
+      "verse": 7,
+      "topic": "Solstices",
+      "status": "Epoch",
+      "arca_parallel": "R6"
+    },
+    {
+      "verse": 8,
+      "topic": "Daylight variation",
+      "status": "Exact schematic",
+      "arca_parallel": "R7"
+    },
+    {
+      "verse": 9,
+      "topic": "Ayana tithis",
+      "status": "Exact; emendation",
+      "arca_parallel": "R8"
+    },
+    {
+      "verse": 10,
+      "topic": "Ayana nakṣatras / ṛtu",
+      "status": "Exact; deity markers",
+      "arca_parallel": "R9"
+    },
+    {
+      "verse": 11,
+      "topic": "Season beginnings",
+      "status": "Exact; emendation",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 12,
+      "topic": "Parvan clock / omission",
+      "status": "Sastry interpretation",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 13,
+      "topic": "Parvarāśi",
+      "status": "Original arithmetic",
+      "arca_parallel": "R4"
+    },
+    {
+      "verse": 14,
+      "topic": "Asterismal fractions",
+      "status": "Exact; difficult reading",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 15,
+      "topic": "Bhāṃśa",
+      "status": "Original arithmetic",
+      "arca_parallel": "R10"
+    },
+    {
+      "verse": 16,
+      "topic": "Navaka",
+      "status": "Original arithmetic",
+      "arca_parallel": "R13"
+    },
+    {
+      "verse": 17,
+      "topic": "Entry classification",
+      "status": "Emended; sufficient tests",
+      "arca_parallel": "R15"
+    },
+    {
+      "verse": 18,
+      "topic": "Mnemonic sequence",
+      "status": "Original register",
+      "arca_parallel": "R14"
+    },
+    {
+      "verse": 19,
+      "topic": "Entry kalās",
+      "status": "Emended; 73",
+      "arca_parallel": "R11"
+    },
+    {
+      "verse": 20,
+      "topic": "Tithi nakṣatra",
+      "status": "Approximate; exact comparator",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 21,
+      "topic": "Daily entry",
+      "status": "Approximate; exact comparator",
+      "arca_parallel": "R21"
+    },
+    {
+      "verse": 22,
+      "topic": "Tithi ending",
+      "status": "Exact",
+      "arca_parallel": "R20"
+    },
+    {
+      "verse": 23,
+      "topic": "Viṣuva",
+      "status": "Exact",
+      "arca_parallel": "R31"
+    },
+    {
+      "verse": 24,
+      "topic": "Water measure",
+      "status": "Relative calibration",
+      "arca_parallel": "R17 variant"
+    },
+    {
+      "verse": 25,
+      "topic": "Solar sector",
+      "status": "Original arithmetic",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 26,
+      "topic": "Solar entry",
+      "status": "Interpreted complement",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 27,
+      "topic": "Sidereal correction",
+      "status": "Approximate; rounding convention",
+      "arca_parallel": "R12"
+    },
+    {
+      "verse": 28,
+      "topic": "Solar year",
+      "status": "Constants",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 29,
+      "topic": "Rise counts",
+      "status": "Constants",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 30,
+      "topic": "Lunar ayanas / parvans / kāṣṭhās",
+      "status": "Constants",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 31,
+      "topic": "Month systems",
+      "status": "Constants",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 32,
+      "topic": "Deities I",
+      "status": "Register",
+      "arca_parallel": "R25"
+    },
+    {
+      "verse": 33,
+      "topic": "Deities II",
+      "status": "Register",
+      "arca_parallel": "R26"
+    },
+    {
+      "verse": 34,
+      "topic": "Deities III",
+      "status": "Register",
+      "arca_parallel": "R27"
+    },
+    {
+      "verse": 35,
+      "topic": "Ritual naming",
+      "status": "Context",
+      "arca_parallel": "R28"
+    },
+    {
+      "verse": 36,
+      "topic": "Ugra / krūra",
+      "status": "Register",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 37,
+      "topic": "Extra lunations",
+      "status": "Core; naming convention",
+      "arca_parallel": "—"
+    },
+    {
+      "verse": 38,
+      "topic": "Nāḍikā / kalā",
+      "status": "Metrology",
+      "arca_parallel": "R16"
+    },
+    {
+      "verse": 39,
+      "topic": "Transit lengths / akṣara",
+      "status": "Metrology; variant",
+      "arca_parallel": "R18"
+    },
+    {
+      "verse": 40,
+      "topic": "Daytime",
+      "status": "Exact schematic",
+      "arca_parallel": "R22"
+    },
+    {
+      "verse": 41,
+      "topic": "Season remainder",
+      "status": "Shortcut + exact",
+      "arca_parallel": "R23"
+    },
+    {
+      "verse": 42,
+      "topic": "Rule of three",
+      "status": "Exact",
+      "arca_parallel": "R24"
+    },
+    {
+      "verse": 43,
+      "topic": "Closing praise",
+      "status": "Context",
+      "arca_parallel": "R30"
+    }
+  ],
+  "unnumbered": [
+    {
+      "after": 4,
+      "topic": "Jupiter-year rule",
+      "status": "interpolation per Sastry p50"
+    },
+    {
+      "after": 42,
+      "topic": "Attribution / summary",
+      "status": "context",
+      "arca_parallel": "R29"
+    }
+  ]
+}

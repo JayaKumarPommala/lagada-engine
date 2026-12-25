@@ -36,3 +36,16 @@ class CompletionTests(unittest.TestCase):
         self.assertIsNone(r.upavasatha_observation(29)['eligible'])
         self.assertTrue(r.upavasatha_observation(29,'just_after')['eligible'])
         self.assertFalse(r.upavasatha_observation(29,'before')['eligible'])
+
+    def test_y25_y14_and_lunar_seasons(self):
+        for p in range(125):
+            q=r.quarter_asterism_rule(p)
+            self.assertEqual(q['elapsed_lunar_sectors'],r.exact_positions(p)['moon_sector'])
+            for t in range(15):
+                self.assertEqual(r.solar_sector_rule(p,t),r.exact_positions(p,t)['sun_sector'])
+        self.assertEqual([r.quarter_asterism_rule(p)['lunar_parts'] for p in (31,62,93,124)],[31,62,93,0])
+        self.assertEqual(r.lunar_season_state(1830)['elapsed_lunar_ayanas'],134)
+        self.assertEqual(r.lunar_season_state(1830)['elapsed_lunar_rtus'],402)
+        self.assertEqual(r.tithi_nak(36,10)['mnemonic'],'Jyeshtha')
+        self.assertEqual(r.tithi_nak(36,10)['exact'],'Anuradha')
+        self.assertEqual(r.tithi_nak(36,10)['exact_amsa'],114)
