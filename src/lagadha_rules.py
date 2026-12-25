@@ -5,6 +5,7 @@ Indices: elapsed parvans P and tithis t are zero-based; visuva ordinal is one-ba
 from fractions import Fraction as F
 from math import floor
 from lagadha import state, event, NAK, extras
+from lagadha_validation import rational,integer,interval
 
 UNITS={'civil_day':F(1),'bhaga':F(1,124),'kala':F(1,603),
        'kastha':F(1,603*124),'matra':F(1,603*124*10),
@@ -17,10 +18,11 @@ DEITIES='Agni Prajapati Soma Rudra Aditi Brihaspati Sarpas Pitrs Bhaga Aryaman S
 DEITY=dict(zip(NAK[7:]+NAK[:7],DEITIES))
 YEARS=['Samvatsara','Parivatsara','Idavatsara','Anuvatsara','Idvatsara']
 def metrology(value,unit,target):
-    return F(value)*UNITS[unit]/UNITS[target]
+    if unit not in UNITS or target not in UNITS:raise ValueError('unsupported metrology unit')
+    return rational(value)*UNITS[unit]/UNITS[target]
 def parvarasi(y,m,p):
     """R4/Y13; ordinary elapsed months convention, not adhika month input."""
-    if not (0<=y<=5 and 0<=m<12 and p in (0,1)): raise ValueError('ordinary calendar coordinates')
+    integer(y,'year',0,5);integer(m,'month',0,11);integer(p,'fortnight',0,1)
     b=24*y+2*m+p
     if b>120: raise ValueError('outside yuga')
     return b+2*(b//60)
@@ -28,19 +30,23 @@ def parvan_end(P):
     d=event('parvan',P)
     return {'day':floor(d),'bhaga':(94*P)%124,'instant':d}
 def bhamsa(P):
+    P=integer(P,'parvan')
     q,r=divmod(P,12)
     s=(8*q+11*r)%124
     return s,(s+62*(P%2))%124
 def navaka(P):
+    P=integer(P,'parvan')
     q,r=divmod(P,9)
     h=(q+7*r+62*(q%2)+62*(P%2))%124
     rise=(h-94*P)%124
     return {'hour_angle_parts':h,'rising_parts':rise,'schematic_lagna_sectors':F(27*rise,124)}
 def javadi(b):
     """R14–15/Y17–18; residue 0 represents item 27."""
+    b=integer(b,'bhamsa')
     i=(b-1)%27
     return NAK[(5+5*i)%27]
 def exact_positions(P,t=0):
+    P=integer(P,'parvan');t=integer(t,'tithi_offset',0,14)
     d=event('tithi',15*P+t)
     sun=F(135,1830)*d; moon=F(1809,1830)*d
     return {'instant':d,'sun_sector':sun,'moon_sector':moon,
@@ -64,22 +70,23 @@ def daily_bhadana(P,t):
     return {'shortcut_kala':(b['shortcut_kala']+7*t)%603,
             'exact_start':start,'exact_kala':603*(start%1)}
 def tithi_end_parts(P,t):
+    P=integer(P,'parvan');t=integer(t,'tithi_offset',0,14)
     return (94*P-2*t)%124
 def solar_nak_start(P,t):
     x=exact_positions(P,t)
     return x['instant']-x['sun_amsa']/9*UNITS['tithi']
 def sidereal_correction(d):
-    """R12/Y27. Explicit floor approximation, not an extra civil day."""
-    d=F(d)
+    """R12/Y27. Rounded-third plus step reconstruction; not an extra civil day."""
+    d=rational(d,'day')
     return {'exact_parts':124*d/366,'shortcut_parts':floor(d/3+F(1,2))+floor(d/183)}
 def seasonal_remainder(P):
-    return (-15*P)%62
+    return (-15*integer(P,'parvan'))%62
 def daylight(d):
-    d=F(d)%366
+    d=rational(d,'day')%366
     return 12+2*min(d,366-d)/61
 def visuva(n):
     """R31/33, Y23: nth midpoint of ayana; tithi END, not current tithi."""
-    if not 1<=n<=10: raise ValueError('ordinal 1..10')
+    integer(n,'visuva_ordinal',1,10)
     t=93*(2*n-1); p,r=divmod(t,15)
     return {'ordinal':n,'day':event('tithi',t),'elapsed_tithi':t,
             'completed_parvans':p,'tithi_after_parvan':r,'ending_tithi_30':(t-1)%30+1}
@@ -89,18 +96,22 @@ def special_days():
             'visuva':[visuva(i) for i in range(1,11)]}
 def syzygy_omission_indicator(P):
     """Y12 quarter-day criterion; distinct from fixed-sunrise omission."""
-    return parvan_end(P)['bhaga']<31
+    P=integer(P,'parvan',0)
+    if P==0:return None  # epoch is not a completed parvan
+    return ritual_parvan(P)['omit']
 def complete_extra_months(s,e):
     """Closed containment of whole lunations; endpoint policy explicit."""
-    s,e=F(s),F(e)
+    s,e=interval(s,e)
     return [(i,a,b) for i,a,b in extras(s-UNITS['lunation'],e) if s<=a and b<=e]
 def upavasatha(tithi_30,moonrise_after_sunrise):
     """R34 observational predicate; no local horizon model or timing invented."""
-    if moonrise_after_sunrise is None: return None
-    return tithi_30==29 and bool(moonrise_after_sunrise)
+    integer(tithi_30,'tithi',1,30)
+    if moonrise_after_sunrise is not None and type(moonrise_after_sunrise) is not bool:raise ValueError('moonrise relation must be bool or None')
+    if tithi_30!=29:return False
+    return moonrise_after_sunrise
 def corrected_clock(d,extra_day_per_yuga=False):
     """Sastry p67 interpretation only: insert non-reckoned day, don't change rates."""
-    d=F(d)
+    d=rational(d,'day')
     if not extra_day_per_yuga: return d
     q,r=divmod(d,1831)
     if r>=1830: return None
@@ -114,7 +125,9 @@ KRURA={'Magha','Svati','Jyeshtha','Mula','Bharani'}
 UNITS.update({'savana_month':F(30),'sidereal_lunar_month':F(1830,67),'solar_day_360':F(61,60),'lunar_ayana':F(915,67),'lunar_rtu':F(305,67),'pada_of_day':F(1,4),'pada_of_kala':F(1,603*4)})
 def proportional(known_quantity,known_result,target_quantity):
     """R24/Y42, pp.40–41."""
-    return F(known_result)*F(target_quantity)/F(known_quantity)
+    q=rational(known_quantity,'known_quantity')
+    if not q:raise ValueError('known quantity cannot be zero')
+    return rational(known_result)*rational(target_quantity)/q
 def mnemonic_register():
     return [{'index':i,'symbol':SYMBOLS[i-1],'nakshatra':javadi(i),'deity':DEITY[javadi(i)],'classification':'ugra' if javadi(i) in UGRA else 'krura' if javadi(i) in KRURA else 'not listed in Y36'} for i in range(1,28)]
 def nak_entry_classification(P):
@@ -133,7 +146,7 @@ def ritual_parvan(P):
     """Y12, pp.48–49. Equality 31 is not resolved by Sastry's wording.
     P=0 is an epoch, not a completed parvan. Never use as sunrise kshaya.
     """
-    if P<1: raise ValueError('positive completed parvan required')
+    integer(P,'completed_parvan',1)
     a=parvan_end(P)['bhaga']
     return {'P':P,'parts':a,'quarter':a//31+1,
             'omit':True if a<31 else False if a>31 else None,
@@ -156,10 +169,10 @@ def solar_entry_shortcut(P,t):
     return {'quotient':q,'remainder':r,'partial_complement':partial,'total_complement':total,'days_back':days,'start':start}
 def adhika_parvarasi(slot,fortnight):
     """Explicit elapsed parvan at start of an intercalary fortnight."""
-    if slot not in (1,2) or fortnight not in (0,1): raise ValueError('slot 1/2, fortnight 0/1')
+    integer(slot,'adhika_slot',1,2);integer(fortnight,'fortnight',0,1)
     return (60 if slot==1 else 122)+fortnight
 def year_name(n):
-    if not 1<=n<=5: raise ValueError('year 1..5')
+    integer(n,'year_ordinal',1,5)
     return ['Samvatsara','Parivatsara','Idavatsara','Anuvatsara','Id_Udvatsara'][n-1]
 def clepsydra():
     """Y24 and Sastry p37: relative volume in adhaka, not SI calibration."""
@@ -167,8 +180,8 @@ def clepsydra():
 def upavasatha_observation(tithi_30,moonrise_relation=None,magha_first_day=False):
     """R34 p66–67: explicit observational categories, no invented threshold."""
     if moonrise_relation not in (None,'just_after','before','other'): raise ValueError('unknown relation')
-    if not 1<=tithi_30<=30: raise ValueError('tithi 1..30')
-    return {'eligible':None if moonrise_relation is None else tithi_30==29 and moonrise_relation=='just_after',
+    integer(tithi_30,'tithi',1,30)
+    return {'eligible':False if tithi_30!=29 else None if moonrise_relation is None else moonrise_relation=='just_after',
             'ud_drsta':None if moonrise_relation is None else moonrise_relation=='before',
             'magha_link': 'Shravana/Sravishtha transition; Sastry note 4 proposes optional intercalary day' if magha_first_day else None,
             'observation_required':moonrise_relation is None}
@@ -195,7 +208,7 @@ def quarter_asterism_rule(P):
             'kala_per_day_part':F(603,124)}
 def lunar_season_state(d):
     """Nominal lunar ayana/rtu, not terrestrial seasons, R19/Y30."""
-    d=F(d)
+    d=rational(d,'day')
     a=floor(d/UNITS['lunar_ayana']); s=floor(d/UNITS['lunar_rtu'])
     return {'elapsed_lunar_ayanas':a,'elapsed_lunar_rtus':s,
             'lunar_ayana':('northward' if a%2==0 else 'southward'),
@@ -229,7 +242,7 @@ def daylight_example_audit(P):
 
 def seasonal_y11(n):
     """Ordinal 1..30. Exact grid corroborates Sastry pp47–48; grammar emended."""
-    if not 1<=n<=30: raise ValueError('season ordinal 1..30')
+    integer(n,'season_ordinal',1,30)
     t=62*(n-1)
     return {'ordinal':n,'half_yuga':(n-1)//15+1,'ordinal_in_half':(n-1)%15+1,
             'day':F(t)*UNITS['tithi'],'elapsed_tithis':t,
@@ -248,7 +261,7 @@ def y30_relations():
 
 def sidereal_rounding_audit(d):
     """R12/Y27: compare exact rotation and explicit modern rounding choices."""
-    d=F(d)
+    d=rational(d,'day')
     if not 0<=d<=366: raise ValueError('elapsed day within year')
     exact=F(124)*d/366
     correction=floor(d/183)

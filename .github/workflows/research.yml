@@ -10,6 +10,10 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    env:
+      LAGADHA_LOG_FILE: logs/lagadha.jsonl
+      LAGADHA_LOG_LEVEL: INFO
+      PYTHONUNBUFFERED: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,6 +30,14 @@ jobs:
           python -m playwright install --with-deps chromium
       - name: Compare browser output against Python
         run: python tests/browser_parity.py
+      - name: Upload diagnostic logs (including failed builds)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lagadha-diagnostics
+          path: logs/
+          if-no-files-found: warn
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
           name: lagadha-research-site
