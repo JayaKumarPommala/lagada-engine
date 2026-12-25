@@ -35,7 +35,7 @@ try:
         def navigate(section):
             link=page.locator(f'#atlas-nav a[data-section="{section}"]')
             if not link.is_visible():
-                link.locator('xpath=ancestor::div[contains(@class,"nav-group")][1]').locator('.group-toggle').click()
+                link.locator('xpath=ancestor::div[@data-nav-group][1]').locator('.group-toggle').click()
             link.click()
             expect(page.locator(f'#{section}')).to_be_visible()
         navigate('wheel')
@@ -54,8 +54,21 @@ try:
         page.locator('#nav-search').fill('Apollo')
         expect(page.locator('#atlas-nav a[href="#apollo-bidirectional"]')).to_be_visible()
         page.locator('#nav-search').fill('')
+        assert page.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==0
+        page.locator('#atlas-nav [data-nav-group="Use cases"] .group-toggle').click()
+        page.get_by_role('button',name='Subtopics for Worldwide events').click()
+        expect(page.locator('#atlas-nav a[href="#apollo-bidirectional"]')).to_be_visible()
+        page.locator('#atlas-nav [data-nav-group="Reference library"] .group-toggle').click()
+        expect(page.locator('#atlas-nav a[href="#apollo-bidirectional"]')).to_be_hidden()
+        page.get_by_role('button',name='Subtopics for PDFs, documents & authors').click()
+        expect(page.locator('#atlas-nav a[href="#reference-authors"]')).to_be_visible()
+        page.locator('#atlas-nav [data-nav-group="Use cases"] .group-toggle').click()
+        expect(page.locator('#atlas-nav a[href="#apollo-bidirectional"]')).to_be_hidden()
+        assert page.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==1
         page.locator('#sidebar-width-toggle').click()
         expect(page.locator('#atlas-nav')).to_be_hidden()
+        expect(page.locator('#sidebar-width-toggle')).to_be_visible()
+        expect(page.locator('#sidebar-width-toggle')).to_have_attribute('aria-expanded','false')
         page.locator('#sidebar-width-toggle').click()
         expect(page.locator('#atlas-nav')).to_be_visible()
         # Exercise the actual UI update callback for every day, then compare rendered table cells.
@@ -176,6 +189,32 @@ try:
         expect(page.locator('#Y1')).to_be_visible()
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1')
         emit(log,logging.INFO,'browser.react_ui.passed',translations=81)
+        # Simulate branch-published HTML with no Vite assets: block module scripts without HTTP errors.
+        fallback=browser.new_page(viewport={'width':1440,'height':900})
+        fallback.route('**/ui/**',lambda route:route.fulfill(status=200,content_type='application/javascript',body=''))
+        fallback.goto('http://127.0.0.1:8765/docs/')
+        fallback.wait_for_function("document.documentElement.dataset.fallbackReady==='true'")
+        assert fallback.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==0
+        fallback.locator('#atlas-nav [data-nav-group="Start here"] .group-toggle').click()
+        fallback.locator('#atlas-nav a[data-section="wheel"]').click()
+        expect(fallback.locator('#wheel')).to_be_visible()
+        fallback.locator('#atlas-nav [data-nav-group="Use cases"] .group-toggle').click()
+        expect(fallback.locator('#atlas-nav a[data-section="wheel"]')).to_be_hidden()
+        fallback.get_by_role('button',name='Subtopics for Worldwide events').click()
+        fallback.locator('#atlas-nav a[href="#apollo-bidirectional"]').click()
+        expect(fallback.locator('#world-use-cases')).to_be_visible()
+        fallback.locator('#sidebar-width-toggle').click()
+        expect(fallback.locator('#atlas-nav')).to_be_hidden()
+        fallback.locator('#sidebar-width-toggle').click()
+        expect(fallback.locator('#atlas-nav')).to_be_visible()
+        fallback.set_viewport_size({'width':390,'height':844})
+        fallback.locator('#menu-toggle').click()
+        fallback.locator('#atlas-nav [data-nav-group="Start here"] .group-toggle').click()
+        fallback.locator('#atlas-nav a[data-section="core"]').click()
+        expect(fallback.locator('#core')).to_be_visible()
+        expect(fallback.locator('#atlas-nav')).to_be_hidden()
+        fallback.close()
+        emit(log,logging.INFO,'browser.navigation_fallback.passed')
         assert not errors,errors
         assert not failed_requests,failed_requests
         emit(log,logging.INFO,'browser.validation.passed',runtime_errors=len(errors),failed_http_responses=len(failed_requests))
