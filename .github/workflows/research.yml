@@ -16,6 +16,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build.py
+      - name: Install browser validation
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Compare browser output against Python
+        run: python tests/browser_parity.py
       - uses: actions/upload-artifact@v4
         with:
           name: lagadha-research-site

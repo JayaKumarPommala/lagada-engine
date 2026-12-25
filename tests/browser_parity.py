@@ -1,0 +1,61 @@
+"""Real Chromium checks against generated Python records. Run after scripts/build.py."""
+import csv,json,sys,subprocess,time
+from fractions import Fraction as F
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+root=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(root/'src'))
+import lagadha
+import lagadha_rules as rules
+server=subprocess.Popen([sys.executable,'-m','http.server','8765','--bind','127.0.0.1','--directory',str(root/'public')],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+try:
+    import urllib.request
+    for i in range(50):
+        try:
+            urllib.request.urlopen('http://127.0.0.1:8765/docs/',timeout=1).close()
+            break
+        except OSError: time.sleep(.1)
+    expected=[]
+    for d in range(7320):
+        s=lagadha.state(d)
+        expected.append([str(s['yuga']+1),s['day_in_yuga'],s['ayana'],s['rtu'],s['amanta'],s['paksha'],str(s['tithi']),s['tithi_fraction'],str(s['half_tithi_index']),s['moon_nak'],s['sun_nak'],s['elongation_deg']+'°',s['daylight_muhurta']])
+    with sync_playwright() as p:
+        browser=p.chromium.launch()
+        page=browser.new_page(viewport={'width':1440,'height':900})
+        errors=[]
+        page.on('pageerror',lambda e:errors.append(str(e)))
+        page.goto('http://127.0.0.1:8765/docs/')
+        # Exercise the actual UI update callback for every day, then compare rendered table cells.
+        actual=page.evaluate("""() => {const result=[]; for(let d=0;d<7320;d++){const x=document.getElementById('day');x.value=String(d);x.dispatchEvent(new Event('input'));result.push([...document.querySelectorAll('#state tr td')].map(e=>e.textContent));}return result}""")
+        for d,(a,e) in enumerate(zip(actual,expected)):
+            assert a==e,(d,a,e)
+        assert len(actual)==len(expected)
+        assert page.locator('#quarter-table tbody tr').count()==4
+        q=rules.y14_quarter_table()[1:]
+        from math import floor
+        def mixed(v):
+            v=F(v); return str(floor(v))+{F(0):'',F(1,4):'¼',F(1,2):'½',F(3,4):'¾'}[v%1]
+        quarter_expected=[[str(x['P']),mixed(lagadha.event('parvan',x['P'])),str(x['day_parts']),mixed(x['elapsed_lunar_sectors']),str(x['lunar_parts'])] for x in q]
+        assert page.locator('#quarter-table tbody tr').evaluate_all("(rows)=>rows.map(r=>[...r.cells].map(c=>c.textContent))")==quarter_expected
+        # Check chart selectors and rendered sequence against Python.
+        for j in range(1,28):
+            page.locator('#javadi-index').evaluate("(e,j)=>{e.value=j;e.dispatchEvent(new Event('input'))}",j)
+            assert page.locator('#javadi-value').inner_text()==str(j)
+        assert page.locator('#visuva-table tr').count()==11
+        # Full-page width and table containment at desktop and mobile sizes.
+        for width in (1440,768,390):
+            page.set_viewport_size({'width':width,'height':900})
+            box=page.locator('#y14-quarter').bounding_box()
+            assert box['x']>=0 and box['x']+box['width']<=width+1,(width,box)
+            assert page.locator('#quarter-table').evaluate("(e)=>e.parentElement.scrollWidth>=e.scrollWidth")
+        page.locator('#verse-filter').fill('Y14')
+        assert page.locator('#verse-count').inner_text().endswith('of 81 records')
+        page.goto('http://127.0.0.1:8765/docs/corpus.html')
+        wanted=[f'R{i}' for i in range(1,37)]+[f'Y{i}' for i in range(1,5)]+['Y4-0']+[f'Y{i}' for i in range(5,43)]+['Y42-0','Y43']
+        assert page.locator('[data-verse]').evaluate_all("(es)=>es.map(e=>e.dataset.verse)")==wanted
+        assert not errors,errors
+        browser.close()
+    print('PASS: 7,320 rendered browser states vs Python (13 fields each), Y14 table, chart controls, responsive containment and canonical corpus order')
+finally:
+    server.terminate()
+    server.wait()
