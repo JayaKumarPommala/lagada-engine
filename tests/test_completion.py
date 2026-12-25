@@ -1,0 +1,38 @@
+import unittest,sys
+from pathlib import Path
+from fractions import Fraction as F
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
+import lagadha_rules as r
+class CompletionTests(unittest.TestCase):
+    def test_source_examples(self):
+        self.assertEqual([r.parvan_end(p)['bhaga'] for p in (37,43,54,68)],[6,74,116,68])
+        self.assertEqual(r.sidereal_correction(122)['shortcut_parts'],41)
+        self.assertEqual(r.seasonal_shortcut(93)['remaining_mod_62'],31)
+        self.assertEqual(r.seasonal_shortcut(92)['accumulated_half_tithis'],46)
+        self.assertEqual(r.solar_entry_shortcut(93,8)['total_complement'],F(206,9))
+        self.assertEqual(r.clepsydra()['nadika_adhaka'],F(61,16))
+        self.assertEqual(r.proportional(124,1830,37),r.parvan_end(37)['instant'])
+        self.assertEqual(r.adhika_parvarasi(1,0),60)
+        self.assertEqual(r.adhika_parvarasi(2,1),123)
+    def test_exhaustive(self):
+        for p in range(1,125):
+            x=r.nak_entry_classification(p)
+            if x['text_tithi_guarantee'] and not x['start_at_boundary']: self.assertTrue(x['exact_in_ending_tithi'])
+            if x['text_previous_day_guarantee']: self.assertLess(x['exact_day_offset'],0)
+            self.assertEqual(r.bhadanakala(p)['shortcut_kala'],r.bhadanakala(p)['exact_kala'])
+            self.assertEqual(r.seasonal_shortcut(p)['remaining_mod_62'],r.seasonal_remainder(p))
+            self.assertEqual(r.navaka(p)['rising_parts'],(-25*p)%124)
+            for t in range(15):
+                self.assertEqual(r.solar_entry_shortcut(p,t)['start'],r.solar_nak_start(p,t))
+        rows=r.audit_data()
+        self.assertEqual(len(rows),1860)
+        self.assertEqual(sum(not x['nak_match'] for x in rows),363)
+        self.assertEqual(sum(not x['entry_match'] for x in rows),363)
+        self.assertEqual(len({x['nakshatra'] for x in r.mnemonic_register()}),27)
+        self.assertEqual(sum(r.ritual_parvan(p)['omit'] is True for p in range(1,125)),31)
+    def test_special_sequences(self):
+        self.assertEqual([r.state(183*i)['moon_nak'] for i in range(10)],['Dhanishtha','Chitra','Ardra','Purva_Bhadrapada','Anuradha','Ashlesha','Ashvini','Purva_Ashadha','Uttara_Phalguni','Rohini'])
+        self.assertEqual([r.state(61*i)['tithi_30'] for i in range(30)],[(62*i)%30+1 for i in range(30)])
+        self.assertIsNone(r.upavasatha_observation(29)['eligible'])
+        self.assertTrue(r.upavasatha_observation(29,'just_after')['eligible'])
+        self.assertFalse(r.upavasatha_observation(29,'before')['eligible'])

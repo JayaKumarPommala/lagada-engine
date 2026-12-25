@@ -38,6 +38,18 @@ def serial(x):
 rule_data={'units_days':rules.UNITS,'deities':rules.DEITY,'special_days':rules.special_days(),'parvans':[{'P':p,'ending':rules.parvan_end(p),'bhamsa':rules.bhamsa(p),'navaka':rules.navaka(p),'bhadana':rules.bhadanakala(p),'seasonal_remainder':rules.seasonal_remainder(p),'omission_indicator':rules.syzygy_omission_indicator(p)} for p in range(125)],'tithi_rules':[{'P':p,'t':t,'exact':rules.exact_positions(p,t),'nak':rules.tithi_nak(p,t),'bhadana':rules.daily_bhadana(p,t),'ending_parts':rules.tithi_end_parts(p,t),'solar_start':rules.solar_nak_start(p,t)} for p in range(124) for t in range(15)]}
 for target in [out/'docs'/'data'/'rules.json',out/'data'/'rules.json']:
     target.write_text(json.dumps(rule_data,default=serial,ensure_ascii=False,indent=2)+'\n')
+# Expanded audit: all numeric outputs are generated, not hard-coded charts.
+audit={'constants':rules.yuga_constants(),'mnemonic_register':rules.mnemonic_register(),'parvan_entry':[rules.nak_entry_classification(p) for p in range(1,125)],'ritual_parvan':[rules.ritual_parvan(p) for p in range(1,125)],'seasonal':[rules.seasonal_shortcut(p) for p in range(125)],'tithi_comparison':rules.audit_data(),'clepsydra':rules.clepsydra(),'sidereal':[{'day':d,**rules.sidereal_correction(d)} for d in range(367)]}
+(out/'docs'/'data'/'audit.json').write_text(json.dumps(audit,default=serial,ensure_ascii=False,indent=2)+'\n')
+import csv
+for length in (4758,4764):
+    target=out/'docs'/'data'/f'exile_complete_{length}.csv'
+    with target.open('w',newline='') as f:
+        w=csv.writer(f); w.writerow(['start','end','extra_starts','complete_extra_months','internal_boundaries'])
+        for s in range(7320-length+1):
+            e=s+length
+            whole=rules.complete_extra_months(s,e)
+            if len(whole)==5: w.writerow([s,e,len(rules.extras(s,e)),len(whole),sum(s<i<e for i in (1830,3660,5490))])
 manifest={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.rglob('*')) if p.is_file() and p.name!='manifest.json'}
 (out/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
 print('Site built; files:',len(manifest))

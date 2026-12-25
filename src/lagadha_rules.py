@@ -71,13 +71,13 @@ def solar_nak_start(P,t):
 def sidereal_correction(d):
     """R12/Y27. Explicit floor approximation, not an extra civil day."""
     d=F(d)
-    return {'exact_parts':124*d/366,'shortcut_parts':floor(d/3)+floor(d/183)}
+    return {'exact_parts':124*d/366,'shortcut_parts':floor(d/3+F(1,2))+floor(d/183)}
 def seasonal_remainder(P):
     return (-15*P)%62
 def daylight(d):
     d=F(d)%366
     return 12+2*min(d,366-d)/61
-def viṣuva(n):
+def visuva(n):
     """R31/33, Y23: nth midpoint of ayana; tithi END, not current tithi."""
     if not 1<=n<=10: raise ValueError('ordinal 1..10')
     t=93*(2*n-1); p,r=divmod(t,15)
@@ -86,7 +86,7 @@ def viṣuva(n):
 def special_days():
     return {'ayana':[{'ordinal':i+1,**state(183*i)} for i in range(10)],
             'rtu':[{'ordinal':i+1,**state(61*i)} for i in range(30)],
-            'visuva':[viṣuva(i) for i in range(1,11)]}
+            'visuva':[visuva(i) for i in range(1,11)]}
 def syzygy_omission_indicator(P):
     """Y12 quarter-day criterion; distinct from fixed-sunrise omission."""
     return parvan_end(P)['bhaga']<31
@@ -105,3 +105,81 @@ def corrected_clock(d,extra_day_per_yuga=False):
     q,r=divmod(d,1831)
     if r>=1830: return None
     return 1830*q+r
+
+# Backward-compatible spelling; the ASCII API is preferred.
+viṣuva=visuva
+SYMBOLS='Jau Drā Gaḥ Khe Śve Hiḥ Ro Śā Cit Mū Śa Nyaḥ Sū Mā Dhāḥ Naḥ Re Mṛ Ghāḥ Svā Paḥ Jaḥ Kṛ Syaḥ Ha Jye Sthāḥ'.split()
+UGRA={'Ardra','Chitra','Vishakha','Shravana','Ashvini'}
+KRURA={'Magha','Svati','Jyeshtha','Mula','Bharani'}
+UNITS.update({'savana_month':F(30),'sidereal_lunar_month':F(1830,67),'solar_day_360':F(61,60),'lunar_ayana':F(915,67),'lunar_rtu':F(305,67),'pada_of_day':F(1,4),'pada_of_kala':F(1,603*4)})
+def proportional(known_quantity,known_result,target_quantity):
+    """R24/Y42, pp.40–41."""
+    return F(known_result)*F(target_quantity)/F(known_quantity)
+def mnemonic_register():
+    return [{'index':i,'symbol':SYMBOLS[i-1],'nakshatra':javadi(i),'deity':DEITY[javadi(i)],'classification':'ugra' if javadi(i) in UGRA else 'krura' if javadi(i) in KRURA else 'not listed in Y36'} for i in range(1,28)]
+def nak_entry_classification(P):
+    """R15/Y17, pp.56–57: sufficient conditions, not biconditionals.
+    The second criterion follows Sastry's emendation of the corrupt ending.
+    """
+    x=exact_positions(P); b=bhamsa(P)[1]; d=x['instant']
+    a=parvan_end(P)['bhaga']; start=bhadanakala(P)['exact_start']
+    return {'P':P,'nak_parts':b,'day_parts':a,
+            'text_tithi_guarantee':b<=62,
+            'text_previous_day_guarantee':b>a,
+            'exact_in_ending_tithi':d-UNITS['tithi']<=start<d,
+            'exact_day_offset':floor(start)-floor(d),
+            'start_at_boundary':start==d}
+def ritual_parvan(P):
+    """Y12, pp.48–49. Equality 31 is not resolved by Sastry's wording.
+    P=0 is an epoch, not a completed parvan. Never use as sunrise kshaya.
+    """
+    if P<1: raise ValueError('positive completed parvan required')
+    a=parvan_end(P)['bhaga']
+    return {'P':P,'parts':a,'quarter':a//31+1,
+            'omit':True if a<31 else False if a>31 else None,
+            'boundary_31':a==31}
+def next_ritual_omission(P):
+    for n in range(max(1,P),max(1,P)+125):
+        if ritual_parvan(n)['omit'] is True: return n
+    raise AssertionError('cycle must contain first-quarter endings')
+def seasonal_shortcut(P):
+    """R23/Y41 p65: each four-parvan block is short by two tithis."""
+    q,r=divmod(P,4); raw=2*q-15*r
+    return {'nominal_completed_seasons':q,'accumulated_half_tithis':F(4*q,2),
+            'unreduced_remaining':raw,'remaining_mod_62':raw%62}
+def solar_entry_shortcut(P,t):
+    """Y26 p63: Sastry's simplified complement; retain fractional parts."""
+    x=exact_positions(P,t); b=x['sun_amsa']; q,r=divmod(b,9)
+    partial=F(2*r,9); total=2*q+partial
+    days=(b+total)/11
+    start=x['instant']+total/124-days
+    return {'quotient':q,'remainder':r,'partial_complement':partial,'total_complement':total,'days_back':days,'start':start}
+def adhika_parvarasi(slot,fortnight):
+    """Explicit elapsed parvan at start of an intercalary fortnight."""
+    if slot not in (1,2) or fortnight not in (0,1): raise ValueError('slot 1/2, fortnight 0/1')
+    return (60 if slot==1 else 122)+fortnight
+def year_name(n):
+    if not 1<=n<=5: raise ValueError('year 1..5')
+    return ['Samvatsara','Parivatsara','Idavatsara','Anuvatsara','Id_Udvatsara'][n-1]
+def clepsydra():
+    """Y24 and Sastry p37: relative volume in adhaka, not SI calibration."""
+    return {'adhaka_water_palas':50,'drona_adhaka':4,'kudava_adhaka':F(1,16),'nadika_adhaka':F(61,16),'nadika_water_palas':F(1525,8),'daily_daylight_increment_prastha':1,'daily_daylight_increment_nadika':F(4,61)}
+def upavasatha_observation(tithi_30,moonrise_relation=None,magha_first_day=False):
+    """R34 p66–67: explicit observational categories, no invented threshold."""
+    if moonrise_relation not in (None,'just_after','before','other'): raise ValueError('unknown relation')
+    if not 1<=tithi_30<=30: raise ValueError('tithi 1..30')
+    return {'eligible':None if moonrise_relation is None else tithi_30==29 and moonrise_relation=='just_after',
+            'ud_drsta':None if moonrise_relation is None else moonrise_relation=='before',
+            'magha_link': 'Shravana/Sravishtha transition; Sastry note 4 proposes optional intercalary day' if magha_first_day else None,
+            'observation_required':moonrise_relation is None}
+def yuga_constants():
+    return {'civil_days':1830,'solar_years':5,'savana_months':61,'synodic_months':62,'lunar_sidereal_months':67,'solar_months':60,'parvans':124,'tithis':1860,'sidereal_risings':1835,'lunar_risings':1768,'lunar_nakshatra_traversals':1809,'solar_nakshatra_traversals':135,'lunar_ayanas':134,'lunar_rtus':402,'solar_rtus':30,'solar_ayanas':10,'schematic_lagnas':49545}
+def audit_data():
+    """Every tithi-boundary state once, P=0..123, t=0..14."""
+    rows=[]
+    for p in range(124):
+        for t in range(15):
+            x=exact_positions(p,t); a=tithi_nak(p,t); b=daily_bhadana(p,t)
+            n=15*p+t
+            rows.append({'P':p,'t':t,'elapsed_tithis':n,'current_tithi_30':n%30+1,'ending_tithi_30':(n-1)%30+1 if n else None,'mnemonic':a['mnemonic'],'exact':a['exact'],'nak_match':a['mnemonic']==a['exact'],'entry_match':b['shortcut_kala']==b['exact_kala']})
+    return rows
