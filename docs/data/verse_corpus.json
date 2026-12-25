@@ -114,6 +114,16 @@
         "page": 23,
         "uncertain": false,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          51,
+          52
+        ],
+        "grammatical_resolution": "निरेकं is reduction by one from the ordinal year; the R first line differs from the rearranged common text. The original sequence is supported by Y13 and the worked example; a literal parse of द्वादशार्धाब्दम् remains uncertain.",
+        "worked_check": "(3×12+9)×2+1+2=93; use elapsed years rather than subtracting twice.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -146,6 +156,16 @@
         "page": 23,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          45,
+          46
+        ],
+        "grammatical_resolution": "सोमार्कौ and सवासवौ are duals. तपः denotes the named seasonal month Tapas; do not parse it as ascetic heat. R's restored ending is absent from unanimous manuscript reading in the apparatus.",
+        "worked_check": "Epoch conjunction in Śraviṣṭhā region; exact starting boundary is a civil-calendar convention.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -210,6 +230,16 @@
         "page": 23,
         "uncertain": false,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          37,
+          44
+        ],
+        "grammatical_resolution": "उदग्गतौ and दक्षिणे form contrasting temporal conditions. तौ refers to increase and decrease. The water measure is a daily increment, whereas षण्मुहूर्ती denotes the total change.",
+        "worked_check": "1 prastha = 4/61 nāḍikā under the relative volume model; 183×4/61=12 nāḍikās=6 muhūrtas.",
+        "classification": "instruction clear; compound variant",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -249,6 +279,15 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          46
+        ],
+        "grammatical_resolution": "प्रथमम् is the shared commentary reading; R Part A has द्विगुणम् bracketed despite manuscript प्रथमम्. The final repeated sequence uses ca dviḥ, not caiva, in Sastry's interpretation.",
+        "worked_check": "Start labels 1,7,13,19,25 repeated; not six elapsed tithis added to the civil clock.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -289,6 +328,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          38,
+          46
+        ],
+        "grammatical_resolution": "अर्धपञ्चम means half of the fifth beyond four, i.e. 4½; printed R has an editorial म, GRETIL अर्थ differs. Deity nouns are coordinated nominatives, not numerical multipliers.",
+        "worked_check": "27/6=9/2 sectors per nominal ṛtu; lunar nakṣatras at ayana boundaries form a separate list.",
+        "classification": "instruction clear; witness variant",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -321,6 +370,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          53,
+          54
+        ],
+        "grammatical_resolution": "ऊनः is the remainder in the division by twelve, not a negative offset. शुक्ले refers to the full-moon parvan, ऐन्दवाः restricts the 62-part addition to lunar fractions.",
+        "worked_check": "P=93: 7×8+9×11=155→31; lunar 93. P=92 gives 20 for both.",
+        "classification": "instruction clear; original wording elliptic",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -353,6 +412,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          58,
+          59
+        ],
+        "grammatical_resolution": "उद्वपेत् is removal in the mathematical context, contrasting with आवाप. The R last quarter makes the operation per unit of remainder clearer. Apparatus shows द्वि versus restored त्रि.",
+        "worked_check": "93=11×8+5; 11×19−5×73 ≡447 mod603. Using 72 gives 452, not the exact clock value.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -395,6 +464,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          64,
+          65
+        ],
+        "grammatical_resolution": "अपनीय relates to removing fractional part; चतुर्दश refers to days within a parvan in the editor's reading. Both additions are angular parts, not civil days. The exact historical rounding remains uncertain.",
+        "worked_check": "At 122 days, exact 41⅓ parts; at 183 and 366 days, 62 and 124 parts.",
+        "classification": "historical rounding uncertain",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -427,6 +506,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          54,
+          55
+        ],
+        "grammatical_resolution": "ऊर्ध्वम् after the fifteenth tithi denotes parvan ending. ऊनांशद्व्यधिकेन is interpreted as two fewer than nine, hence seven per remainder. R only gives the first portion of Y16.",
+        "worked_check": "P=93: q=10,r=3 →31 before full-moon adjustment; full sum 93; subtract solar day-parts 62→31.",
+        "classification": "instruction clear in context; R clause elliptic",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -459,6 +548,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          56,
+          57
+        ],
+        "grammatical_resolution": "The syllables are mnemonic identifiers taken from names or deities. Their order is textual, but damaged syllables differ among witnesses. Do not assign Sanskrit case endings to all symbols.",
+        "worked_check": "Five-sector progression; remainder 31 mod27=4 Viśākhā; 93 mod27=12 Bharaṇī.",
+        "classification": "mnemonic variants",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -491,6 +590,17 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          56,
+          57,
+          58
+        ],
+        "grammatical_resolution": "R उत्तरे offers locative agreement where Y उत्तराः is problematic. Its last quarter is displaced/corrupt per Sastry; the day-part condition comes from the Y restoration. A sufficient condition is not a biconditional.",
+        "worked_check": "For b=44,A=4: previous civil day and ending tithi can both hold. P93 demonstrates the same distinction.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -530,6 +640,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          37,
+          39
+        ],
+        "grammatical_resolution": "द्वे नाडिके dual gives two per muhūrta; the 603-kalā relation corroborates सविंशा as a twentieth increment, not twenty extra kalās.",
+        "worked_check": "603/60=201/20; 603/30=201/10.",
+        "classification": "instruction clear; restored wording",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -569,6 +689,15 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          37
+        ],
+        "grammatical_resolution": "वर्धते is an increase; unlike Y24, this witness does not state a reduction from droṇa with adequate conversion relations. Leave the full R volume instruction unresolved.",
+        "worked_check": "Two nāḍikās per muhūrta; 50 water palas per āḍhaka; no independent R droṇa-volume derivation.",
+        "classification": "under-specified text",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -608,6 +737,15 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          42
+        ],
+        "grammatical_resolution": "नवमानि is supported by the printed R reading, not GRETIL नवभानि. भयुक् सोमः refers to contact with each asterism 67 times in a yuga in the commentary, not itself the duration 610 kalās. Separate derived transit from the verse's direct count.",
+        "worked_check": "Moon 60+7=67 contacts per asterism; solar 13+5/9 days; kāṣṭhā 5 gurvakṣaras.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -648,6 +786,17 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          42,
+          43,
+          44
+        ],
+        "grammatical_resolution": "गण rather than गुण is an emendation meaning the group of 27, not a numeral encoded by bhūtasaṅkhyā. स्तर्यान् is restored from a solar-looking reading to designate stellar months.",
+        "worked_check": "1835×27=49,545 schematic lagna traversals; 67×6=402 lunar nominal ṛtus.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -712,6 +861,16 @@
         "page": 24,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          60,
+          61
+        ],
+        "grammatical_resolution": "प्रक्षिपेत् clearly directs addition. तत्समूहः is printed after an editorial restoration, whereas the Y clause has युक्त्वा. The computation loosely takes one tithi as one day.",
+        "worked_check": "447+8×7=503 kalās at P93,t8; 363 intermediate-state differences retained.",
+        "classification": "instruction clear; approximation",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -783,6 +942,15 @@
         "page": 25,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          65
+        ],
+        "grammatical_resolution": "पर्वणि पर्वणि is a distributive locative. दिनभागानाम् does not explicitly name tithi. The half-tithi interpretation is justified by 62−60=2 over four nominal parvans; do not confuse it with intercalation.",
+        "worked_check": "92/2=46 tithis nominal shortfall, minus 15=31 remaining at P93.",
+        "classification": "interpretive operand",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1055,6 +1223,15 @@
         "page": 25,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          47
+        ],
+        "grammatical_resolution": "The commentary corrects trayodaśīm to the full-moon/dark-fortnight sequence and dvādaśyām to dvādaśīm for agreement with adverbial accusatives. The edited reading and exact model agree.",
+        "worked_check": "Ending labels 3,9,15,21,27, twice; current labels differ by one.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1087,6 +1264,15 @@
         "page": 25,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          67
+        ],
+        "grammatical_resolution": "उदितः चन्द्रमाः and उपैति indicate the Moon coming into daylight; यथा sets the observed condition. The second half is explained via a suggested intercalary day by Sastry, not an explicit count in the verse.",
+        "worked_check": "No numeric threshold for just after sunrise. Optional clock reset requires observation.",
+        "classification": "observation and commentary dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1320,7 +1506,17 @@
         "uncertain": false,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
       },
-      "previous_working_transcription": "स्वराक्रमेते सोमाकौ यदा साकं सवासवौ । स्यात्तदादि युगं माघस्तपः शुक्लोऽयनं ह्युदक् ॥"
+      "previous_working_transcription": "स्वराक्रमेते सोमाकौ यदा साकं सवासवौ । स्यात्तदादि युगं माघस्तपः शुक्लोऽयनं ह्युदक् ॥",
+      "independent_review": {
+        "printed_pages": [
+          45,
+          46
+        ],
+        "grammatical_resolution": "सोमार्कौ and सवासवौ dual; Tapas is the solar seasonal month. The clause's calendar nouns are understood with the onset of the yuga.",
+        "worked_check": "Māgha bright, Tapas, northward course; mean epoch not historical physical conjunction.",
+        "classification": "instruction clear; elliptical",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      }
     },
     {
       "id": "Y7",
@@ -1384,6 +1580,16 @@
         "page": 28,
         "uncertain": false,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          37,
+          44
+        ],
+        "grammatical_resolution": "घर्मवृद्धिः and क्षपाह्रासः are coordinate opposites; अपाम् प्रस्थः supplies the water measure. अयनेन is instrumental of interval.",
+        "worked_check": "183 days × 4/61 nāḍikā/day=12 nāḍikās; 6 muhūrtas.",
+        "classification": "instruction clear; compound variant",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1423,6 +1629,15 @@
         "page": 28,
         "uncertain": false,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          46
+        ],
+        "grammatical_resolution": "The commentary identifies the fourth and tenth as even starts in the dark fortnight. The repeated cycle is supported by the restored ca dviḥ, not uncritically by a corrupt last compound.",
+        "worked_check": "186 tithis per ayana; current labels 1,7,13,19,25.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1463,6 +1678,16 @@
         "page": 28,
         "uncertain": false,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          38,
+          46
+        ],
+        "grammatical_resolution": "अर्धपञ्चम is 4½. The deity sequence includes Dhātā interpreted as Aryaman in the commentary; it identifies ayana nakṣatras rather than a second number system.",
+        "worked_check": "27 sectors divided into six nominal ṛtus; ayana starts follow lunar sector sequence.",
+        "classification": "instruction clear; contextual names",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1506,7 +1731,17 @@
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
       },
-      "previous_working_transcription": "एकान्तरेऽह्नि मासे च पूर्वान् कृत्वादि(मु)त्तरः । अर्धयोः पञ्चवर्षाणां (ऋतू) पञ्चदशाष्टमे ॥"
+      "previous_working_transcription": "एकान्तरेऽह्नि मासे च पूर्वान् कृत्वादि(मु)त्तरः । अर्धयोः पञ्चवर्षाणां (ऋतू) पञ्चदशाष्टमे ॥",
+      "independent_review": {
+        "printed_pages": [
+          47,
+          48
+        ],
+        "grammatical_resolution": "अर्धयोः dual locates the two halves; अष्टमे and पञ्चदश specify ordinal and tithi. The proposed ऋदु contraction remains editorial.",
+        "worked_check": "Two lunar months + 2 tithis; 8th start after 434 elapsed tithis.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      }
     },
     {
       "id": "Y12",
@@ -1546,7 +1781,18 @@
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
       },
-      "previous_working_transcription": "(द्यु)हेयं पर्व चेत्पादे पादस्त्रिंशत्तु सैकिका । भागात्मनापवृज्यां(शान्) निर्दिशेदधिको यदि ॥"
+      "previous_working_transcription": "(द्यु)हेयं पर्व चेत्पादे पादस्त्रिंशत्तु सैकिका । भागात्मनापवृज्यां(शान्) निर्दिशेदधिको यदि ॥",
+      "independent_review": {
+        "printed_pages": [
+          48,
+          49,
+          50
+        ],
+        "grammatical_resolution": "हेयम् is a gerundive of omission; यदि/चेत् conditional. The pāda number 31 is explicit, but the restored द्यु and implied computation are interpretive.",
+        "worked_check": "Subtract 30 per parvan modulo 124; before-quarter threshold produces 32 indicators, not 30 sunrise skips.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
+      }
     },
     {
       "id": "Y13",
@@ -1578,6 +1824,16 @@
         "page": 28,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          51,
+          52
+        ],
+        "grammatical_resolution": "निरेक refers to year ordinal minus one; गतसंयुतम् adds elapsed parvans in the year. Repetition षष्ट्या षष्ट्या is distributive, add द्वाभ्याम् for each sixty.",
+        "worked_check": "Anuvatsara 4th year, Kārttika dark: (3×12+9)×2+1+2=93.",
+        "classification": "instruction clear under emendation",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1620,6 +1876,16 @@
         "page": 28,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          52,
+          53
+        ],
+        "grammatical_resolution": "Quarter, half and three-quarter terms are recognizable, but the final padas do not provide an unambiguous literal formula. The commentator explicitly acknowledges obscurity.",
+        "worked_check": "At P31,62,93 lunar parts 31,62,93; 610 kalās=5×122; other readings are not independently established.",
+        "classification": "obscure syntax",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1652,6 +1918,16 @@
         "page": 28,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          53,
+          54
+        ],
+        "grammatical_resolution": "ऊनः means division remainder. ऐन्दवाः is lunar; शुक्ले qualifies full-moon case. अर्धम् is half the 124 sector parts, not half a tithi.",
+        "worked_check": "P93: 31 solar, 93 lunar; P92: 20 each.",
+        "classification": "instruction clear under emendation",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1684,6 +1960,17 @@
         "page": 28,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          54,
+          55,
+          56
+        ],
+        "grammatical_resolution": "अयुजे means odd quotient; आवापः is addition; पौलस्त्येऽस्तंगते refers to Moon setting at full moon. There are two distinct 62-part additions.",
+        "worked_check": "P93: 10+21+62=93; Sun's day parts 62; rising coordinate 31.",
+        "classification": "instruction clear; physical interpretation schematic",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1716,6 +2003,17 @@
         "page": 28,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          56,
+          57,
+          58
+        ],
+        "grammatical_resolution": "पूर्वार्धे sufficient; अधिकः governs ablative द्युभागेभ्यः. The latter describes earlier civil day, not necessarily earlier lunar tithi. The second clause is restored.",
+        "worked_check": "P93: exact entry 1371+447/603, within ending tithi despite prior civil day.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1748,6 +2046,16 @@
         "page": 28,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          56,
+          57
+        ],
+        "grammatical_resolution": "लिङ्गैः labels symbolic syllables. Normalized symbols use the editorial table; no claim that individual transmitted variants all resolve.",
+        "worked_check": "27 positions; modular step five; exact parvan mapping.",
+        "classification": "mnemonic variants",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -1780,6 +2088,16 @@
         "page": 29,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          58,
+          59
+        ],
+        "grammatical_resolution": "त्रिसप्ततिम् is the editor's restored seventy-three, replacing seventy-two. उद्वपेत् subtracts; ऊन indicates the remainder.",
+        "worked_check": "P93 gives 447 with 73; 452 with 72; the exact comparator supports 73.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2019,6 +2337,16 @@
         "page": 29,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          63,
+          64
+        ],
+        "grammatical_resolution": "नवभिर्विभज्य gives elapsed tithis; द्विरभ्यस्य gives the complement. The editor explicitly leaves the final eleven clause potentially corrupt.",
+        "worked_check": "103/9=11+4/9; complement 206/9; subtract elapsed mean tithi duration.",
+        "classification": "final clause unresolved",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2061,6 +2389,16 @@
         "page": 29,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          64,
+          65
+        ],
+        "grammatical_resolution": "चतुर्दश and rounding within parvan days are discussed in the commentary. भार्धे गते signals half the rotation reached; the two extra parts account for the annual difference.",
+        "worked_check": "124d/366; 122 gives 41⅓, reported as 41; alternative integer lanes retained.",
+        "classification": "historical rounding uncertain",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2144,6 +2482,16 @@
         "page": 29,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          41,
+          42
+        ],
+        "grammatical_resolution": "द्विषष्टिहीनः means less 62; विंशत्या सैकया is instrumental of 21. षट् or 67 must not be supplied as direct translation of the last clause.",
+        "worked_check": "1830+5=1835; 1830−62=1768; 1830−21=1809.",
+        "classification": "instruction clear under emendation",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2186,6 +2534,16 @@
         "page": 30,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          38,
+          41
+        ],
+        "grammatical_resolution": "ताः refers back to चतुष्पादी as the numerical four-pāda count; the commentary explicitly treats it as a collective compound. ऋषेः is Moon in this context.",
+        "worked_check": "135 solar sectors, 134 lunar ayanas, 124 parvans, 124 kāṣṭhās/kalā.",
+        "classification": "instruction clear; agreement uncertain",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2225,6 +2583,16 @@
         "page": 30,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          41,
+          42
+        ],
+        "grammatical_resolution": "The commentary parses the number cluster as sixty plus 1,2,7. सार्धः supplies the extra half-day of the solar month relative to the civil month.",
+        "worked_check": "61 sāvana,62 synodic,67 lunar sidereal months; 30 vs 30½ days.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2392,6 +2760,15 @@
         "page": 30,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          65
+        ],
+        "grammatical_resolution": "द्विषष्टिभागेन expresses one sixty-second; हेयम् governs subtraction from the relevant day length. The dual उपजायेते अधिमासकौ with मध्ये and अन्ते gives two months.",
+        "worked_check": "61/62 day tithi; half-yuga 900 schematic solar days,915 civil,930 tithis. No separate half-year day insertion.",
+        "classification": "instruction clear under emendation",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2431,6 +2808,16 @@
         "page": 30,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          37,
+          39
+        ],
+        "grammatical_resolution": "मुहूर्तस्य genitive and द्वे नाडिके dual; the fractional twentieth reading is corroborated by 603 kalās over 60 nāḍikās.",
+        "worked_check": "1 nāḍikā=10+1/20 kalās, not 10+20.",
+        "classification": "instruction clear under emendation",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2470,6 +2857,17 @@
         "page": 30,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          38,
+          41,
+          42
+        ],
+        "grammatical_resolution": "नवमानि replaces उत्तमानि; ससप्तकं भयुक् refers to 67 contacts per asterism. Do not claim 610 kalās is literally stated by this term.",
+        "worked_check": "67 lunar sidereal revolutions; solar 122/9 days; kāṣṭhā five heavy syllables.",
+        "classification": "emendation-dependent",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
@@ -2541,6 +2939,15 @@
         "page": 30,
         "uncertain": true,
         "note": "Working edited-text reading; editorial parentheses retained where legible. Not a diplomatic transcription or second-reader certification."
+      },
+      "independent_review": {
+        "printed_pages": [
+          65
+        ],
+        "grammatical_resolution": "दिनभागानाम् and अर्धम् do not explicitly give the unit as tithi. The half-tithi interpretation and the sum of nominal deficits follow the commentary.",
+        "worked_check": "P/2 raw accumulation; exact remaining (−15P) mod62; separate from 60-tithi intercalation deficit.",
+        "classification": "interpretive operand",
+        "conclusion": "Reviewed; mathematical interpretation retained. Textual partial status retained where the edition uses emendation, interpretive operands or uncertain grammar."
       }
     },
     {
