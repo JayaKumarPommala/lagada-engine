@@ -33,3 +33,30 @@ class WorldBenchmarkTests(unittest.TestCase):
         a=x['apollo']; d=delta(a['time'],a['new_moon'])
         self.assertEqual(floor(d*62/61)%30+1,a['local_tithi_30'])
         self.assertTrue(delta(a['first_quarter'],a['time'])>0)
+
+    def test_bidirectional_and_season_decomposition(self):
+        x=json.loads((root/'docs/data/world_use_cases.json').read_text())
+        a=x['apollo']
+        rate=360/event('month',1)
+        self.assertEqual(rate,F(744,61))
+        for r in a['phase_anchors']:
+            e=(F(r['phase_deg'])+delta(a['time'],r['time'])*rate)%360
+            self.assertAlmostEqual(float(e),r['elongation_deg'],places=8)
+            self.assertEqual(floor(e/12)+1,r['tithi_30'])
+        self.assertEqual([r['tithi_30'] for r in a['phase_anchors']],[8,7,6,7,7])
+        nearest=min(a['phase_anchors'],key=lambda r:abs(delta(a['time'],r['time'])))
+        self.assertEqual(nearest['label'],'Next first quarter')
+        s=x['season_audit']
+        drift=3*366-delta(s['local_anchor'],x['season_anchor'])
+        actual=delta(x['season_results'][-1]['time'],s['local_anchor'])
+        self.assertAlmostEqual(float(drift),s['prior_drift_days'],places=8)
+        prev=s['local_anchor']
+        for i,(r,v) in enumerate(zip(s['rows'],x['season_results']),1):
+            elapsed=delta(v['time'],s['local_anchor'])
+            self.assertAlmostEqual(float(delta(v['time'],prev)),r['actual_quarter_length_days'],places=8)
+            local=F(366*i,4)-elapsed
+            yr=(366-actual)*i/4
+            unequal=actual*i/4-elapsed
+            self.assertEqual(local,yr+unequal)
+            self.assertAlmostEqual(float(drift+local),v['error_days'],places=8)
+            prev=v['time']

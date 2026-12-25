@@ -342,12 +342,151 @@
     "local_tithi_30": 7,
     "local_elongation_deg": 76.28597449908925,
     "global_anchor_tithi_30": 28,
-    "observed_phase_bracket": "waxing crescent: between new moon and first quarter; exact physical tithi not inferred from phase bracket"
+    "observed_phase_bracket": "waxing crescent: between new moon and first quarter; exact physical tithi not inferred from phase bracket",
+    "physical_reference": {
+      "model": "Swiss Ephemeris 2.10.03 / pyswisseph 2.10.3.2, FLG_MOSEPH (4), apparent geocentric tropical ecliptic longitudes of date; UTC used as UT input at modern epoch",
+      "source": "https://www.astro.com/swisseph/swephinfo_e.htm",
+      "julian_day_ut": 2440423.345601852,
+      "sun_longitude_deg": 117.91119504940336,
+      "moon_longitude_deg": 187.8797887616509,
+      "elongation_deg": 69.96859371224754,
+      "tithi_30": 6,
+      "tithi_start_approx": "1969-07-19T23:45:18Z",
+      "tithi_end_approx": "1969-07-21T00:25:34Z",
+      "tithi_boundary_note": "Root solved at 60 and 72 degrees; UT approximated by UTC. Calculated reference, not measured elongation. Instantaneous tithi at landing, not a local sunrise-day label."
+    },
+    "phase_anchors": [
+      {
+        "label": "Previous last quarter",
+        "time": "1969-07-06T13:17:00Z",
+        "phase_deg": 270,
+        "elapsed_days": 14.29212962962963,
+        "direction": "forward",
+        "elongation_deg": 84.31712204007283,
+        "tithi_30": 8,
+        "error_deg": 14.348528327825306
+      },
+      {
+        "label": "Previous new moon",
+        "time": "1969-07-14T14:11:00Z",
+        "phase_deg": 0,
+        "elapsed_days": 6.25462962962963,
+        "direction": "forward",
+        "elongation_deg": 76.28597449908926,
+        "tithi_30": 7,
+        "error_deg": 6.317380786841795
+      },
+      {
+        "label": "Next first quarter",
+        "time": "1969-07-22T12:09:00Z",
+        "phase_deg": 90,
+        "elapsed_days": -1.660648148148148,
+        "direction": "backward",
+        "elongation_deg": 69.74553734061931,
+        "tithi_30": 6,
+        "error_deg": -0.22305637162821768
+      },
+      {
+        "label": "Next full moon",
+        "time": "1969-07-29T02:45:00Z",
+        "phase_deg": 180,
+        "elapsed_days": -8.26898148148148,
+        "direction": "backward",
+        "elongation_deg": 79.14553734061934,
+        "tithi_30": 7,
+        "error_deg": 9.176943628371873
+      },
+      {
+        "label": "Next new moon",
+        "time": "1969-08-13T05:16:00Z",
+        "phase_deg": 0,
+        "elapsed_days": -23.37384259259259,
+        "direction": "backward",
+        "elongation_deg": 74.91575591985429,
+        "tithi_30": 7,
+        "error_deg": 4.947162207606766
+      }
+    ],
+    "two_anchor_interpolation": {
+      "classification": "modern diagnostic only; not original Lagadha",
+      "elongation_deg": 71.11773995437795,
+      "tithi_30": 6
+    },
+    "selection_policy": "All anchors retained. The closest chronological phase anchor (first quarter) is chosen by elapsed time, not by physical tithi result. Other anchors disclose sensitivity. No per-anchor fitting of 744/61 degrees/day. Two-anchor interpolation is a separately labelled modern diagnostic."
   },
   "planetary_control": {
     "date": "2020-12-21",
     "event": "Jupiter–Saturn great conjunction",
     "source": "https://www.nasa.gov/solar-system/the-great-conjunction-of-jupiter-and-saturn/",
     "result": "not computable from original Sun–Moon model"
+  },
+  "season_audit": {
+    "scope": "Model limitation vs implementation: three-year accumulated drift plus local year length and unequal quarter lengths. Local 2023 solstice is a distinct diagnostic calibration, not an alteration to original engine.",
+    "local_anchor": "2023-12-22T03:27:00Z",
+    "local_anchor_source": "https://aa.usno.navy.mil/calculated/seasons?dst=false&submit=Get+Data&tz=0.00&tz_label=false&tz_sign=-1&year=2023",
+    "prior_drift_days": 2.2743055555556566,
+    "actual_solstice_to_solstice_days": 365.2451388888889,
+    "lagadha_year_days": 366,
+    "rows": [
+      {
+        "event": "March equinox",
+        "quarter": 1,
+        "actual_quarter_length_days": 88.98541666666667,
+        "actual_elapsed_days": 88.98541666666667,
+        "local_mean_error_days": 2.5145833333333343,
+        "year_length_component_days": 0.1887152777777743,
+        "unequal_quarter_component_days": 2.32586805555556,
+        "total_error_days": 4.788888888888991,
+        "model_from_local_anchor": "2024-03-22T15:27:00.000Z"
+      },
+      {
+        "event": "June solstice",
+        "quarter": 2,
+        "actual_quarter_length_days": 92.73958333333333,
+        "actual_elapsed_days": 181.725,
+        "local_mean_error_days": 1.2750000000000057,
+        "year_length_component_days": 0.3774305555555486,
+        "unequal_quarter_component_days": 0.8975694444444571,
+        "total_error_days": 3.5493055555556623,
+        "model_from_local_anchor": "2024-06-22T03:27:00.000Z"
+      },
+      {
+        "event": "September equinox",
+        "quarter": 3,
+        "actual_quarter_length_days": 93.66180555555556,
+        "actual_elapsed_days": 275.38680555555555,
+        "local_mean_error_days": -0.8868055555555543,
+        "year_length_component_days": 0.5661458333333229,
+        "unequal_quarter_component_days": -1.4529513888888914,
+        "total_error_days": 1.3875000000001023,
+        "model_from_local_anchor": "2024-09-21T15:27:00.000Z"
+      },
+      {
+        "event": "December solstice",
+        "quarter": 4,
+        "actual_quarter_length_days": 89.85833333333333,
+        "actual_elapsed_days": 365.2451388888889,
+        "local_mean_error_days": 0.7548611111110972,
+        "year_length_component_days": 0.7548611111110972,
+        "unequal_quarter_component_days": 0,
+        "total_error_days": 3.029166666666754,
+        "model_from_local_anchor": "2024-12-22T03:27:00.000Z"
+      }
+    ]
+  },
+  "capability_boundary": {
+    "original_lagadha": [
+      "mean Sun–Moon angular motion",
+      "mean tithi and parvan",
+      "equal seasonal quarters",
+      "ideal nakshatra positions and intercalation"
+    ],
+    "not_computable": [
+      "physical positions of Mercury, Venus, Mars, Jupiter or Saturn",
+      "planetary conjunctions or retrograde motion",
+      "lunar nodes and eclipse geometry, type, magnitude, path or local visibility",
+      "exact physical Sun/Moon positions, local sunrise or moonrise from mean model alone"
+    ],
+    "policy": "Planetary and physical astronomical claims in Mahabharata use cases require separately identified external ephemerides or traditional planetary models. Never attribute their output to Lagadha. The unnumbered Jupiter-year passage after Y4 is classified as an interpolation by Sastry and is not a planetary ephemeris."
   }
 }

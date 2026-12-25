@@ -16,6 +16,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/build.py
+      - name: Independently check modern physical reference
+        run: |
+          python -m pip install pyswisseph==2.10.3.2
+          python tests/physical_reference.py
       - name: Install browser validation
         run: |
           python -m pip install playwright
