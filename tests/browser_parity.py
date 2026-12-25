@@ -31,14 +31,25 @@ try:
         page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('main > section:visible').count()==1
         assert page.locator('#overview').is_visible()
-        page.locator('#atlas-nav a[data-section="wheel"]').click()
+        assert page.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==0
+        def navigate(section):
+            link=page.locator(f'#atlas-nav a[data-section="{section}"]')
+            if not link.is_visible():
+                link.locator('xpath=ancestor::div[contains(@class,"nav-group")][1]').locator('.group-toggle').click()
+            link.click()
+            expect(page.locator(f'#{section}')).to_be_visible()
+        navigate('wheel')
         expect(page.locator('#wheel')).to_be_visible()
         assert page.locator('#overview').is_hidden()
         expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_have_attribute('aria-current','page')
-        # React expand/collapse and menu search.
-        page.get_by_role('button',name='Collapse all',exact=True).click()
+        # Accordion only: starts closed, opening another group closes the first.
+        assert page.get_by_role('button',name='Expand all',exact=True).count()==0
+        assert page.get_by_role('button',name='Collapse all',exact=True).count()==0
+        page.get_by_role('button',name='Calendrical rules',exact=False).first.click()
         expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_be_hidden()
-        page.get_by_role('button',name='Expand all',exact=True).click()
+        expect(page.locator('#atlas-nav a[data-section="rules"]')).to_be_visible()
+        assert page.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==1
+        page.get_by_role('button',name='Start here',exact=False).first.click()
         expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_be_visible()
         page.locator('#nav-search').fill('Apollo')
         expect(page.locator('#atlas-nav a[href="#apollo-bidirectional"]')).to_be_visible()
@@ -63,13 +74,15 @@ try:
         assert not page.locator('#day-validation').inner_text()
         parsed=page.evaluate('''() => parseCSV('a,b\\n"a,b","c""d"\\n')''')
         assert parsed==[['a','b'],['a,b','c"d']]
-        page.locator('#atlas-nav a[data-section="files"]').click()
+        navigate('files')
         page.locator('#dataset').select_option('four_yuga_daily.csv')
         page.locator('#load').click()
         page.wait_for_function("document.getElementById('status').textContent.includes('7320 rows')")
         assert page.locator('#preview tr').count()==101
-        page.locator('#atlas-nav a[data-section="difficult-readings"]').click()
+        navigate('difficult-readings')
         assert page.locator('#quarter-table tbody tr').count()==4
+        titles=page.locator('#difficult-readings .grid > .panel > h3').all_text_contents()
+        assert titles[0].startswith('Y30') and titles[1].startswith('R12') and titles[-1].startswith('Y14'),titles
         q=rules.y14_quarter_table()[1:]
         from math import floor
         def mixed(v):
@@ -77,12 +90,12 @@ try:
         quarter_expected=[[str(x['P']),mixed(lagadha.event('parvan',x['P'])),str(x['day_parts']),mixed(x['elapsed_lunar_sectors']),str(x['lunar_parts'])] for x in q]
         assert page.locator('#quarter-table tbody tr').evaluate_all("(rows)=>rows.map(r=>[...r.cells].map(c=>c.textContent))")==quarter_expected
         # Check chart selectors and rendered sequence against Python.
-        page.locator('#atlas-nav a[data-section="javadi-visuva"]').click()
+        navigate('javadi-visuva')
         for j in range(1,28):
             page.locator('#javadi-index').evaluate("(e,j)=>{e.value=j;e.dispatchEvent(new Event('input'))}",j)
             assert page.locator('#javadi-value').inner_text()==str(j)
         assert page.locator('#visuva-table tr').count()==11
-        page.locator('#atlas-nav a[data-section="difficult-readings"]').click()
+        navigate('difficult-readings')
         # Full-page width and table containment at desktop and mobile sizes.
         for width in (1440,768,390):
             page.set_viewport_size({'width':width,'height':900})
@@ -94,7 +107,7 @@ try:
         expect(page.locator('#atlas-nav')).to_be_hidden()
         page.locator('#menu-toggle').click()
         expect(page.locator('#atlas-nav')).to_be_visible()
-        page.locator('#atlas-nav a[data-section="observations"]').click()
+        navigate('observations')
         expect(page.locator('#observations')).to_be_visible()
         assert page.locator('#atlas-nav').is_hidden()
         expect(page.locator('#menu-toggle')).to_have_attribute('aria-expanded','false')
@@ -117,24 +130,29 @@ try:
         assert any(x['event']=='calendar.invalid_day' for x in diag)
         assert any(x['event']=='observation.invalid_input' for x in diag)
         assert not any(x['level']=='error' for x in diag),diag
-        page.locator('#atlas-nav a[data-section="corpus"]').click()
+        navigate('corpus')
         page.locator('#verse-filter').fill('Y14')
         assert page.locator('#verse-count').inner_text().endswith('of 81 records')
+        navigate('philology')
+        assert page.locator('.half-tithi-figure').bounding_box()['width']<=581
+        navigate('source-library')
+        assert page.locator('#reference-editions a').count()>=4
         # Every menu item must resolve to exactly one visible panel.
         for section in page.locator('#atlas-nav [data-section]').evaluate_all('(es)=>es.map(e=>e.dataset.section)'):
-            page.locator(f'#atlas-nav a[data-section="{section}"]').click()
+            navigate(section)
             expect(page.locator(f'#{section}')).to_be_visible()
             assert page.locator('main > section:visible').count()==1,section
         page.goto('http://127.0.0.1:8765/docs/#capability-boundary')
         page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         expect(page.locator('#world-use-cases')).to_be_visible()
         expect(page.locator('#atlas-nav a[data-section="world-use-cases"]')).to_have_attribute('aria-current','page')
-        page.locator('#atlas-nav a[data-section="core"]').click()
+        navigate('core')
         page.go_back()
         expect(page.locator('#world-use-cases')).to_be_visible()
         page.goto('http://127.0.0.1:8765/docs/corpus.html')
         page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('.translation-text').count()==81
+        assert page.locator('#corpus-nav a[href="index.html#corpus"]').count()==0
         page.get_by_role('button',name='संस्कृतम्',exact=True).click()
         expect(page.locator('#R1 .translation-column')).to_be_hidden()
         page.get_by_role('button',name='English',exact=True).click()
@@ -152,6 +170,7 @@ try:
         page.set_viewport_size({'width':390,'height':844})
         expect(page.locator('#corpus-nav')).to_be_hidden()
         page.locator('#corpus-toggle').click()
+        page.locator('#corpus-nav button').first.click()
         page.locator('#corpus-nav a[href="#yajus"]').click()
         assert page.locator('#corpus-nav').is_hidden()
         expect(page.locator('#Y1')).to_be_visible()
