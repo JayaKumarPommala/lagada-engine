@@ -1,5 +1,5 @@
 """Real Chromium checks against generated Python records. Run after scripts/build.py."""
-import csv,json,sys,subprocess,time
+import csv,json,sys,subprocess,time,logging
 from fractions import Fraction as F
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -7,6 +7,8 @@ root=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(root/'src'))
 import lagadha
 import lagadha_rules as rules
+from lagadha_logging import configure_logging,get_logger,emit
+configure_logging();log=get_logger('browser')
 server=subprocess.Popen([sys.executable,'-m','http.server','8765','--bind','127.0.0.1','--directory',str(root/'public')],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 try:
     import urllib.request
@@ -22,7 +24,8 @@ try:
     with sync_playwright() as p:
         browser=p.chromium.launch()
         page=browser.new_page(viewport={'width':1440,'height':900})
-        errors=[]
+        errors=[];failed_requests=[]
+        page.on('response',lambda r:failed_requests.append(r.status) if r.url.startswith('http://127.0.0.1:8765/') and r.status>=400 else None)
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.goto('http://127.0.0.1:8765/docs/')
         # Exercise the actual UI update callback for every day, then compare rendered table cells.
@@ -30,6 +33,21 @@ try:
         for d,(a,e) in enumerate(zip(actual,expected)):
             assert a==e,(d,a,e)
         assert len(actual)==len(expected)
+        emit(log,logging.INFO,'browser.calendar_parity.passed',states=len(actual),fields_per_state=13)
+        old=page.locator('#state').inner_text()
+        page.locator('#day').fill('')
+        assert page.locator('#day-validation').inner_text()
+        assert page.locator('#state').inner_text()==old
+        page.locator('#day').fill('7320')
+        assert page.locator('#day-validation').inner_text()
+        page.locator('#day').fill('183')
+        assert not page.locator('#day-validation').inner_text()
+        parsed=page.evaluate('''() => parseCSV('a,b\\n"a,b","c""d"\\n')''')
+        assert parsed==[['a','b'],['a,b','c"d']]
+        page.locator('#dataset').select_option('four_yuga_daily.csv')
+        page.locator('#load').click()
+        page.wait_for_function("document.getElementById('status').textContent.includes('7320 rows')")
+        assert page.locator('#preview tr').count()==101
         assert page.locator('#quarter-table tbody tr').count()==4
         q=rules.y14_quarter_table()[1:]
         from math import floor
@@ -59,14 +77,26 @@ try:
         page.locator('#obs-tol').fill('')
         page.locator('#obs-run').click()
         assert 'after sunrise tolerance unspecified' in page.locator('#obs-result').inner_text()
+        page.locator('#obs-sun').fill('2025-02-30T07:11:00+05:30')
+        page.locator('#obs-run').click()
+        assert 'Invalid input' in page.locator('#obs-result').inner_text()
+        diag=page.evaluate('window.LagadhaDiagnostics.entries()')
+        assert any(x['event']=='calendar.invalid_day' for x in diag)
+        assert any(x['event']=='observation.invalid_input' for x in diag)
+        assert not any(x['level']=='error' for x in diag),diag
         page.locator('#verse-filter').fill('Y14')
         assert page.locator('#verse-count').inner_text().endswith('of 81 records')
         page.goto('http://127.0.0.1:8765/docs/corpus.html')
         wanted=[f'R{i}' for i in range(1,37)]+[f'Y{i}' for i in range(1,5)]+['Y4-0']+[f'Y{i}' for i in range(5,43)]+['Y42-0','Y43']
         assert page.locator('[data-verse]').evaluate_all("(es)=>es.map(e=>e.dataset.verse)")==wanted
         assert not errors,errors
+        assert not failed_requests,failed_requests
+        emit(log,logging.INFO,'browser.validation.passed',runtime_errors=len(errors),failed_http_responses=len(failed_requests))
         browser.close()
     print('PASS: 7,320 rendered browser states vs Python (13 fields each), Y14 table, chart controls, responsive containment and canonical corpus order')
+except Exception as exc:
+    emit(log,logging.ERROR,'browser.validation.failed',error_type=type(exc).__name__)
+    raise
 finally:
     server.terminate()
     server.wait()
