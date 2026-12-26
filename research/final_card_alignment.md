@@ -1,0 +1,1 @@
+Additional alignment pass: Half-tithi and intercalation now presents its repeated modules as cards; Jāvādi/Viṣuva provenance is a compact module; observational evidence and selected critical-apparatus blocks use aligned card pairs. Large eclipse benchmark tables and manuscript indexes intentionally remain full-width for reading and horizontal comparison.

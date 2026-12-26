@@ -52,6 +52,8 @@ try:
         expect(page.locator('#rule-appendix .appendix-shell')).to_be_visible()
         assert page.locator('#rule-appendix #appendix-table').count()==1
         assert page.locator('#source-library .reference-grid > .panel').count()==4
+        assert page.locator('#deficit .compact-grid > .panel').count()==2
+        assert page.locator('#observations .compact-grid > .panel').count()==2
         for width in (1440,1024,390):
             page.set_viewport_size({'width':width,'height':900})
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),width
