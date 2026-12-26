@@ -45,6 +45,12 @@ try:
         for v in page.locator('.verse-columns').all():
             assert v.bounding_box()['width']>300
 
+        # Return to the atlas before testing atlas-specific layout modules.
+        page.goto('http://127.0.0.1:8765/docs/#overview')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+        page.wait_for_function("document.documentElement.dataset.cardLayoutReady==='true'")
+        expect(page.locator('#overview')).to_be_visible()
+
         expect(page.locator('#core .quantity-group')).to_be_visible()
         assert page.locator('#core .quantity-group > .metric').count()==4
         assert page.locator('#wheel .split-module').count()==1

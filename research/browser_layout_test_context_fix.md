@@ -1,0 +1,1 @@
+Fixed browser test sequencing. After corpus.html validation, the test now returns to docs/#overview before atlas-specific assertions. Previous AssertionError occurred because Playwright was still on corpus.html when querying #core, which does not exist there.
