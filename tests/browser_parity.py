@@ -125,8 +125,21 @@ try:
 
         # Masonry cards should not be artificially equalized by the first/second card.
         page.set_viewport_size({'width':1440,'height':900})
-        for selector in ['#exile .floating-card','#completion .floating-card','#difficult-readings .floating-card','#javadi-visuva .floating-card']:
-            hs=[x.bounding_box()['height'] for x in page.locator(selector).all()]
+        natural_groups={
+            '#exile .floating-card':'#exile',
+            '#completion .floating-card':'#completion',
+            '#difficult-readings .floating-card':'#difficult-readings',
+            '#javadi-visuva .floating-card':'#javadi-visuva'
+        }
+        for selector,route in natural_groups.items():
+            page.goto('http://127.0.0.1:8765/docs/'+route)
+            page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+            page.wait_for_function("document.documentElement.dataset.cardLayoutReady==='true'")
+            hs=[]
+            for x in page.locator(selector).all():
+                box=x.bounding_box()
+                assert box,(selector,route,'hidden card')
+                hs.append(box['height'])
             if len(hs)>=3:
                 # Natural content height should be allowed to differ; reject a forced one-size row.
                 assert max(hs)-min(hs)>4, (selector,hs)

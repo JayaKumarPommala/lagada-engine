@@ -1,0 +1,1 @@
+Fixed second height-comparison harness bug: after the responsive loop, the natural-height comparison now navigates to each masonry section before measuring card heights. Hidden-section bounding_box=None was causing TypeError.
