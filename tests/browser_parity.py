@@ -57,6 +57,17 @@ try:
         for width in (1440,1024,390):
             page.set_viewport_size({'width':width,'height':900})
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),width
+        assert page.locator('#exile .usecase-masonry .floating-card').count()==4
+        assert page.locator('#completion .audit-masonry .floating-card').count()>=6
+        assert page.locator('#difficult-readings .reading-masonry .floating-card').count()>=2
+        assert page.locator('#exile .usecase-result').count()==1
+        page.goto('http://127.0.0.1:8765/docs/#exile')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+        cards=page.locator('#exile .floating-card').all()
+        assert len(cards)==4
+        for width in (1440,1024,390):
+            page.set_viewport_size({'width':width,'height':900})
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),width
         assert page.locator('.research-card').count()==10
         assert page.locator('.research-card').first.locator('.research-icon svg').count()==1
         assert page.locator('.research-card').first.locator('.research-metric').inner_text()!=''
