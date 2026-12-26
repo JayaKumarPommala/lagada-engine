@@ -95,8 +95,8 @@ try:
             '#difficult-readings .floating-card',
             '#javadi-visuva .floating-card',
             '#drift .panel',
-            '#critical-apparatus .panel',
-            '#observations .panel'
+            '#critical-apparatus .panel, #critical-apparatus .floating-card',
+            '#observations .floating-card'
         ]
         target_routes={
             '#exile':'#exile',

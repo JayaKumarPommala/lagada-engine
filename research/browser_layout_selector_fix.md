@@ -1,0 +1,1 @@
+Fixed selector mismatch after masonry conversion: Critical apparatus and Observations now use floating cards for their card clusters, so browser layout assertions must measure .floating-card (while the full-width apparatus table remains .panel). The prior failure was caused by asking for a panel that no longer exists in the converted card cluster.
