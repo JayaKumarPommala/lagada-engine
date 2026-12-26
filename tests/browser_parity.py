@@ -45,7 +45,7 @@ try:
         # Accordion only: starts closed, opening another group closes the first.
         assert page.get_by_role('button',name='Expand all',exact=True).count()==0
         assert page.get_by_role('button',name='Collapse all',exact=True).count()==0
-        page.get_by_role('button',name='Calendrical rules',exact=False).first.click()
+        page.get_by_role('button',name='Rules Inventory',exact=True).first.click()
         expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_be_hidden()
         expect(page.locator('#atlas-nav a[data-section="rule-inventory"]')).to_be_visible()
         assert page.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==1
@@ -162,7 +162,12 @@ try:
         page.locator('#appendix-table a[href="#rule-25"]').first.click()
         expect(page.locator('#rule-inventory')).to_be_visible()
         expect(page.locator('#rule-25')).to_be_visible()
-        assert page.locator('#rule-25 .worked-example').inner_text().find('P=93')>=0
+        assert '93 completed parvans' in page.locator('#rule-25 .worked-example').inner_text()
+        assert page.locator('#rule-25 .math-formula math').count()==2
+        assert page.locator('#rule-25 .math-formula mfrac').count()==1
+        assert page.locator('#rule-25 .math-formula mo').all_text_contents().count('⌊')==1
+        assert page.locator('#atlas-nav [data-nav-group="Calendrical rules"]').count()==0
+        assert page.locator('#atlas-nav [data-nav-group="Rules Inventory"]').count()==1
         navigate('drift')
         assert page.locator('#drift-results tbody tr').count()==4
         assert page.locator('#drift-results tbody tr').first.locator('td').last.inner_text()=='15.156200'

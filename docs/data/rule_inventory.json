@@ -233,7 +233,17 @@
       "application": "Compare time-measure references and water-clock descriptions without assuming a modern litre or kilogram conversion.",
       "qualification": "The conversion relations are supplied by conventional metrology; actual discharge rate and vessel geometry are not modeled.",
       "related_section": "#completion",
-      "anchor": "rule-05"
+      "anchor": "rule-05",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Water volume equals four minus three sixteenths, or sixty-one sixteenths āḍhakas\"><msub><mi>V</mi><mtext>nāḍikā</mtext></msub><mo>=</mo><mn>4</mn><mo>−</mo><mfrac><mn>3</mn><mn>16</mn></mfrac><mo>=</mo><mfrac><mn>61</mn><mn>16</mn></mfrac><mtext> āḍhakas</mtext></math>",
+            "description": "Water volume equals four minus three sixteenths, or sixty-one sixteenths āḍhakas"
+          }
+        ],
+        "note": "One āḍhaka corresponds to 50 palas of water; the droṇa and kuḍava conversions are contextual."
+      }
     },
     {
       "number": 6,
@@ -251,7 +261,21 @@
       "application": "Evaluate variant water-clock descriptions and decide which parts can safely enter the numerical calculation.",
       "qualification": "R17 says increase, whereas Y24 says reduction. The Y24 volume must not be attributed directly to R17.",
       "related_section": "#critical-apparatus",
-      "anchor": "rule-06"
+      "anchor": "rule-06",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Two nāḍikās per muhūrta\"><mn>2</mn><mtext> nāḍikās</mtext><mo>=</mo><mn>1</mn><mtext> muhūrta</mtext></math>",
+            "description": "Two nāḍikās per muhūrta"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Fifty palas per āḍhaka\"><mn>50</mn><mtext> palas</mtext><mo>=</mo><mn>1</mn><mtext> āḍhaka</mtext></math>",
+            "description": "Fifty palas per āḍhaka"
+          }
+        ],
+        "note": "The remaining volume relation is unresolved; do not substitute Y24's calculation."
+      }
     },
     {
       "number": 7,
@@ -270,7 +294,25 @@
       "application": "Convert an event time stated in muhūrtas, nāḍikās, kalās or fractions of a day into a common coordinate.",
       "qualification": "The number morphology has an editorial interpretation; the numerical unit system is internally consistent.",
       "related_section": "#pdf-audit",
-      "anchor": "rule-07"
+      "anchor": "rule-07",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One nāḍikā equals 201 over 20 kalās\"><mn>1</mn><mtext> nāḍikā</mtext><mo>=</mo><mfrac><mn>201</mn><mn>20</mn></mfrac><mtext> kalās</mtext></math>",
+            "description": "One nāḍikā equals 201 over 20 kalās"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One muhūrta equals two nāḍikās\"><mn>1</mn><mtext> muhūrta</mtext><mo>=</mo><mn>2</mn><mtext> nāḍikās</mtext></math>",
+            "description": "One muhūrta equals two nāḍikās"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One day equals thirty muhūrtas or 603 kalās\"><mn>1</mn><mtext> day</mtext><mo>=</mo><mn>30</mn><mtext> muhūrtas</mtext><mo>=</mo><mn>603</mn><mtext> kalās</mtext></math>",
+            "description": "One day equals thirty muhūrtas or 603 kalās"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "number": 8,
@@ -289,7 +331,21 @@
       "application": "Decode fractional event times and distinguish similar numerical expressions in Sanskrit passages.",
       "qualification": "Numerical equality does not imply physical equality of units.",
       "related_section": "#difficult-readings",
-      "anchor": "rule-08"
+      "anchor": "rule-08",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Four times thirty-one equals 124\"><mn>4</mn><mo>×</mo><mn>31</mn><mo>=</mo><mn>124</mn></math>",
+            "description": "Four times thirty-one equals 124"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One kalā equals 124 kāṣṭhās\"><mn>1</mn><mtext> kalā</mtext><mo>=</mo><mn>124</mn><mtext> kāṣṭhās</mtext></math>",
+            "description": "One kalā equals 124 kāṣṭhās"
+          }
+        ],
+        "note": "A numerical pāda is 31; day-parts, asterism-parts and kāṣṭhās have separate dimensions."
+      }
     },
     {
       "number": 9,
@@ -308,7 +364,17 @@
       "application": "Translate syllable-based time measures into the internal calendrical unit system.",
       "qualification": "This defines a schematic metrological relation, not the actual duration of every recited syllable.",
       "related_section": "#extended",
-      "anchor": "rule-09"
+      "anchor": "rule-09",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One kāṣṭhā equals five heavy syllables or ten mātrās\"><mn>1</mn><mtext> kāṣṭhā</mtext><mo>=</mo><mn>5</mn><mtext> gurvakṣaras</mtext><mo>=</mo><mn>10</mn><mtext> mātrās</mtext></math>",
+            "description": "One kāṣṭhā equals five heavy syllables or ten mātrās"
+          }
+        ],
+        "note": "Schematic duration, not a universal speech tempo."
+      }
     },
     {
       "number": 10,
@@ -327,7 +393,17 @@
       "application": "Distinguish passages that describe solar seasons from passages that use a lunar cyclic subdivision.",
       "qualification": "Lunar ṛtu is not the terrestrial seasonal cycle; the half-fifth expression relies on an edited reading.",
       "related_section": "#kalacakra",
-      "anchor": "rule-10"
+      "anchor": "rule-10",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Twenty-seven divided by six equals nine halves sectors per ṛtu\"><mfrac><mn>27</mn><mn>6</mn></mfrac><mo>=</mo><mfrac><mn>9</mn><mn>2</mn></mfrac><mtext> sectors per ṛtu</mtext></math>",
+            "description": "Twenty-seven divided by six equals nine halves sectors per ṛtu"
+          }
+        ],
+        "note": "Solar and nominal lunar ṛtus have the same angular span but different durations."
+      }
     },
     {
       "number": 11,
@@ -345,7 +421,25 @@
       "application": "Convert years, seasons and half-years into a continuous schematic chronology.",
       "qualification": "A schematic 366-day year is not an exact modern tropical year; see the drift audit.",
       "related_section": "#core",
-      "anchor": "rule-11"
+      "anchor": "rule-11",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One year equals 366 days\"><mn>1</mn><mtext> year</mtext><mo>=</mo><mn>366</mn><mtext> days</mtext></math>",
+            "description": "One year equals 366 days"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One year consists of twelve solar months, six seasons and two ayanas\"><mn>1</mn><mtext> year</mtext><mo>=</mo><mn>12</mn><mtext> solar months</mtext><mo>=</mo><mn>6</mn><mtext> ṛtus</mtext><mo>=</mo><mn>2</mn><mtext> ayanas</mtext></math>",
+            "description": "One year consists of twelve solar months, six seasons and two ayanas"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One yuga equals five years or 1830 days\"><mn>1</mn><mtext> yuga</mtext><mo>=</mo><mn>5</mn><mtext> years</mtext><mo>=</mo><mn>1830</mn><mtext> days</mtext></math>",
+            "description": "One yuga equals five years or 1830 days"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "number": 12,
@@ -407,7 +501,17 @@
       "application": "Reconstruct proportional astronomical instructions, scale measurements and check unit conversions.",
       "qualification": "The exact operands must be identified from context; the verse is a general calculation procedure.",
       "related_section": "#pdf-audit",
-      "anchor": "rule-14"
+      "anchor": "rule-14",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Result equals known result multiplied by target quantity divided by known quantity\"><mi>R</mi><mo>=</mo><mfrac><mrow><mtext>known result</mtext><mo>×</mo><mtext>target quantity</mtext></mrow><mtext>known quantity</mtext></mfrac></math>",
+            "description": "Result equals known result multiplied by target quantity divided by known quantity"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "number": 15,
@@ -430,7 +534,29 @@
       "application": "Convert between mean elapsed days and angular or phase cycles, and cross-check the completeness of the yuga.",
       "qualification": "These are ideal mean counts, not actual observed rises for every terrestrial location.",
       "related_section": "#core",
-      "anchor": "rule-15"
+      "anchor": "rule-15",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Yuga duration is 1830 days\"><msub><mi>D</mi><mtext>yuga</mtext></msub><mo>=</mo><mn>1830</mn><mtext> days</mtext></math>",
+            "description": "Yuga duration is 1830 days"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Sixty-seven minus five equals sixty-two lunations\"><mn>67</mn><mo>−</mo><mn>5</mn><mo>=</mo><mn>62</mn><mtext> lunations</mtext></math>",
+            "description": "Sixty-seven minus five equals sixty-two lunations"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Mean synodic lunation is 915 over 31 days\"><msub><mi>L</mi><mtext>synodic</mtext></msub><mo>=</mo><mfrac><mn>1830</mn><mn>62</mn></mfrac><mo>=</mo><mfrac><mn>915</mn><mn>31</mn></mfrac><mtext> days</mtext></math>",
+            "description": "Mean synodic lunation is 915 over 31 days"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Mean lunar sidereal month is 1830 over 67 days\"><msub><mi>L</mi><mtext>sidereal</mtext></msub><mo>=</mo><mfrac><mn>1830</mn><mn>67</mn></mfrac><mtext> days</mtext></math>",
+            "description": "Mean lunar sidereal month is 1830 over 67 days"
+          }
+        ],
+        "note": "1835 stellar risings; 1768 lunar risings; 1809 lunar and 135 solar sectors; 134 lunar ayanas; 124 parvans. Civil, synodic and stellar month counts: 61, 62 and 67. Solar month = 30½ days; civil month = 30 days."
+      }
     },
     {
       "number": 16,
@@ -448,7 +574,21 @@
       "application": "Investigate cycle-counting passages and distinguish count-based lagna from local ascendant calculations.",
       "qualification": "The adopted stellar-month and group readings involve emendation. No physical latitude-dependent ascendant is computed.",
       "related_section": "#completion",
-      "anchor": "rule-16"
+      "anchor": "rule-16",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"49,545 schematic lagnas\"><mn>1835</mn><mo>×</mo><mn>27</mn><mo>=</mo><mn>49545</mn><mtext> schematic lagnas</mtext></math>",
+            "description": "49,545 schematic lagnas"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"402 lunar seasons\"><mn>67</mn><mo>×</mo><mn>6</mn><mo>=</mo><mn>402</mn><mtext> lunar ṛtus</mtext></math>",
+            "description": "402 lunar seasons"
+          }
+        ],
+        "note": "These are cycle counts, not physical local ascendants."
+      }
     },
     {
       "number": 17,
@@ -467,7 +607,21 @@
       "application": "Reconstruct schematic seasonal day/night durations and compare day-length expressions in the corpus.",
       "qualification": "The rule is an idealized calendar measure, not location-specific sunrise or sunset.",
       "related_section": "#kalacakra",
-      "anchor": "rule-17"
+      "anchor": "rule-17",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Daily daylight change is four over 61 nāḍikā or two over 61 muhūrta\"><msub><mi>ΔL</mi><mtext>daily</mtext></msub><mo>=</mo><mfrac><mn>4</mn><mn>61</mn></mfrac><mtext> nāḍikā</mtext><mo>=</mo><mfrac><mn>2</mn><mn>61</mn></mfrac><mtext> muhūrta</mtext></math>",
+            "description": "Daily daylight change is four over 61 nāḍikā or two over 61 muhūrta"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Six muhūrtas over an ayana\"><mn>183</mn><mo>×</mo><mfrac><mn>2</mn><mn>61</mn></mfrac><mo>=</mo><mn>6</mn><mtext> muhūrtas</mtext></math>",
+            "description": "Six muhūrtas over an ayana"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "number": 18,
@@ -528,7 +682,21 @@
       "application": "Test descriptions of ayana beginnings, lunar tithi and nakṣatra together rather than in isolation.",
       "qualification": "The first-tithi reading depends on variant resolution; use current tithi labels, not ending tithi labels.",
       "related_section": "#completion",
-      "anchor": "rule-20"
+      "anchor": "rule-20",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One ayana equals 186 tithis\"><mn>1</mn><mtext> ayana</mtext><mo>=</mo><mn>186</mn><mtext> tithis</mtext></math>",
+            "description": "One ayana equals 186 tithis"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Current tithi label at ayana index i\"><msub><mi>T</mi><mtext>start</mtext></msub><mo>=</mo><mrow><mo>(</mo><mn>186</mn><mi>i</mi><mo>)</mo><mtext> mod </mtext><mn>30</mn></mrow><mo>+</mo><mn>1</mn></math>",
+            "description": "Current tithi label at ayana index i"
+          }
+        ],
+        "note": "With zero-based ayana index i, the labels repeat 1, 7, 13, 19, 25."
+      }
     },
     {
       "number": 21,
@@ -548,7 +716,29 @@
       "application": "Locate schematic equinox-like midpoints and compare textual tithi labels with a known cycle position.",
       "qualification": "The exact grid is equal-quarter schematic; R33 has editorial issues and physical equinoxes do not follow equal quarters.",
       "related_section": "#javadi-visuva",
-      "anchor": "rule-21"
+      "anchor": "rule-21",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Parvans equal six times twice the ordinal minus one\"><mi>P</mi><mo>=</mo><mn>6</mn><mo>(</mo><mo>2</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></math>",
+            "description": "Parvans equal six times twice the ordinal minus one"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Additional tithis equal half the parvan count\"><msub><mi>T</mi><mtext>extra</mtext></msub><mo>=</mo><mfrac><mi>P</mi><mn>2</mn></mfrac></math>",
+            "description": "Additional tithis equal half the parvan count"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Total elapsed tithis equal 93 times twice n minus one\"><mi>T</mi><mo>=</mo><mn>15</mn><mi>P</mi><mo>+</mo><mfrac><mi>P</mi><mn>2</mn></mfrac><mo>=</mo><mn>93</mn><mo>(</mo><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></math>",
+            "description": "Total elapsed tithis equal 93 times twice n minus one"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Elapsed civil days at the viṣuva\"><mi>d</mi><mo>=</mo><mfrac><mn>61</mn><mi>T</mi><mn>62</mn></mfrac><mo>=</mo><mfrac><mn>183</mn><mo>(</mo><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo><mn>2</mn></mfrac></math>",
+            "description": "Elapsed civil days at the viṣuva"
+          }
+        ],
+        "note": "Ending tithi labels repeat 3, 9, 15, 21, 27."
+      }
     },
     {
       "number": 22,
@@ -566,7 +756,25 @@
       "application": "Check month-and-tithi patterns at seasonal beginnings and compare half-yuga structures.",
       "qualification": "Y11's difficult compound and ṛdu restoration remain conjectural; the exact grid is the comparator.",
       "related_section": "#difficult-readings",
-      "anchor": "rule-22"
+      "anchor": "rule-22",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Two lunations plus two tithis\"><mn>2</mn><mo>×</mo><mn>30</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>62</mn><mtext> tithis</mtext></math>",
+            "description": "Two lunations plus two tithis"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"62 tithis equal 61 days\"><mn>62</mn><mo>×</mo><mfrac><mn>61</mn><mn>62</mn></mfrac><mo>=</mo><mn>61</mn><mtext> days</mtext></math>",
+            "description": "62 tithis equal 61 days"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Elapsed tithis at season n\"><mi>T</mi><mo>=</mo><mn>62</mn><mo>(</mo><mi>n</mi><mo>−</mo><mn>1</mn><mo>)</mo></math>",
+            "description": "Elapsed tithis at season n"
+          }
+        ],
+        "note": "Season ordinal n starts at one."
+      }
     },
     {
       "number": 23,
@@ -584,7 +792,25 @@
       "application": "Evaluate the time-of-day constraint in ritual passages and distinguish it from an actual skipped sunrise tithi.",
       "qualification": "The restored wording is uncertain; the indicator is not a physical omission of a tithi or an instruction to remove a civil day.",
       "related_section": "#completion",
-      "anchor": "rule-23"
+      "anchor": "rule-23",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Parvan instant in days\"><mi>d</mi><mo>=</mo><mfrac><mn>915</mn><mi>P</mi><mn>62</mn></mfrac></math>",
+            "description": "Parvan instant in days"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Day parts are 94P modulo124\"><mi>A</mi><mo>=</mo><mrow><mo>(</mo><mn>94</mn><mi>P</mi><mo>)</mo><mtext> mod </mtext><mn>124</mn></mrow></math>",
+            "description": "Day parts are 94P modulo124"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"First-quarter ritual condition\"><mi>A</mi><<mn>31</mn></math>",
+            "description": "First-quarter ritual condition"
+          }
+        ],
+        "note": "Not the same as sunrise tithi omission."
+      }
     },
     {
       "number": 24,
@@ -621,7 +847,21 @@
       "application": "Translate textual year–month–fortnight coordinates into one shared index for phase, nakṣatra and time calculations.",
       "qualification": "The elapsed coordinate and intercalary naming convention are explicit reconstructions; do not subtract the ordinal year twice.",
       "related_section": "#pdf-audit",
-      "anchor": "rule-25"
+      "anchor": "rule-25",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"B equals twenty-four y plus two m plus p\"><mi>B</mi><mo>=</mo><mn>24</mn><mi>y</mi><mo>+</mo><mn>2</mn><mi>m</mi><mo>+</mo><mi>p</mi></math>",
+            "description": "B equals twenty-four y plus two m plus p"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"P equals B plus two times the floor of B divided by sixty\"><mi>P</mi><mo>=</mo><mi>B</mi><mo>+</mo><mn>2</mn><mrow><mo>⌊</mo><mfrac><mi>B</mi><mn>60</mn></mfrac><mo>⌋</mo></mrow></math>",
+            "description": "P equals B plus two times the floor of B divided by sixty"
+          }
+        ],
+        "note": "B is the ordinary parvan count; P is the adjusted elapsed parvan count. y = completed ordinary years; m = elapsed ordinary months (0–11); p = fortnight offset (0 or 1). The floor brackets mean round down to an integer."
+      }
     },
     {
       "number": 26,
@@ -639,7 +879,25 @@
       "application": "Check fractional cycle boundaries and metrological relationships involving pāda, half and three quarters.",
       "qualification": "The exact checkpoint table supports the mathematical interpretation but does not certify the damaged syntax.",
       "related_section": "#y14-quarter",
-      "anchor": "rule-26"
+      "anchor": "rule-26",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Elapsed day at the parvan\"><mi>d</mi><mo>=</mo><mfrac><mn>1830</mn><mi>P</mi><mn>124</mn></mfrac></math>",
+            "description": "Elapsed day at the parvan"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Elapsed lunar sectors at the parvan\"><msub><mi>S</mi><mtext>Moon</mtext></msub><mo>=</mo><mfrac><mn>1809</mn><mi>P</mi><mn>124</mn></mfrac></math>",
+            "description": "Elapsed lunar sectors at the parvan"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One lunar sector equals 610 kalās\"><mn>1</mn><mtext> lunar sector</mtext><mo>=</mo><mn>610</mn><mtext> kalās</mtext></math>",
+            "description": "One lunar sector equals 610 kalās"
+          }
+        ],
+        "note": "At P = 31, 62, 93, 124, the lunar sector residuals are 31, 62, 93, 0 parts. Exact comparator; original wording uncertain."
+      }
     },
     {
       "number": 27,
@@ -658,7 +916,25 @@
       "application": "Find solar and lunar fractions and feed the result into the Jāvādi and entry-clock calculations.",
       "qualification": "Odd completed parvans are full-moon endings in the adopted convention; do not substitute a physical modern longitude.",
       "related_section": "#pdf-audit",
-      "anchor": "rule-27"
+      "anchor": "rule-27",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"P equals twelve q plus r\"><mi>P</mi><mo>=</mo><mn>12</mn><mi>q</mi><mo>+</mo><mi>r</mi></math>",
+            "description": "P equals twelve q plus r"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Solar sector parts\"><msub><mi>b</mi><mtext>Sun</mtext></msub><mo>=</mo><mrow><mo>(</mo><mn>8</mn><mi>q</mi><mo>+</mo><mn>11</mn><mi>r</mi><mo>)</mo><mtext> mod </mtext><mn>124</mn></mrow></math>",
+            "description": "Solar sector parts"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Lunar sector parts\"><msub><mi>b</mi><mtext>Moon</mtext></msub><mo>=</mo><mrow><mo>(</mo><msub><mi>b</mi><mtext>Sun</mtext></msub><mo>+</mo><mn>62</mn><mrow><mo>(</mo><mi>P</mi><mo>)</mo><mtext> mod </mtext><mn>2</mn></mrow><mo>)</mo><mtext> mod </mtext><mn>124</mn></mrow></math>",
+            "description": "Lunar sector parts"
+          }
+        ],
+        "note": "q and r are the quotient and remainder of P divided by twelve."
+      }
     },
     {
       "number": 28,
@@ -677,7 +953,29 @@
       "application": "Compare textually prescribed rising coordinates and parvan fractions in the same mean-motion framework.",
       "qualification": "The parity mapping is reconstructed; this is not the physical local ascendant or actual horizon geometry.",
       "related_section": "#completion",
-      "anchor": "rule-28"
+      "anchor": "rule-28",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Parvans in groups of nine\"><mi>P</mi><mo>=</mo><mn>9</mn><mi>q</mi><mo>+</mo><mi>r</mi></math>",
+            "description": "Parvans in groups of nine"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Schematic hour-angle parts\"><mi>H</mi><mo>=</mo><mrow><mo>(</mo><mi>q</mi><mo>+</mo><mn>7</mn><mi>r</mi><mo>+</mo><mn>62</mn><mrow><mo>(</mo><mi>q</mi><mo>)</mo><mtext> mod </mtext><mn>2</mn></mrow><mo>+</mo><mn>62</mn><mrow><mo>(</mo><mi>P</mi><mo>)</mo><mtext> mod </mtext><mn>2</mn></mrow><mo>)</mo><mtext> mod </mtext><mn>124</mn></mrow></math>",
+            "description": "Schematic hour-angle parts"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Schematic rising parts\"><mi>R</mi><mo>=</mo><mrow><mo>(</mo><mi>H</mi><mo>−</mo><mn>94</mn><mi>P</mi><mo>)</mo><mtext> mod </mtext><mn>124</mn></mrow></math>",
+            "description": "Schematic rising parts"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Schematic lagna in sectors\"><mi>L</mi><mo>=</mo><mfrac><mn>27</mn><mi>R</mi><mn>124</mn></mfrac><mtext> sectors</mtext></math>",
+            "description": "Schematic lagna in sectors"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "number": 29,
@@ -698,7 +996,21 @@
       "application": "Decode mnemonic sequences and test earlier-day entry statements without confusing civil-day and tithi boundaries.",
       "qualification": "Mnemonic syllables vary by witness, and the R15/Y17 conditions are not biconditionals.",
       "related_section": "#javadi-visuva",
-      "anchor": "rule-29"
+      "anchor": "rule-29",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"One-based mnemonic index\"><mi>j</mi><mo>=</mo><mrow><mo>(</mo><mi>b</mi><mo>−</mo><mn>1</mn><mo>)</mo><mtext> mod </mtext><mn>27</mn></mrow><mo>+</mo><mn>1</mn></math>",
+            "description": "One-based mnemonic index"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Five-step sector offset from Aśvinī\"><mi>k</mi><mo>=</mo><mrow><mo>(</mo><mn>5</mn><mo>(</mo><mi>j</mi><mo>−</mo><mn>1</mn><mo>)</mo><mo>)</mo><mtext> mod </mtext><mn>27</mn></mrow></math>",
+            "description": "Five-step sector offset from Aśvinī"
+          }
+        ],
+        "note": "Entry conditions are sufficient, not converses; consult the exact comparator."
+      }
     },
     {
       "number": 30,
@@ -717,7 +1029,21 @@
       "application": "Recover the mean time of lunar entry and compare the transmitted 72 with the edited 73 using an exact comparator.",
       "qualification": "73 is an emendation; it matches all 124 parvan clock fractions within this model, not proof of original manuscript wording.",
       "related_section": "#completion",
-      "anchor": "rule-30"
+      "anchor": "rule-30",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Lunar parts divided into groups of eight\"><mi>b</mi><mo>=</mo><mn>8</mn><mi>q</mi><mo>+</mo><mi>r</mi></math>",
+            "description": "Lunar parts divided into groups of eight"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Clock in kalās, nineteen q minus seventy-three r modulo603\"><mi>K</mi><mo>=</mo><mrow><mo>(</mo><mn>19</mn><mi>q</mi><mo>−</mo><mn>73</mn><mi>r</mi><mo>)</mo><mtext> mod </mtext><mn>603</mn></mrow></math>",
+            "description": "Clock in kalās, nineteen q minus seventy-three r modulo603"
+          }
+        ],
+        "note": "Restored 73 matches all 124 parvan clocks; 72 matches 16."
+      }
     },
     {
       "number": 31,
@@ -735,7 +1061,21 @@
       "application": "Use the historical shortcut as a candidate and the exact lane to test narrative tithi–nakṣatra combinations.",
       "qualification": "The shortcut is not exact at intermediate tithis. A matching mean model still does not establish observed sky positions.",
       "related_section": "#completion",
-      "anchor": "rule-31"
+      "anchor": "rule-31",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Jāvādi index between parvans\"><mi>j</mi><mo>=</mo><mrow><mo>(</mo><mi>b</mi><mo>+</mo><mn>11</mn><mi>t</mi><mo>−</mo><mn>1</mn><mo>)</mo><mtext> mod </mtext><mn>27</mn></mrow><mo>+</mo><mn>1</mn></math>",
+            "description": "Jāvādi index between parvans"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Exact mean lunar advance per tithi\"><msub><mi>ΔS</mi><mtext>Moon</mtext></msub><mo>=</mo><mfrac><mn>603</mn><mn>620</mn></mfrac><mtext> sectors per tithi</mtext></math>",
+            "description": "Exact mean lunar advance per tithi"
+          }
+        ],
+        "note": "The mnemonic and exact lanes differ in 363 of 1860 states."
+      }
     },
     {
       "number": 32,
@@ -754,7 +1094,17 @@
       "application": "Compare quick daily-entry computations with the exact mean-motion result before interpreting a textual timing claim.",
       "qualification": "Like Y20, it assumes the nominal sector advance and differs from the exact lane in 363 of 1860 tested states.",
       "related_section": "#completion",
-      "anchor": "rule-32"
+      "anchor": "rule-32",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Daily entry clock in kalās\"><mi>K</mi><mo>=</mo><mrow><mo>(</mo><msub><mi>K</mi><mtext>parvan</mtext></msub><mo>+</mo><mn>7</mn><mi>t</mi><mo>)</mo><mtext> mod </mtext><mn>603</mn></mrow></math>",
+            "description": "Daily entry clock in kalās"
+          }
+        ],
+        "note": "Approximate one-sector-per-tithi assumption; keep exact comparison separate."
+      }
     },
     {
       "number": 33,
@@ -773,7 +1123,21 @@
       "application": "Compare precise tithi-end statements or fractions of the civil day.",
       "qualification": "This is a mean diurnal coordinate, not the Sun’s ecliptic longitude or actual local sunrise clock.",
       "related_section": "#pdf-audit",
-      "anchor": "rule-33"
+      "anchor": "rule-33",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Tithi ending in day-parts\"><mi>A</mi><mo>=</mo><mrow><mo>(</mo><mn>94</mn><mi>P</mi><mo>−</mo><mn>2</mn><mi>t</mi><mo>)</mo><mtext> mod </mtext><mn>124</mn></mrow></math>",
+            "description": "Tithi ending in day-parts"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Exact tithi-boundary instant in days\"><mi>d</mi><mo>=</mo><mfrac><mn>61</mn><mo>(</mo><mn>15</mn><mi>P</mi><mo>+</mo><mi>t</mi><mo>)</mo><mn>62</mn></mfrac></math>",
+            "description": "Exact tithi-boundary instant in days"
+          }
+        ],
+        "note": "This is a solar diurnal coordinate, not zodiac longitude."
+      }
     },
     {
       "number": 34,
@@ -791,7 +1155,17 @@
       "application": "Find the solar sector and fractional position associated with a specified parvan and tithi.",
       "qualification": "The adopted formula is exact within the mean model; actual solar motion is not uniform.",
       "related_section": "#pdf-audit",
-      "anchor": "rule-34"
+      "anchor": "rule-34",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Solar sectors from epoch\"><mi>S</mi><mo>=</mo><mi>P</mi><mo>+</mo><mfrac><mn>11</mn><mi>P</mi><mo>+</mo><mn>9</mn><mi>t</mi><mn>124</mn></mfrac><mtext> sectors</mtext></math>",
+            "description": "Solar sectors from epoch"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "number": 35,
@@ -809,7 +1183,17 @@
       "application": "Recover the mean entry instant and compare candidate translations of the division-and-complement clause.",
       "qualification": "The final eleven expression is not definitively parsed. The exact equivalent is not a claim of a unique original algorithm.",
       "related_section": "#difficult-readings",
-      "anchor": "rule-35"
+      "anchor": "rule-35",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Solar entry instant equals current instant minus b ninths of a tithi\"><msub><mi>d</mi><mtext>entry</mtext></msub><mo>=</mo><mi>d</mi><mo>−</mo><mfrac><mi>b</mi><mn>9</mn></mfrac><mo>×</mo><mfrac><mn>61</mn><mn>62</mn></mfrac></math>",
+            "description": "Solar entry instant equals current instant minus b ninths of a tithi"
+          }
+        ],
+        "note": "Exact equivalent; final textual clause involving eleven remains uncertain."
+      }
     },
     {
       "number": 36,
@@ -828,7 +1212,21 @@
       "application": "Test sidereal versus civil-day descriptions and distinguish angular correction from inserted calendrical time.",
       "qualification": "Neither integer rounding convention is proven as the unique historical algorithm; no civil day is inserted.",
       "related_section": "#difficult-readings",
-      "anchor": "rule-36"
+      "anchor": "rule-36",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Exact annual extra rotation in angular parts\"><msub><mi>C</mi><mtext>exact</mtext></msub><mo>=</mo><mfrac><mn>124</mn><mi>d</mi><mn>366</mn></mfrac></math>",
+            "description": "Exact annual extra rotation in angular parts"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Rounded daily third plus a half-year step\"><msub><mi>C</mi><mtext>approx</mtext></msub><mo>=</mo><mrow><mo>⌊</mo><mrow><mfrac><mi>d</mi><mn>3</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><mo>⌋</mo></mrow><mo>+</mo><mrow><mo>⌊</mo><mfrac><mi>d</mi><mn>183</mn></mfrac><mo>⌋</mo></mrow></math>",
+            "description": "Rounded daily third plus a half-year step"
+          }
+        ],
+        "note": "One tested rounding reconstruction. It inserts no civil days."
+      }
     },
     {
       "number": 37,
@@ -846,7 +1244,21 @@
       "application": "Count whole or overlapping additional months within a relative chronological interval using clearly defined endpoints.",
       "qualification": "The intercalary positions follow the text broadly; month naming and exact scheduling are reconstruction choices.",
       "related_section": "#deficit",
-      "anchor": "rule-37"
+      "anchor": "rule-37",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Half-yuga duration\"><mn>1</mn><mtext> half-yuga</mtext><mo>=</mo><mn>915</mn><mtext> civil days</mtext><mo>=</mo><mn>930</mn><mtext> tithis</mtext></math>",
+            "description": "Half-yuga duration"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Two extra lunations per yuga\"><mn>62</mn><mo>−</mo><mn>60</mn><mo>=</mo><mn>2</mn><mtext> extra lunations</mtext></math>",
+            "description": "Two extra lunations per yuga"
+          }
+        ],
+        "note": "900 schematic solar days per half-yuga; midpoint and end intercalation."
+      }
     },
     {
       "number": 38,
@@ -865,7 +1277,25 @@
       "application": "Investigate fractional calendar patterns while keeping seasonal deficit, intercalary months and actual elapsed days distinct.",
       "qualification": "The Sanskrit says दिनभागानाम्, not an explicit अर्धतिथि compound; this rule does not insert half civil days.",
       "related_section": "#philology",
-      "anchor": "rule-38"
+      "anchor": "rule-38",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Nominal raw accumulation\"><msub><mi>D</mi><mtext>raw</mtext></msub><mo>=</mo><mfrac><mi>P</mi><mn>2</mn></mfrac><mtext> tithis</mtext></math>",
+            "description": "Nominal raw accumulation"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Completed four-parvan block deficit\"><msub><mi>D</mi><mtext>blocks</mtext></msub><mo>=</mo><mn>2</mn><mrow><mo>⌊</mo><mfrac><mi>P</mi><mn>4</mn></mfrac><mo>⌋</mo></mrow></math>",
+            "description": "Completed four-parvan block deficit"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Exact seasonal remainder in tithis\"><mi>R</mi><mo>=</mo><mrow><mo>(</mo><mo>−</mo><mn>15</mn><mi>P</mi><mo>)</mo><mtext> mod </mtext><mn>62</mn></mrow></math>",
+            "description": "Exact seasonal remainder in tithis"
+          }
+        ],
+        "note": "The half-tithi interpretation does not insert half civil days."
+      }
     },
     {
       "number": 39,
@@ -884,7 +1314,25 @@
       "application": "Translate day/night descriptions into the model’s seasonal time measure; compare fractional-day versus integer-day examples.",
       "qualification": "This is a schematic daylight rule. The printed example and exact fractional calculation can use different rounding.",
       "related_section": "#pdf-audit",
-      "anchor": "rule-39"
+      "anchor": "rule-39",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Elapsed or remaining seasonal day count\"><mi>x</mi><mo>=</mo><mi>min</mi><mo>(</mo><mrow><mo>(</mo><mi>d</mi><mo>)</mo><mtext> mod </mtext><mn>366</mn></mrow><mo>,</mo><mn>366</mn><mo>−</mo><mrow><mo>(</mo><mi>d</mi><mo>)</mo><mtext> mod </mtext><mn>366</mn></mrow><mo>)</mo></math>",
+            "description": "Elapsed or remaining seasonal day count"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Daylight in muhūrtas\"><mi>L</mi><mo>=</mo><mn>12</mn><mo>+</mo><mfrac><mn>2</mn><mi>x</mi><mn>61</mn></mfrac><mtext> muhūrtas</mtext></math>",
+            "description": "Daylight in muhūrtas"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Night duration\"><mi>N</mi><mo>=</mo><mn>30</mn><mo>−</mo><mi>L</mi></math>",
+            "description": "Night duration"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "number": 40,
@@ -913,7 +1361,21 @@
       "implementation": "Multiply elapsed d by 60/61 and 804/61 for epoch-relative Sun and Moon degrees; difference is 744d/61. Use signed elapsed days and modulo360.",
       "example": "d=61: 62 tithis, Sun 60°, Moon 84° modulo360, elongation 24°.",
       "application": "Transfer phase from a known anchor forward or backward; compare separately with a physical ephemeris.",
-      "anchor": "derived-rule-1"
+      "anchor": "derived-rule-1",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Mean elongation in degrees\"><mi>E</mi><mo>=</mo><mrow><mo>(</mo><mfrac><mn>744</mn><mn>61</mn></mfrac><mi>d</mi><mo>)</mo><mtext> mod </mtext><mn>360</mn></mrow></math>",
+            "description": "Mean elongation in degrees"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Elapsed mean tithis\"><mi>T</mi><mo>=</mo><mfrac><mn>62</mn><mi>d</mi><mn>61</mn></mfrac></math>",
+            "description": "Elapsed mean tithis"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "title": "Exact sunrise anomaly counts",
@@ -931,7 +1393,25 @@
       "implementation": "Convert 1/2 civil day and 61/124 day per half-tithi using exact fractions.",
       "example": "12 half-tithis=183/31 days; 12 half-days=6 days; difference=3/31 day.",
       "application": "Distinguish units before interpreting kṣapā and fractional-day statements.",
-      "anchor": "derived-rule-3"
+      "anchor": "derived-rule-3",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Twelve half-tithis\"><mn>12</mn><mo>×</mo><mfrac><mn>61</mn><mn>124</mn></mfrac><mo>=</mo><mfrac><mn>183</mn><mn>31</mn></mfrac><mtext> civil days</mtext></math>",
+            "description": "Twelve half-tithis"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Twelve half civil days\"><mn>12</mn><mo>×</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>=</mo><mn>6</mn><mtext> civil days</mtext></math>",
+            "description": "Twelve half civil days"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Difference\"><mi>Δ</mi><mo>=</mo><mn>6</mn><mo>−</mo><mfrac><mn>183</mn><mn>31</mn></mfrac><mo>=</mo><mfrac><mn>3</mn><mn>31</mn></mfrac><mtext> day</mtext></math>",
+            "description": "Difference"
+          }
+        ],
+        "note": ""
+      }
     },
     {
       "title": "Four-yuga window",
@@ -940,7 +1420,17 @@
       "implementation": "Repeat the 1830-day cycle four times, tracking absolute elapsed event indices and interval boundaries.",
       "example": "20 schematic years, 7320 days, 248 lunations and 8 extra lunations.",
       "application": "Investigate relative interval patterns; four yugas are a research window, not a textual supercycle.",
-      "anchor": "derived-rule-4"
+      "anchor": "derived-rule-4",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Four yugas span 7320 civil days\"><mn>4</mn><mo>×</mo><mn>1830</mn><mo>=</mo><mn>7320</mn><mtext> days</mtext></math>",
+            "description": "Four yugas span 7320 civil days"
+          }
+        ],
+        "note": "Experimental window, not an attested textual supercycle."
+      }
     },
     {
       "title": "Observational day insertion",
@@ -949,7 +1439,21 @@
       "implementation": "Map elapsed 1831-day cycles to 1830 reckoned days; mark the extra day as unreckoned. Keep the original rates fixed.",
       "example": "Actual day 1830 is unreckoned under the hypothesis; actual day 1831 maps to reckoned day 1830.",
       "application": "Compare an optional observation-dependent correction; never silently change the original calendar.",
-      "anchor": "derived-rule-5"
+      "anchor": "derived-rule-5",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Elapsed days at completed corrected cycles\"><msub><mi>D</mi><mtext>elapsed</mtext></msub><mo>=</mo><mn>1831</mn><mi>n</mi></math>",
+            "description": "Elapsed days at completed corrected cycles"
+          },
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Reckoned days at completed corrected cycles\"><msub><mi>D</mi><mtext>reckoned</mtext></msub><mo>=</mo><mn>1830</mn><mi>n</mi></math>",
+            "description": "Reckoned days at completed corrected cycles"
+          }
+        ],
+        "note": "n counts completed corrected cycles including the unreckoned day. Optional clock hypothesis."
+      }
     },
     {
       "title": "Mean-period drift",
@@ -958,7 +1462,17 @@
       "implementation": "Compare elapsed model days with modern mean duration for the same count of solar or lunar periods.",
       "example": "Four yugas: tropical +15.1562 d, synodic −3.586072 d using the documented modern reference means.",
       "application": "Quantify accumulation and choose external phase checks; not a prescription found in a Lagadha verse.",
-      "anchor": "derived-rule-6"
+      "anchor": "derived-rule-6",
+      "math_display": {
+        "format": "MathML",
+        "equations": [
+          {
+            "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\" aria-label=\"Model days minus equal-count modern mean days\"><mi>Δ</mi><mo>=</mo><msub><mi>D</mi><mtext>model</mtext></msub><mo>−</mo><mi>k</mi><msub><mi>L</mi><mtext>modern</mtext></msub></math>",
+            "description": "Model days minus equal-count modern mean days"
+          }
+        ],
+        "note": "k is the number of completed comparison periods; L is their modern mean duration."
+      }
     }
   ],
   "display": {
