@@ -53,7 +53,7 @@ def open_section(page,sid,fragment=None,*,fallback=False):
 
 def layout_sweep(page,log):
     sections=page.locator('#atlas-main > section').evaluate_all('(es)=>es.map(e=>e.id)')
-    assert len(sections)==24,sections
+    assert len(sections)==25,sections
     checks=0
     for width in (1920,1440,1180,1024,820,768,560,390):
         page.set_viewport_size({'width':width,'height':900})
@@ -164,7 +164,7 @@ try:
         assert len(actual)==len(expected)
         emit(log,logging.INFO,'browser.calendar_parity.passed',states=len(actual),fields_per_state=13)
         layout_sweep(page,log)
-        open_section(page,'deficit','correction-patterns')
+        open_section(page,'patterns','correction-patterns')
         for y in (0,1,2,3,4,5,13,18,1000):
             page.locator('#correction-years').fill(str(y))
             c=12*y;m,r=divmod(c,30);h=2*r
@@ -177,6 +177,24 @@ try:
         assert page.locator('#correction-surplus').inner_text()=='12000'
         page.locator('#correction-years').fill('13')
         assert not page.locator('#correction-error').inner_text()
+        open_section(page,'patterns','pattern-cross-reckoning')
+        for y in (0,1,3,5,13,18,1000):
+            page.locator('#cross-years').fill(str(y))
+            for n in (60,61,62,67):
+                page.locator('#cross-system').select_option(str(n))
+                length=Fraction(1830,n);count=Fraction(2*y,5)
+                duration=Fraction(366*y,31);converted=duration/length
+                r=(count%1)*length;cr=(converted%1)*length
+                checks={'length':length,'count':count,'converted':converted,'count-duration':count*length,'duration':duration,'whole':count//1,'converted-whole':converted//1,'residual':r,'converted-residual':cr,'unit':r/12,'converted-unit':cr/12,'offset':6-r,'converted-offset':6-cr,'n-binary':format(n,'08b'),'shift-binary':format(n<<1,'08b'),'shift':n<<1,'base-unit':Fraction(61,n<<1)}
+                for key,value in checks.items():
+                    assert page.locator('#cross-'+key).inner_text()==str(value),(y,n,key)
+        page.locator('#cross-years').fill('-1')
+        assert page.locator('#cross-error').inner_text()
+        page.locator('#cross-years').fill('13')
+        page.locator('#cross-system').select_option('61')
+        assert not page.locator('#cross-error').inner_text()
+        navigate('patterns')
+        expect(page.locator('#atlas-nav [data-nav-group="Patterns"]')).to_be_visible()
         open_section(page,'wheel')
         print("old=page.locator('#state').inner_text()",flush=True)
         old=page.locator('#state').inner_text()
