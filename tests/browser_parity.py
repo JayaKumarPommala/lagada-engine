@@ -53,7 +53,7 @@ def open_section(page,sid,fragment=None,*,fallback=False):
 
 def layout_sweep(page,log):
     sections=page.locator('#atlas-main > section').evaluate_all('(es)=>es.map(e=>e.id)')
-    assert len(sections)==25,sections
+    assert len(sections)==32,sections
     checks=0
     for width in (1920,1440,1180,1024,820,768,560,390):
         page.set_viewport_size({'width':width,'height':900})
@@ -164,7 +164,7 @@ try:
         assert len(actual)==len(expected)
         emit(log,logging.INFO,'browser.calendar_parity.passed',states=len(actual),fields_per_state=13)
         layout_sweep(page,log)
-        open_section(page,'patterns','correction-patterns')
+        open_section(page,'patterns-arithmetic','correction-patterns')
         for y in (0,1,2,3,4,5,13,18,1000):
             page.locator('#correction-years').fill(str(y))
             c=12*y;m,r=divmod(c,30);h=2*r
@@ -177,7 +177,7 @@ try:
         assert page.locator('#correction-surplus').inner_text()=='12000'
         page.locator('#correction-years').fill('13')
         assert not page.locator('#correction-error').inner_text()
-        open_section(page,'patterns','pattern-cross-reckoning')
+        open_section(page,'patterns-metrology','pattern-cross-reckoning')
         for y in (0,1,3,5,13,18,1000):
             page.locator('#cross-years').fill(str(y))
             for n in (60,61,62,67):
@@ -193,8 +193,17 @@ try:
         page.locator('#cross-years').fill('13')
         page.locator('#cross-system').select_option('61')
         assert not page.locator('#cross-error').inner_text()
-        navigate('patterns')
+        navigate('patterns-arithmetic')
         expect(page.locator('#atlas-nav [data-nav-group="Patterns"]')).to_be_visible()
+        pattern_categories=["Arithmetic","Modular","Binary","Metrology","Temporal","Symmetry","Textual","Diagnostics"]
+        for category in pattern_categories:
+            sid='patterns-'+category.lower()
+            navigate(sid)
+            expect(page.locator('#'+sid)).to_be_visible()
+            assert page.locator('#'+sid+' tr[data-pattern-id]').count()>0
+        assert page.locator('tr[data-pattern-id]').count()==42
+        open_section(page,'patterns-arithmetic','patterns')
+
         open_section(page,'wheel')
         print("old=page.locator('#state').inner_text()",flush=True)
         old=page.locator('#state').inner_text()
