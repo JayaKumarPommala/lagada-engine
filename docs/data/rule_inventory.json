@@ -1,0 +1,688 @@
+{
+  "scope": "Part B numbered Text units 1–40, not 40 independent original mathematical rules. Part A verse coverage 81/81. Crosswalk includes relevant partial verses and printed Part A supplements absent from Part B; not a new manuscript collation.",
+  "source": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol19_3_10_SupplementVedangjyotishaofLagdha.pdf",
+  "source_pages": {
+    "part_a": [
+      23,
+      32
+    ],
+    "part_b": [
+      35,
+      67
+    ]
+  },
+  "counts": {
+    "text_units": 40,
+    "covered_verse_records": 81,
+    "corpus_subject_tags": 30,
+    "computational_verse_records": 58,
+    "context_records": 15,
+    "ritual_register_records": 7,
+    "excluded_interpolation_records": 1
+  },
+  "subject_groups": {
+    "context": [
+      "R1",
+      "R2",
+      "R3",
+      "R28",
+      "R29",
+      "R30",
+      "R36",
+      "Y1",
+      "Y2",
+      "Y3",
+      "Y35",
+      "Y42-0",
+      "Y43"
+    ],
+    "parvarasi": [
+      "R4",
+      "Y13"
+    ],
+    "epoch": [
+      "R5",
+      "R6",
+      "R32",
+      "Y5",
+      "Y6",
+      "Y7"
+    ],
+    "daylight": [
+      "R7",
+      "R22",
+      "Y8",
+      "Y40"
+    ],
+    "special_days": [
+      "R8",
+      "R9",
+      "Y9",
+      "Y10",
+      "Y11"
+    ],
+    "bhamsa": [
+      "R10",
+      "Y15"
+    ],
+    "bhadanakala": [
+      "R11",
+      "Y19"
+    ],
+    "sidereal_correction": [
+      "R12",
+      "Y27"
+    ],
+    "navaka": [
+      "R13",
+      "Y16"
+    ],
+    "javadi": [
+      "R14",
+      "Y18"
+    ],
+    "nak_entry_classification": [
+      "R15",
+      "Y17"
+    ],
+    "metrology": [
+      "R16",
+      "R18",
+      "Y38",
+      "Y39"
+    ],
+    "clepsydra": [
+      "R17",
+      "Y24"
+    ],
+    "constants": [
+      "R19",
+      "Y28",
+      "Y29",
+      "Y30",
+      "Y31"
+    ],
+    "tithi_end_parts": [
+      "R20",
+      "Y22"
+    ],
+    "daily_bhadana": [
+      "R21",
+      "Y21"
+    ],
+    "rtusesa_half_tithi": [
+      "R23",
+      "Y41"
+    ],
+    "proportional": [
+      "R24",
+      "Y42"
+    ],
+    "deities": [
+      "R25",
+      "R26",
+      "R27",
+      "Y32",
+      "Y33",
+      "Y34"
+    ],
+    "visuva": [
+      "R31",
+      "R33",
+      "Y23"
+    ],
+    "upavasatha": [
+      "R34"
+    ],
+    "variant": [
+      "R35",
+      "Y4"
+    ],
+    "excluded": [
+      "Y4-0"
+    ],
+    "ritual_parvan": [
+      "Y12"
+    ],
+    "quarter_asterism": [
+      "Y14"
+    ],
+    "tithi_nak": [
+      "Y20"
+    ],
+    "solar_sector_rule": [
+      "Y25"
+    ],
+    "solar_entry_shortcut": [
+      "Y26"
+    ],
+    "classification": [
+      "Y36"
+    ],
+    "intercalation": [
+      "Y37"
+    ]
+  },
+  "text_units": [
+    {
+      "number": 1,
+      "section": "I",
+      "title": "Invocation, attribution and purpose",
+      "verses": [
+        "R1",
+        "R2",
+        "R3",
+        "Y1",
+        "Y2"
+      ],
+      "printed_page": 35,
+      "status": "context",
+      "rule": "Five-year framework and ritual purpose; no new numerical instruction."
+    },
+    {
+      "number": 2,
+      "section": "I",
+      "title": "Time knowledge and sacrifice; place of Jyotiṣa",
+      "verses": [
+        "R35",
+        "R36",
+        "Y3",
+        "Y4"
+      ],
+      "printed_page": 35,
+      "status": "context",
+      "rule": "Epistemic and ritual rationale; Jyotiṣa / gaṇita variant."
+    },
+    {
+      "number": 3,
+      "section": "I",
+      "title": "Benediction",
+      "verses": [
+        "R30",
+        "Y43"
+      ],
+      "printed_page": 36,
+      "status": "context",
+      "rule": "Closing benefits; no computational operation."
+    },
+    {
+      "number": 4,
+      "section": "I",
+      "title": "Valediction and scope",
+      "verses": [
+        "R29",
+        "Y42-0"
+      ],
+      "printed_page": 36,
+      "status": "context",
+      "rule": "Names the calculated quantities. Part B note differs from Part A regarding R29; retain printed Part A."
+    },
+    {
+      "number": 5,
+      "section": "II",
+      "title": "Water-clock standard",
+      "verses": [
+        "Y24"
+      ],
+      "printed_page": 37,
+      "status": "interpreted",
+      "rule": "50 palas per āḍhaka; droṇa = 4 āḍhakas; nāḍikā water volume = 4 − 3/16 = 61/16 āḍhaka."
+    },
+    {
+      "number": 6,
+      "section": "II",
+      "title": "Alternative water measure",
+      "verses": [
+        "R17"
+      ],
+      "printed_page": 37,
+      "status": "unresolved",
+      "rule": "Two nāḍikās per muhūrta; 50 palas per āḍhaka. Remaining volume relation lacks a secure reading; do not harmonize with Y24."
+    },
+    {
+      "number": 7,
+      "section": "II",
+      "title": "Kalā, nāḍikā, muhūrta, day",
+      "verses": [
+        "R16",
+        "Y38"
+      ],
+      "printed_page": 37,
+      "status": "emended",
+      "rule": "201/20 kalās = 1 nāḍikā; 2 nāḍikās = 1 muhūrta; 30 muhūrtas = 603 kalās = 1 day."
+    },
+    {
+      "number": 8,
+      "section": "II",
+      "title": "Numerical pāda and kāṣṭhā",
+      "verses": [
+        "Y12",
+        "Y30"
+      ],
+      "printed_page": 38,
+      "status": "interpreted",
+      "rule": "Pāda = 31; 124 kāṣṭhās = 1 kalā; separate 124 day-parts and 124 asterism-parts."
+    },
+    {
+      "number": 9,
+      "section": "II",
+      "title": "Akṣara and kāṣṭhā",
+      "verses": [
+        "R18",
+        "Y39"
+      ],
+      "printed_page": 38,
+      "status": "textual",
+      "rule": "5 gurvakṣaras = 10 mātrās = 1 kāṣṭhā; duration, not a universal speech tempo."
+    },
+    {
+      "number": 10,
+      "section": "II",
+      "title": "Solar and lunar ṛtus",
+      "verses": [
+        "R9",
+        "Y10"
+      ],
+      "printed_page": 38,
+      "status": "emended",
+      "rule": "4½ nakṣatra sectors per nominal ṛtu; lunar seasons are nominal, not terrestrial seasons."
+    },
+    {
+      "number": 11,
+      "section": "II",
+      "title": "Solar year and subdivisions",
+      "verses": [
+        "Y28"
+      ],
+      "printed_page": 38,
+      "status": "textual",
+      "rule": "366 days = 12 solar months = 6 ṛtus = 2 ayanas; five years = 1830 days."
+    },
+    {
+      "number": 12,
+      "section": "II",
+      "title": "Nakṣatra deities and ritual naming",
+      "verses": [
+        "R25",
+        "R26",
+        "R27",
+        "R28",
+        "Y32",
+        "Y33",
+        "Y34",
+        "Y35"
+      ],
+      "printed_page": 39,
+      "status": "ritual register",
+      "rule": "27 deity associations in Kṛttikā order; naming convention."
+    },
+    {
+      "number": 13,
+      "section": "II",
+      "title": "Ugra and krūra categories",
+      "verses": [
+        "Y36"
+      ],
+      "printed_page": 40,
+      "status": "ritual register",
+      "rule": "Two five-member nakṣatra classifications; not a physical astronomical law."
+    },
+    {
+      "number": 14,
+      "section": "II",
+      "title": "Rule of three",
+      "verses": [
+        "R24",
+        "Y42"
+      ],
+      "printed_page": 40,
+      "status": "interpreted",
+      "rule": "Known result × target quantity / known quantity."
+    },
+    {
+      "number": 15,
+      "section": "III",
+      "title": "Yuga constants, risings, months and transits",
+      "verses": [
+        "R18",
+        "Y28",
+        "Y29",
+        "Y30",
+        "Y31",
+        "Y39"
+      ],
+      "printed_page": 41,
+      "status": "interpreted",
+      "rule": "1830 days, 1835 stellar risings, 1768 lunar risings, 1809 lunar sectors, 135 solar sectors, 134 lunar ayanas, 124 parvans; month counts 61/62/67. Distinguish solar month 30½ d and civil month 30 d."
+    },
+    {
+      "number": 16,
+      "section": "III",
+      "title": "Lagna and lunar ṛtu counts",
+      "verses": [
+        "R19"
+      ],
+      "printed_page": 42,
+      "status": "emended",
+      "rule": "1835 × 27 = 49545 schematic stellar lagna counts; 67 × 6 = 402 lunar ṛtus. Not a local physical ascendant."
+    },
+    {
+      "number": 17,
+      "section": "III",
+      "title": "Daytime change through ayana",
+      "verses": [
+        "R7",
+        "Y8"
+      ],
+      "printed_page": 44,
+      "status": "textual",
+      "rule": "Daily change 4/61 nāḍikā = 2/61 muhūrta; total 6 muhūrtas per ayana."
+    },
+    {
+      "number": 18,
+      "section": "IV",
+      "title": "Yuga calendar boundaries",
+      "verses": [
+        "R32",
+        "Y5"
+      ],
+      "printed_page": 44,
+      "status": "textual",
+      "rule": "Starts in Māgha bright fortnight; ends in Pauṣa dark fortnight."
+    },
+    {
+      "number": 19,
+      "section": "IV",
+      "title": "Yuga commencement and solstices",
+      "verses": [
+        "R5",
+        "R6",
+        "Y6",
+        "Y7"
+      ],
+      "printed_page": 45,
+      "status": "emended",
+      "rule": "Ideal conjunction at Śraviṣṭhā start; opposite solstice at Āśleṣā midpoint; no absolute historical epoch inferred."
+    },
+    {
+      "number": 20,
+      "section": "IV",
+      "title": "Ayana starting tithis and nakṣatras",
+      "verses": [
+        "R8",
+        "R9",
+        "Y9",
+        "Y10"
+      ],
+      "printed_page": 46,
+      "status": "emended",
+      "rule": "186 tithis per ayana; starting labels 1,7,13,19,25 repeat. Deity-based nakṣatra sequence."
+    },
+    {
+      "number": 21,
+      "section": "IV",
+      "title": "Viṣuva calculation and enumeration",
+      "verses": [
+        "R31",
+        "R33",
+        "Y23"
+      ],
+      "printed_page": 46,
+      "status": "interpreted",
+      "rule": "P=6(2n−1); extra tithis=P/2; total T=93(2n−1). Ending labels 3,9,15,21,27 repeat."
+    },
+    {
+      "number": 22,
+      "section": "IV",
+      "title": "Season beginnings",
+      "verses": [
+        "Y11"
+      ],
+      "printed_page": 47,
+      "status": "emended",
+      "rule": "Two lunations plus two tithis = 62 tithis = 61 days; eighth season begins after 434 tithis."
+    },
+    {
+      "number": 23,
+      "section": "IV",
+      "title": "Parvan time and ritual omission",
+      "verses": [
+        "Y12"
+      ],
+      "printed_page": 48,
+      "status": "interpreted",
+      "rule": "Day parts A=(94P) mod 124; first-quarter criterion A<31. This ritual classification differs from sunrise omission."
+    },
+    {
+      "number": 24,
+      "section": "IV",
+      "title": "Current yuga year from Jupiter",
+      "verses": [
+        "Y4-0"
+      ],
+      "printed_page": 50,
+      "status": "excluded interpolation",
+      "rule": "Sastry identifies the unnumbered sign-count rule as an interpolation; retained in corpus, not original core or planetary ephemeris."
+    },
+    {
+      "number": 25,
+      "section": "V",
+      "title": "Parvarāśi",
+      "verses": [
+        "R4",
+        "Y13"
+      ],
+      "printed_page": 51,
+      "status": "emended",
+      "rule": "B=24y+2m+p; P=B+2 floor(B/60), using ordinary elapsed calendar coordinates."
+    },
+    {
+      "number": 26,
+      "section": "V",
+      "title": "Quarter-yuga and asterism fractions",
+      "verses": [
+        "Y14"
+      ],
+      "printed_page": 52,
+      "status": "obscure",
+      "rule": "At P=31,62,93,124 lunar parts=31,62,93,0; 610 kalās per lunar sector. Numerical comparator established; wording uncertain."
+    },
+    {
+      "number": 27,
+      "section": "V",
+      "title": "Bhāṃśa",
+      "verses": [
+        "R10",
+        "Y15"
+      ],
+      "printed_page": 53,
+      "status": "interpreted",
+      "rule": "P=12q+r; solar b=(8q+11r) mod124; add 62 at odd P for lunar parts."
+    },
+    {
+      "number": 28,
+      "section": "V",
+      "title": "Navaka and schematic lagna",
+      "verses": [
+        "R13",
+        "Y16"
+      ],
+      "printed_page": 54,
+      "status": "interpreted",
+      "rule": "P=9q+r; H=(q+7r+62(q mod2)+62(P mod2)) mod124; rising coordinate H−94P mod124."
+    },
+    {
+      "number": 29,
+      "section": "V",
+      "title": "Jāvādi and nakṣatra entry classification",
+      "verses": [
+        "R14",
+        "R15",
+        "Y17",
+        "Y18"
+      ],
+      "printed_page": 56,
+      "status": "emended",
+      "rule": "Mnemonic residue mod27; sequence step five. First-half and preceding-civil-day sufficient conditions are not converses."
+    },
+    {
+      "number": 30,
+      "section": "V",
+      "title": "Parvan bhādānakalā",
+      "verses": [
+        "R11",
+        "Y19"
+      ],
+      "printed_page": 58,
+      "status": "emended",
+      "rule": "b=8q+r; clock=(19q−73r) mod603. Restored 73 matches 124/124 parvans, 72 matches 16/124."
+    },
+    {
+      "number": 31,
+      "section": "V",
+      "title": "Tithi-nakṣatra mnemonic",
+      "verses": [
+        "Y20"
+      ],
+      "printed_page": 59,
+      "status": "approximate",
+      "rule": "Jāvādi(b+11t mod27); differs from exact lane in 363/1860 states."
+    },
+    {
+      "number": 32,
+      "section": "V",
+      "title": "Daily bhādānakalā",
+      "verses": [
+        "R21",
+        "Y21"
+      ],
+      "printed_page": 60,
+      "status": "approximate",
+      "rule": "(base+7t) mod603; nominal one-sector-per-tithi approximation, exact comparator separate."
+    },
+    {
+      "number": 33,
+      "section": "V",
+      "title": "Tithi ending and Sun's diurnal position",
+      "verses": [
+        "R20",
+        "Y22"
+      ],
+      "printed_page": 61,
+      "status": "textual",
+      "rule": "(94P−2t) mod124 day-parts; diurnal coordinate, not zodiac longitude."
+    },
+    {
+      "number": 34,
+      "section": "V",
+      "title": "Solar nakṣatra at any tithi boundary",
+      "verses": [
+        "Y25"
+      ],
+      "printed_page": 62,
+      "status": "interpreted",
+      "rule": "S=P+(11P+9t)/124 sectors from epoch."
+    },
+    {
+      "number": 35,
+      "section": "V",
+      "title": "Solar nakṣatra beginning",
+      "verses": [
+        "Y26"
+      ],
+      "printed_page": 63,
+      "status": "obscure",
+      "rule": "Exact start=instant−(b/9)(61/62) days; full wording involving eleven remains uncertain."
+    },
+    {
+      "number": 36,
+      "section": "V",
+      "title": "Sidereal-day correction",
+      "verses": [
+        "R12",
+        "Y27"
+      ],
+      "printed_page": 64,
+      "status": "approximate",
+      "rule": "Exact 124d/366 parts; rounded-third plus half-year step is one reconstruction. No inserted civil days."
+    },
+    {
+      "number": 37,
+      "section": "V",
+      "title": "Correction within yuga: intercalation",
+      "verses": [
+        "Y37"
+      ],
+      "printed_page": 65,
+      "status": "interpreted",
+      "rule": "900 schematic solar days, 915 civil days, 930 tithis per half-yuga; two extra lunations per yuga."
+    },
+    {
+      "number": 38,
+      "section": "V",
+      "title": "Ṛtuśeṣa",
+      "verses": [
+        "R23",
+        "Y41"
+      ],
+      "printed_page": 65,
+      "status": "interpreted",
+      "rule": "Nominal deficit P/2 tithis; exact seasonal remainder (−15P) mod62. Not half-civil-day insertion."
+    },
+    {
+      "number": 39,
+      "section": "V",
+      "title": "Daytime at any parvan",
+      "verses": [
+        "R22",
+        "Y40"
+      ],
+      "printed_page": 66,
+      "status": "textual",
+      "rule": "12+2x/61 muhūrtas; x elapsed from northward start or remaining to southward end."
+    },
+    {
+      "number": 40,
+      "section": "V",
+      "title": "Upavasatha and possible observational reset",
+      "verses": [
+        "R34"
+      ],
+      "printed_page": 66,
+      "status": "observation-dependent",
+      "rule": "Dark Caturdaśī with moonrise just after sunrise. Extra unreckoned day is commentary hypothesis, not a stated numerical instruction."
+    }
+  ],
+  "derived_tools": [
+    {
+      "title": "Sun–Moon phase transfer",
+      "basis": "5,67,62 revolutions and 1830 days",
+      "rule": "E=(744/61)d mod360; T=(62/61)d."
+    },
+    {
+      "title": "Exact sunrise anomaly counts",
+      "basis": "Mean-motion model, not separate original verse rule",
+      "rule": "30 skipped tithis, zero repeated tithis and 21 repeated lunar sectors per yuga."
+    },
+    {
+      "title": "Half-tithi versus half civil day",
+      "basis": "Derived comparison",
+      "rule": "12 half-tithis=183/31 d; 12 half civil days=6 d."
+    },
+    {
+      "title": "Four-yuga window",
+      "basis": "Modern research extension",
+      "rule": "4×1830=7320 days; not an attested supercycle."
+    },
+    {
+      "title": "Observational day insertion",
+      "basis": "Sastry p67 note4",
+      "rule": "1831 actual days with 1830 reckoned; separate correction lane."
+    },
+    {
+      "title": "Mean-period drift",
+      "basis": "Modern comparison only",
+      "rule": "Compare equal counts of periods; not an original Lagadha prescription."
+    }
+  ]
+}

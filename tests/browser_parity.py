@@ -150,6 +150,15 @@ try:
         assert page.locator('.half-tithi-figure').bounding_box()['width']<=581
         navigate('source-library')
         assert page.locator('#reference-editions a').count()>=4
+        navigate('rule-inventory')
+        assert page.locator('.inventory-table tbody tr').count()==40
+        assert page.locator('#rule-inventory a[href="corpus.html#Y37"]').count()>=1
+        navigate('drift')
+        assert page.locator('#drift-results tbody tr').count()==4
+        assert page.locator('#drift-results tbody tr').first.locator('td').last.inner_text()=='15.156200'
+        page.locator('#drift-yugas').evaluate("e=>{e.value=1;e.dispatchEvent(new Event('input'))}")
+        assert page.locator('#drift-count').inner_text()=='1'
+        assert page.locator('#drift-results tbody tr').first.locator('td').last.inner_text()=='3.789050'
         # Every menu item must resolve to exactly one visible panel.
         for section in page.locator('#atlas-nav [data-section]').evaluate_all('(es)=>es.map(e=>e.dataset.section)'):
             navigate(section)

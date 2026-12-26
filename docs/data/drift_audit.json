@@ -1,0 +1,222 @@
+{
+  "definition": "Elapsed model days minus modern mean days for equal count of completed periods. Not actual epoch-specific event residuals. Added day lane is optional unreckoned-day clock, not revised mean rates.",
+  "reference": "https://packolkata.imd.gov.in/panchang/en/astronomical-info",
+  "modern": {
+    "tropical_year": "365.242190",
+    "sidereal_year": "365.256363",
+    "synodic_month": "29.530589",
+    "sidereal_month": "27.321662"
+  },
+  "rows": [
+    {
+      "yugas": 0,
+      "days": 0,
+      "tropical": 0,
+      "sidereal_solar": 0,
+      "synodic": 0,
+      "sidereal_lunar": 0,
+      "plus_day_tropical": 0,
+      "plus_day_synodic": 0
+    },
+    {
+      "yugas": 1,
+      "days": 1830,
+      "tropical": 3.7890500000000884,
+      "sidereal_solar": 3.7181849999999486,
+      "synodic": -0.8965180000000146,
+      "sidereal_lunar": -0.5513539999999466,
+      "plus_day_tropical": 4.789050000000088,
+      "plus_day_synodic": 0.10348199999998542
+    },
+    {
+      "yugas": 2,
+      "days": 3660,
+      "tropical": 7.578100000000177,
+      "sidereal_solar": 7.436369999999897,
+      "synodic": -1.7930360000000292,
+      "sidereal_lunar": -1.1027079999998932,
+      "plus_day_tropical": 9.578100000000177,
+      "plus_day_synodic": 0.20696399999997084
+    },
+    {
+      "yugas": 3,
+      "days": 5490,
+      "tropical": 11.367150000000038,
+      "sidereal_solar": 11.154555000000073,
+      "synodic": -2.689553999999589,
+      "sidereal_lunar": -1.6540619999996125,
+      "plus_day_tropical": 14.367150000000038,
+      "plus_day_synodic": 0.310446000000411
+    },
+    {
+      "yugas": 4,
+      "days": 7320,
+      "tropical": 15.156200000000354,
+      "sidereal_solar": 14.872739999999794,
+      "synodic": -3.5860720000000583,
+      "sidereal_lunar": -2.2054159999997864,
+      "plus_day_tropical": 19.156200000000354,
+      "plus_day_synodic": 0.4139279999999417
+    },
+    {
+      "yugas": 5,
+      "days": 9150,
+      "tropical": 18.94525000000067,
+      "sidereal_solar": 18.590924999998606,
+      "synodic": -4.482589999999618,
+      "sidereal_lunar": -2.7567699999999604,
+      "plus_day_tropical": 23.94525000000067,
+      "plus_day_synodic": 0.5174100000003818
+    },
+    {
+      "yugas": 6,
+      "days": 10980,
+      "tropical": 22.734300000000076,
+      "sidereal_solar": 22.309110000000146,
+      "synodic": -5.379107999999178,
+      "sidereal_lunar": -3.308123999999225,
+      "plus_day_tropical": 28.734300000000076,
+      "plus_day_synodic": 0.620892000000822
+    },
+    {
+      "yugas": 7,
+      "days": 12810,
+      "tropical": 26.523349999999482,
+      "sidereal_solar": 26.027294999999867,
+      "synodic": -6.275625999998738,
+      "sidereal_lunar": -3.8594780000003084,
+      "plus_day_tropical": 33.52334999999948,
+      "plus_day_synodic": 0.7243740000012622
+    },
+    {
+      "yugas": 8,
+      "days": 14640,
+      "tropical": 30.312400000000707,
+      "sidereal_solar": 29.74547999999959,
+      "synodic": -7.172144000000117,
+      "sidereal_lunar": -4.410831999999573,
+      "plus_day_tropical": 38.31240000000071,
+      "plus_day_synodic": 0.8278559999998834
+    },
+    {
+      "yugas": 9,
+      "days": 16470,
+      "tropical": 34.10145000000193,
+      "sidereal_solar": 33.46366499999931,
+      "synodic": -8.068661999997857,
+      "sidereal_lunar": -4.962186000000656,
+      "plus_day_tropical": 43.10145000000193,
+      "plus_day_synodic": 0.9313380000021425
+    },
+    {
+      "yugas": 10,
+      "days": 18300,
+      "tropical": 37.89050000000134,
+      "sidereal_solar": 37.18184999999721,
+      "synodic": -8.965179999999236,
+      "sidereal_lunar": -5.513539999999921,
+      "plus_day_tropical": 47.89050000000134,
+      "plus_day_synodic": 1.0348200000007637
+    },
+    {
+      "yugas": 11,
+      "days": 20130,
+      "tropical": 41.679550000000745,
+      "sidereal_solar": 40.90003499999875,
+      "synodic": -9.861698000000615,
+      "sidereal_lunar": -6.064893999999185,
+      "plus_day_tropical": 52.679550000000745,
+      "plus_day_synodic": 1.1383019999993849
+    },
+    {
+      "yugas": 12,
+      "days": 21960,
+      "tropical": 45.46860000000015,
+      "sidereal_solar": 44.61822000000029,
+      "synodic": -10.758215999998356,
+      "sidereal_lunar": -6.61624799999845,
+      "plus_day_tropical": 57.46860000000015,
+      "plus_day_synodic": 1.241784000001644
+    },
+    {
+      "yugas": 13,
+      "days": 23790,
+      "tropical": 49.25764999999956,
+      "sidereal_solar": 48.336404999998194,
+      "synodic": -11.654733999999735,
+      "sidereal_lunar": -7.167602000001352,
+      "plus_day_tropical": 62.25764999999956,
+      "plus_day_synodic": 1.3452660000002652
+    },
+    {
+      "yugas": 14,
+      "days": 25620,
+      "tropical": 53.046699999998964,
+      "sidereal_solar": 52.054589999999735,
+      "synodic": -12.551251999997476,
+      "sidereal_lunar": -7.718956000000617,
+      "plus_day_tropical": 67.04669999999896,
+      "plus_day_synodic": 1.4487480000025243
+    },
+    {
+      "yugas": 15,
+      "days": 27450,
+      "tropical": 56.83575000000201,
+      "sidereal_solar": 55.77277499999764,
+      "synodic": -13.447769999998854,
+      "sidereal_lunar": -8.270309999999881,
+      "plus_day_tropical": 71.83575000000201,
+      "plus_day_synodic": 1.5522300000011455
+    },
+    {
+      "yugas": 16,
+      "days": 29280,
+      "tropical": 60.624800000001414,
+      "sidereal_solar": 59.49095999999918,
+      "synodic": -14.344288000000233,
+      "sidereal_lunar": -8.821663999999146,
+      "plus_day_tropical": 76.62480000000141,
+      "plus_day_synodic": 1.6557119999997667
+    },
+    {
+      "yugas": 17,
+      "days": 31110,
+      "tropical": 64.41385000000082,
+      "sidereal_solar": 63.20914499999708,
+      "synodic": -15.240805999997974,
+      "sidereal_lunar": -9.37301799999841,
+      "plus_day_tropical": 81.41385000000082,
+      "plus_day_synodic": 1.7591940000020259
+    },
+    {
+      "yugas": 18,
+      "days": 32940,
+      "tropical": 68.20290000000386,
+      "sidereal_solar": 66.92732999999862,
+      "synodic": -16.137323999995715,
+      "sidereal_lunar": -9.924372000001313,
+      "plus_day_tropical": 86.20290000000386,
+      "plus_day_synodic": 1.862676000004285
+    },
+    {
+      "yugas": 19,
+      "days": 34770,
+      "tropical": 71.99195000000327,
+      "sidereal_solar": 70.64551499999652,
+      "synodic": -17.033841999997094,
+      "sidereal_lunar": -10.47572599999694,
+      "plus_day_tropical": 90.99195000000327,
+      "plus_day_synodic": 1.9661580000029062
+    },
+    {
+      "yugas": 20,
+      "days": 36600,
+      "tropical": 75.78100000000268,
+      "sidereal_solar": 74.36369999999442,
+      "synodic": -17.930359999998473,
+      "sidereal_lunar": -11.027079999999842,
+      "plus_day_tropical": 95.78100000000268,
+      "plus_day_synodic": 2.0696400000015274
+    }
+  ]
+}
