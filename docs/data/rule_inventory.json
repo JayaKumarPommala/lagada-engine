@@ -226,7 +226,14 @@
       ],
       "printed_page": 37,
       "status": "interpreted",
-      "rule": "50 palas per āḍhaka; droṇa = 4 āḍhakas; nāḍikā water volume = 4 − 3/16 = 61/16 āḍhaka."
+      "rule": "50 palas per āḍhaka; droṇa = 4 āḍhakas; nāḍikā water volume = 4 − 3/16 = 61/16 āḍhaka.",
+      "explanation": "A fixed quantity of water serves as the reference for measuring a nāḍikā. This converts the text’s volume description into relative timekeeping metrology, not an automatic water clock.",
+      "implementation": "Use the conventional relations 1 droṇa = 4 āḍhakas and 1 kuḍava = 1/16 āḍhaka. Subtract three kuḍavas. The engine stores the resulting relative volume and the water weight in palas.",
+      "example": "4 − 3/16 = 61/16 āḍhaka; with 50 palas per āḍhaka, 1525/8 palas of water.",
+      "application": "Compare time-measure references and water-clock descriptions without assuming a modern litre or kilogram conversion.",
+      "qualification": "The conversion relations are supplied by conventional metrology; actual discharge rate and vessel geometry are not modeled.",
+      "related_section": "#completion",
+      "anchor": "rule-05"
     },
     {
       "number": 6,
@@ -237,7 +244,14 @@
       ],
       "printed_page": 37,
       "status": "unresolved",
-      "rule": "Two nāḍikās per muhūrta; 50 palas per āḍhaka. Remaining volume relation lacks a secure reading; do not harmonize with Y24."
+      "rule": "Two nāḍikās per muhūrta; 50 palas per āḍhaka. Remaining volume relation lacks a secure reading; do not harmonize with Y24.",
+      "explanation": "The Ārca recension contains a related water measure, but its final clause differs from the Yājuṣa reduction instruction.",
+      "implementation": "Retain the clear relations—two nāḍikās per muhūrta and 50 palas per āḍhaka. Record the ambiguous kumbha, droṇa and three-kuṭapa clause as unresolved; do not manufacture a second volume formula.",
+      "example": "2 nāḍikās = 1 muhūrta. No unique droṇa volume follows from the damaged R17 clause alone.",
+      "application": "Evaluate variant water-clock descriptions and decide which parts can safely enter the numerical calculation.",
+      "qualification": "R17 says increase, whereas Y24 says reduction. The Y24 volume must not be attributed directly to R17.",
+      "related_section": "#critical-apparatus",
+      "anchor": "rule-06"
     },
     {
       "number": 7,
@@ -249,7 +263,14 @@
       ],
       "printed_page": 37,
       "status": "emended",
-      "rule": "201/20 kalās = 1 nāḍikā; 2 nāḍikās = 1 muhūrta; 30 muhūrtas = 603 kalās = 1 day."
+      "rule": "201/20 kalās = 1 nāḍikā; 2 nāḍikās = 1 muhūrta; 30 muhūrtas = 603 kalās = 1 day.",
+      "explanation": "Convert among the textual divisions of a day. The fractional kalā count is the key link between the sixty-nāḍikā day and the 603-kalā day.",
+      "implementation": "Represent each time unit as an exact rational fraction of a civil day. Convert by multiplying by the source unit duration and dividing by the target unit duration.",
+      "example": "1 nāḍikā = 603/60 = 201/20 = 10.05 kalās; 1 muhūrta = 201/10 kalās.",
+      "application": "Convert an event time stated in muhūrtas, nāḍikās, kalās or fractions of a day into a common coordinate.",
+      "qualification": "The number morphology has an editorial interpretation; the numerical unit system is internally consistent.",
+      "related_section": "#pdf-audit",
+      "anchor": "rule-07"
     },
     {
       "number": 8,
@@ -261,7 +282,14 @@
       ],
       "printed_page": 38,
       "status": "interpreted",
-      "rule": "Pāda = 31; 124 kāṣṭhās = 1 kalā; separate 124 day-parts and 124 asterism-parts."
+      "rule": "Pāda = 31; 124 kāṣṭhās = 1 kalā; separate 124 day-parts and 124 asterism-parts.",
+      "explanation": "The numerical pāda (quarter) is 31 in the 124-part subdivisions used for day parts and asterism parts. A kalā likewise has 124 kāṣṭhās.",
+      "implementation": "Keep the unit dimensions separate. Use 1/124 day per day-part, 1/124 sector per asterism-part, and 1/(603×124) day per kāṣṭhā. Four groups of 31 give 124.",
+      "example": "31 day-parts = 1/4 civil day; 31 kāṣṭhās = 1/4 kalā. The same count does not make these durations equal.",
+      "application": "Decode fractional event times and distinguish similar numerical expressions in Sanskrit passages.",
+      "qualification": "Numerical equality does not imply physical equality of units.",
+      "related_section": "#difficult-readings",
+      "anchor": "rule-08"
     },
     {
       "number": 9,
@@ -273,7 +301,14 @@
       ],
       "printed_page": 38,
       "status": "textual",
-      "rule": "5 gurvakṣaras = 10 mātrās = 1 kāṣṭhā; duration, not a universal speech tempo."
+      "rule": "5 gurvakṣaras = 10 mātrās = 1 kāṣṭhā; duration, not a universal speech tempo.",
+      "explanation": "A kāṣṭhā is expressed through the duration of five heavy syllables; the associated metrology counts ten mātrās.",
+      "implementation": "Store kāṣṭhā as 1/(603×124) day; subdivide by five for gurvakṣara and ten for mātrā. Preserve rational values instead of rounding to seconds.",
+      "example": "1 kāṣṭhā = 1/74772 civil day = 5 gurvakṣaras = 10 mātrās.",
+      "application": "Translate syllable-based time measures into the internal calendrical unit system.",
+      "qualification": "This defines a schematic metrological relation, not the actual duration of every recited syllable.",
+      "related_section": "#extended",
+      "anchor": "rule-09"
     },
     {
       "number": 10,
@@ -285,7 +320,14 @@
       ],
       "printed_page": 38,
       "status": "emended",
-      "rule": "4½ nakṣatra sectors per nominal ṛtu; lunar seasons are nominal, not terrestrial seasons."
+      "rule": "4½ nakṣatra sectors per nominal ṛtu; lunar seasons are nominal, not terrestrial seasons.",
+      "explanation": "Each nominal ṛtu spans one sixth of a 27-sector revolution. The solar and lunar nominal seasons therefore have the same angular span, but different durations.",
+      "implementation": "Divide a complete revolution by six to get 9/2 sectors. Use the solar year for terrestrial seasons and the lunar sidereal revolution for the distinct lunar ṛtu count.",
+      "example": "Solar ṛtu = 366/6 = 61 days; lunar nominal ṛtu = (1830/67)/6 = 305/67 days.",
+      "application": "Distinguish passages that describe solar seasons from passages that use a lunar cyclic subdivision.",
+      "qualification": "Lunar ṛtu is not the terrestrial seasonal cycle; the half-fifth expression relies on an edited reading.",
+      "related_section": "#kalacakra",
+      "anchor": "rule-10"
     },
     {
       "number": 11,
@@ -296,7 +338,14 @@
       ],
       "printed_page": 38,
       "status": "textual",
-      "rule": "366 days = 12 solar months = 6 ṛtus = 2 ayanas; five years = 1830 days."
+      "rule": "366 days = 12 solar months = 6 ṛtus = 2 ayanas; five years = 1830 days.",
+      "explanation": "The five-year yuga is composed of 366-day solar years with twelve solar months, six ṛtus and two ayanas each.",
+      "implementation": "Use exact divisions of 366 days and repeat the year five times. Solar-month indices, season indices and ayana indices are computed from elapsed days.",
+      "example": "One solar month = 30½ days; one ṛtu = 61 days; one ayana = 183 days; five years = 1830 days.",
+      "application": "Convert years, seasons and half-years into a continuous schematic chronology.",
+      "qualification": "A schematic 366-day year is not an exact modern tropical year; see the drift audit.",
+      "related_section": "#core",
+      "anchor": "rule-11"
     },
     {
       "number": 12,
@@ -314,7 +363,14 @@
       ],
       "printed_page": 39,
       "status": "ritual register",
-      "rule": "27 deity associations in Kṛttikā order; naming convention."
+      "rule": "27 deity associations in Kṛttikā order; naming convention.",
+      "explanation": "The verses list the deities of the 27 nakṣatras, beginning with Kṛttikā. They also prescribe a ritual naming association.",
+      "implementation": "Keep a named lookup register in the stated order and align it with the Dhaniṣṭhā-based engine index. Return the associated deity for each nakṣatra.",
+      "example": "Kṛttikā → Agni; Rohiṇī → Prajāpati; Dhaniṣṭhā → Vasus.",
+      "application": "Recognize deity-based nakṣatra references, including the special-day verses, and compare ritual terminology.",
+      "qualification": "The register supplies textual correspondences, not a physical astronomical or predictive law.",
+      "related_section": "#javadi-visuva",
+      "anchor": "rule-12"
     },
     {
       "number": 13,
@@ -325,7 +381,14 @@
       ],
       "printed_page": 40,
       "status": "ritual register",
-      "rule": "Two five-member nakṣatra classifications; not a physical astronomical law."
+      "rule": "Two five-member nakṣatra classifications; not a physical astronomical law.",
+      "explanation": "Y36 identifies two five-member ritual categories, ugra and krūra.",
+      "implementation": "Store two sets of nakṣatra names; return ugra, krūra or not listed in this verse. Preserve the editorial Svātī reading.",
+      "example": "Ārdrā is ugra; Maghā is krūra; Rohiṇī is not listed in either category here.",
+      "application": "Classify ritual references without adding categories absent from the verse.",
+      "qualification": "This is a ritual register. It is not a modern physical property or a safety prediction.",
+      "related_section": "#completion",
+      "anchor": "rule-13"
     },
     {
       "number": 14,
@@ -337,7 +400,14 @@
       ],
       "printed_page": 40,
       "status": "interpreted",
-      "rule": "Known result × target quantity / known quantity."
+      "rule": "Known result × target quantity / known quantity.",
+      "explanation": "A proportional calculation transfers a known relationship to a requested quantity.",
+      "implementation": "Compute known result multiplied by target quantity, divided by known quantity. Reject zero denominators; preserve fractions.",
+      "example": "If 61 days correspond to 62 tithis, 183 days correspond to 62×183/61 = 186 tithis.",
+      "application": "Reconstruct proportional astronomical instructions, scale measurements and check unit conversions.",
+      "qualification": "The exact operands must be identified from context; the verse is a general calculation procedure.",
+      "related_section": "#pdf-audit",
+      "anchor": "rule-14"
     },
     {
       "number": 15,
@@ -353,7 +423,14 @@
       ],
       "printed_page": 41,
       "status": "interpreted",
-      "rule": "1830 days, 1835 stellar risings, 1768 lunar risings, 1809 lunar sectors, 135 solar sectors, 134 lunar ayanas, 124 parvans; month counts 61/62/67. Distinguish solar month 30½ d and civil month 30 d."
+      "rule": "1830 days, 1835 stellar risings, 1768 lunar risings, 1809 lunar sectors, 135 solar sectors, 134 lunar ayanas, 124 parvans; month counts 61/62/67. Distinguish solar month 30½ d and civil month 30 d.",
+      "explanation": "The yuga constants describe the simultaneous mean cycles of the Sun, Moon, stellar risings and lunar phases.",
+      "implementation": "Store the closure counts; derive periods from total elapsed days divided by the relevant count. Keep solar, civil, synodic lunar and sidereal lunar months separate.",
+      "example": "1830/62 = 915/31 days per lunation; 1830/67 days per lunar sidereal revolution; 1809 lunar and 135 solar nakṣatra traversals; 1835 stellar risings.",
+      "application": "Convert between mean elapsed days and angular or phase cycles, and cross-check the completeness of the yuga.",
+      "qualification": "These are ideal mean counts, not actual observed rises for every terrestrial location.",
+      "related_section": "#core",
+      "anchor": "rule-15"
     },
     {
       "number": 16,
@@ -364,7 +441,14 @@
       ],
       "printed_page": 42,
       "status": "emended",
-      "rule": "1835 × 27 = 49545 schematic stellar lagna counts; 67 × 6 = 402 lunar ṛtus. Not a local physical ascendant."
+      "rule": "1835 × 27 = 49545 schematic stellar lagna counts; 67 × 6 = 402 lunar ṛtus. Not a local physical ascendant.",
+      "explanation": "R19 gives a way to count schematic rising divisions and nominal lunar ṛtus from stellar and lunar cycle counts.",
+      "implementation": "Multiply 1835 stellar risings by 27 sectors and 67 lunar revolutions by six nominal lunar seasons.",
+      "example": "1835×27 = 49,545 schematic lagna counts; 67×6 = 402 lunar ṛtus.",
+      "application": "Investigate cycle-counting passages and distinguish count-based lagna from local ascendant calculations.",
+      "qualification": "The adopted stellar-month and group readings involve emendation. No physical latitude-dependent ascendant is computed.",
+      "related_section": "#completion",
+      "anchor": "rule-16"
     },
     {
       "number": 17,
@@ -376,7 +460,14 @@
       ],
       "printed_page": 44,
       "status": "textual",
-      "rule": "Daily change 4/61 nāḍikā = 2/61 muhūrta; total 6 muhūrtas per ayana."
+      "rule": "Daily change 4/61 nāḍikā = 2/61 muhūrta; total 6 muhūrtas per ayana.",
+      "explanation": "The day length increases in the northern ayana and decreases in the southern ayana; the total change over an ayana is six muhūrtas.",
+      "implementation": "Use a linear triangular daylight function with 183-day half-years. The daily slope is 2/61 muhūrta, or 4/61 nāḍikā.",
+      "example": "At the northward start daylight is 12 muhūrtas; at day 183 it is 18; difference = 6.",
+      "application": "Reconstruct schematic seasonal day/night durations and compare day-length expressions in the corpus.",
+      "qualification": "The rule is an idealized calendar measure, not location-specific sunrise or sunset.",
+      "related_section": "#kalacakra",
+      "anchor": "rule-17"
     },
     {
       "number": 18,
@@ -388,7 +479,14 @@
       ],
       "printed_page": 44,
       "status": "textual",
-      "rule": "Starts in Māgha bright fortnight; ends in Pauṣa dark fortnight."
+      "rule": "Starts in Māgha bright fortnight; ends in Pauṣa dark fortnight.",
+      "explanation": "The text specifies the calendrical boundaries of the five-year yuga: Māgha bright fortnight at the start, Pauṣa dark fortnight at the end.",
+      "implementation": "Set elapsed day zero to the ideal epoch. Track five-year position, phase and month index; distinguish the separately chosen extra-month labeling convention.",
+      "example": "d=0 begins Śukla Pratipadā. At d=1830, the next cycle begins; the preceding ending tithi is Amāvāsyā.",
+      "application": "Interpret month and fortnight statements relative to a cycle boundary, without assigning a historical Gregorian date.",
+      "qualification": "The engine’s reconstructed labels for extra months are a convention, not a literal proof of every traditional month name or placement.",
+      "related_section": "#wheel",
+      "anchor": "rule-18"
     },
     {
       "number": 19,
@@ -402,7 +500,14 @@
       ],
       "printed_page": 45,
       "status": "emended",
-      "rule": "Ideal conjunction at Śraviṣṭhā start; opposite solstice at Āśleṣā midpoint; no absolute historical epoch inferred."
+      "rule": "Ideal conjunction at Śraviṣṭhā start; opposite solstice at Āśleṣā midpoint; no absolute historical epoch inferred.",
+      "explanation": "The ideal epoch coordinates the Sun and Moon at the start of Śraviṣṭhā and the northward solstitial turning; the opposite solar turning is at the midpoint of Āśleṣā.",
+      "implementation": "Use the epoch-relative zero of the equal-sector model. Advance solar sectors by 9d/122 and lunar sectors by 603d/610.",
+      "example": "At d=0 both are at Dhaniṣṭhā. At d=183 solar position is 13½ sectors from the origin, halfway through Āśleṣā.",
+      "application": "Use as a relative reference for mean positions and half-year boundaries; compare separately with observed astronomy.",
+      "qualification": "The epoch is schematic and not an established absolute historical date or modern stellar-boundary measurement.",
+      "related_section": "#wheel",
+      "anchor": "rule-19"
     },
     {
       "number": 20,
@@ -416,7 +521,14 @@
       ],
       "printed_page": 46,
       "status": "emended",
-      "rule": "186 tithis per ayana; starting labels 1,7,13,19,25 repeat. Deity-based nakṣatra sequence."
+      "rule": "186 tithis per ayana; starting labels 1,7,13,19,25 repeat. Deity-based nakṣatra sequence.",
+      "explanation": "At successive ayana starts, the lunar phase and nakṣatra follow a repeating arithmetic sequence, expressed partly through the associated deities.",
+      "implementation": "Evaluate exact state at d=183i for i=0…9. The tithi index advances by 186, hence six modulo thirty; use the lunar sector and deity register.",
+      "example": "Starting tithis: 1, 7, 13, 19, 25, then repeat. First ayana starts with Moon at Dhaniṣṭhā.",
+      "application": "Test descriptions of ayana beginnings, lunar tithi and nakṣatra together rather than in isolation.",
+      "qualification": "The first-tithi reading depends on variant resolution; use current tithi labels, not ending tithi labels.",
+      "related_section": "#completion",
+      "anchor": "rule-20"
     },
     {
       "number": 21,
@@ -429,7 +541,14 @@
       ],
       "printed_page": 46,
       "status": "interpreted",
-      "rule": "P=6(2n−1); extra tithis=P/2; total T=93(2n−1). Ending labels 3,9,15,21,27 repeat."
+      "rule": "P=6(2n−1); extra tithis=P/2; total T=93(2n−1). Ending labels 3,9,15,21,27 repeat.",
+      "explanation": "Viṣuva is the midpoint of an ayana in the ideal cycle. R31/Y23 give an arithmetic way of obtaining the completed parvans and extra tithis.",
+      "implementation": "For one-based ordinal n, double it, subtract one, multiply by six to get P, add P/2 tithis to 15P, and convert using 61/62 day per tithi.",
+      "example": "n=1: P=6, extra=3, total T=93, d=91½; ending tithi 3 (current tithi 4 at that boundary).",
+      "application": "Locate schematic equinox-like midpoints and compare textual tithi labels with a known cycle position.",
+      "qualification": "The exact grid is equal-quarter schematic; R33 has editorial issues and physical equinoxes do not follow equal quarters.",
+      "related_section": "#javadi-visuva",
+      "anchor": "rule-21"
     },
     {
       "number": 22,
@@ -440,7 +559,14 @@
       ],
       "printed_page": 47,
       "status": "emended",
-      "rule": "Two lunations plus two tithis = 62 tithis = 61 days; eighth season begins after 434 tithis."
+      "rule": "Two lunations plus two tithis = 62 tithis = 61 days; eighth season begins after 434 tithis.",
+      "explanation": "A nominal solar ṛtu contains two lunations plus two tithis. The seasonal beginning therefore advances two tithi labels per season.",
+      "implementation": "Use n=1…30 for season ordinals; elapsed tithis = 62(n−1); elapsed day = 61(n−1). Track the half-yuga separately.",
+      "example": "Eighth season: 434 elapsed tithis = 427 days; current tithi 15, Śukla Pūrṇimā.",
+      "application": "Check month-and-tithi patterns at seasonal beginnings and compare half-yuga structures.",
+      "qualification": "Y11's difficult compound and ṛdu restoration remain conjectural; the exact grid is the comparator.",
+      "related_section": "#difficult-readings",
+      "anchor": "rule-22"
     },
     {
       "number": 23,
@@ -451,7 +577,14 @@
       ],
       "printed_page": 48,
       "status": "interpreted",
-      "rule": "Day parts A=(94P) mod 124; first-quarter criterion A<31. This ritual classification differs from sunrise omission."
+      "rule": "Day parts A=(94P) mod 124; first-quarter criterion A<31. This ritual classification differs from sunrise omission.",
+      "explanation": "The end of a parvan can be placed in one of four divisions of the civil day. Y12 applies a specific first-quarter ritual classification.",
+      "implementation": "For completed parvan P, compute instant 915P/62 days and residual A=94P mod 124. Classify A<31 as the adopted ritual indicator; leave the epoch undefined.",
+      "example": "P=37: day 546 + 6/124; A=6, so the first-quarter indicator is true. There are 32 such completed parvans per yuga.",
+      "application": "Evaluate the time-of-day constraint in ritual passages and distinguish it from an actual skipped sunrise tithi.",
+      "qualification": "The restored wording is uncertain; the indicator is not a physical omission of a tithi or an instruction to remove a civil day.",
+      "related_section": "#completion",
+      "anchor": "rule-23"
     },
     {
       "number": 24,
@@ -462,7 +595,14 @@
       ],
       "printed_page": 50,
       "status": "excluded interpolation",
-      "rule": "Sastry identifies the unnumbered sign-count rule as an interpolation; retained in corpus, not original core or planetary ephemeris."
+      "rule": "Sastry identifies the unnumbered sign-count rule as an interpolation; retained in corpus, not original core or planetary ephemeris.",
+      "explanation": "An unnumbered Yājuṣa passage uses Jupiter's zodiacal sign count in a yuga-year reckoning. The edition treats it as a later interpolation.",
+      "implementation": "Preserve the original passage and working translation in the corpus, with excluded status. Do not calculate Jupiter's longitude or infer a planetary orbit from the arithmetic.",
+      "example": "No original-core numerical output. The source passage is linked for comparison only.",
+      "application": "Identify Jupiter-year references as separate evidence; require an independently specified planetary model when testing planetary claims.",
+      "qualification": "The wording is partly restored and the interpolation is not accepted as a Lagadha planetary ephemeris.",
+      "related_section": "#capability-boundary",
+      "anchor": "rule-24"
     },
     {
       "number": 25,
@@ -474,7 +614,14 @@
       ],
       "printed_page": 51,
       "status": "emended",
-      "rule": "B=24y+2m+p; P=B+2 floor(B/60), using ordinary elapsed calendar coordinates."
+      "rule": "B=24y+2m+p; P=B+2 floor(B/60), using ordinary elapsed calendar coordinates.",
+      "explanation": "Parvarāśi converts an ordinary elapsed calendar coordinate into an elapsed parvan number, accounting for the two additional fortnights at each completed sixty ordinary parvans.",
+      "implementation": "Use zero-based elapsed years y, ordinary months m and fortnight offset p (0 or 1). Compute B=24y+2m+p, then add 2 floor(B/60). For an intercalary month itself use the explicit elapsed-parvan lane.",
+      "example": "Fourth year, ninth elapsed ordinary month, dark-fortnight offset: y=3, m=9, p=1; B=91; P=93.",
+      "application": "Translate textual year–month–fortnight coordinates into one shared index for phase, nakṣatra and time calculations.",
+      "qualification": "The elapsed coordinate and intercalary naming convention are explicit reconstructions; do not subtract the ordinal year twice.",
+      "related_section": "#pdf-audit",
+      "anchor": "rule-25"
     },
     {
       "number": 26,
@@ -485,7 +632,14 @@
       ],
       "printed_page": 52,
       "status": "obscure",
-      "rule": "At P=31,62,93,124 lunar parts=31,62,93,0; 610 kalās per lunar sector. Numerical comparator established; wording uncertain."
+      "rule": "At P=31,62,93,124 lunar parts=31,62,93,0; 610 kalās per lunar sector. Numerical comparator established; wording uncertain.",
+      "explanation": "Quarter-yuga checkpoints connect fractions of the yuga to lunar sector fractions. The printed Y14 wording is obscure, so the precise algebra is a separate comparator.",
+      "implementation": "At P=31,62,93,124, compute elapsed day 1830P/124 and lunar sectors 1809P/124. Express residuals in day-parts or sector-parts; do not interchange them.",
+      "example": "P=31 gives 457½ days and 452¼ lunar sectors; day-parts 62, lunar parts 31. At P=124 both residuals are zero.",
+      "application": "Check fractional cycle boundaries and metrological relationships involving pāda, half and three quarters.",
+      "qualification": "The exact checkpoint table supports the mathematical interpretation but does not certify the damaged syntax.",
+      "related_section": "#y14-quarter",
+      "anchor": "rule-26"
     },
     {
       "number": 27,
@@ -497,7 +651,14 @@
       ],
       "printed_page": 53,
       "status": "interpreted",
-      "rule": "P=12q+r; solar b=(8q+11r) mod124; add 62 at odd P for lunar parts."
+      "rule": "P=12q+r; solar b=(8q+11r) mod124; add 62 at odd P for lunar parts.",
+      "explanation": "Bhāṃśa gives the fractional solar and lunar asterism positions at a completed parvan. Twelve-parvan groups yield a shortcut.",
+      "implementation": "Divide P by twelve into quotient q and remainder r. Compute solar b=(8q+11r) mod124; for odd P add 62 mod124 to get lunar b.",
+      "example": "P=93: q=7,r=9; solar b=(56+99) mod124=31; lunar b=93.",
+      "application": "Find solar and lunar fractions and feed the result into the Jāvādi and entry-clock calculations.",
+      "qualification": "Odd completed parvans are full-moon endings in the adopted convention; do not substitute a physical modern longitude.",
+      "related_section": "#pdf-audit",
+      "anchor": "rule-27"
     },
     {
       "number": 28,
@@ -509,7 +670,14 @@
       ],
       "printed_page": 54,
       "status": "interpreted",
-      "rule": "P=9q+r; H=(q+7r+62(q mod2)+62(P mod2)) mod124; rising coordinate H−94P mod124."
+      "rule": "P=9q+r; H=(q+7r+62(q mod2)+62(P mod2)) mod124; rising coordinate H−94P mod124.",
+      "explanation": "Navaka reconstructs an angular hour-angle/rising coordinate by grouping parvans in nines, with two distinct half-circle adjustments.",
+      "implementation": "Divide P by nine. Use q+7r+62(q mod2)+62(P mod2) modulo124 for H; subtract the parvan day-parts 94P mod124 and reduce again. Convert rising parts to 27-sector units.",
+      "example": "P=93: H=93; day-parts=62; rising parts=31; schematic lagna=27×31/124=27/4 sectors.",
+      "application": "Compare textually prescribed rising coordinates and parvan fractions in the same mean-motion framework.",
+      "qualification": "The parity mapping is reconstructed; this is not the physical local ascendant or actual horizon geometry.",
+      "related_section": "#completion",
+      "anchor": "rule-28"
     },
     {
       "number": 29,
@@ -523,7 +691,14 @@
       ],
       "printed_page": 56,
       "status": "emended",
-      "rule": "Mnemonic residue mod27; sequence step five. First-half and preceding-civil-day sufficient conditions are not converses."
+      "rule": "Mnemonic residue mod27; sequence step five. First-half and preceding-civil-day sufficient conditions are not converses.",
+      "explanation": "Jāvādi is a mnemonic sequence for identifying nakṣatras from residues; the adjacent entry rules give sufficient conditions about the time of entry.",
+      "implementation": "Use one-based residue j (zero represents 27), and advance five positions from Aśvinī for each increment. Independently compare the lunar sector fraction with the day-parts and exact entry instant.",
+      "example": "At P=93, solar residue 31 identifies Viśākhā and lunar residue 93 identifies Bharaṇī. Entry is on the previous civil day but still within the ending tithi.",
+      "application": "Decode mnemonic sequences and test earlier-day entry statements without confusing civil-day and tithi boundaries.",
+      "qualification": "Mnemonic syllables vary by witness, and the R15/Y17 conditions are not biconditionals.",
+      "related_section": "#javadi-visuva",
+      "anchor": "rule-29"
     },
     {
       "number": 30,
@@ -535,7 +710,14 @@
       ],
       "printed_page": 58,
       "status": "emended",
-      "rule": "b=8q+r; clock=(19q−73r) mod603. Restored 73 matches 124/124 parvans, 72 matches 16/124."
+      "rule": "b=8q+r; clock=(19q−73r) mod603. Restored 73 matches 124/124 parvans, 72 matches 16/124.",
+      "explanation": "Bhādānakalā gives the civil-day clock fraction of the lunar nakṣatra’s beginning at a parvan.",
+      "implementation": "Divide lunar b into groups of eight, q and r. Compute (19q−73r) mod603; separately obtain the absolute entry day by subtracting the elapsed fraction of a lunar transit from the parvan instant.",
+      "example": "P=93: lunar b=93=8×11+5; 209−365 modulo603=447 kalās. Exact entry day is 1371+447/603.",
+      "application": "Recover the mean time of lunar entry and compare the transmitted 72 with the edited 73 using an exact comparator.",
+      "qualification": "73 is an emendation; it matches all 124 parvan clock fractions within this model, not proof of original manuscript wording.",
+      "related_section": "#completion",
+      "anchor": "rule-30"
     },
     {
       "number": 31,
@@ -546,7 +728,14 @@
       ],
       "printed_page": 59,
       "status": "approximate",
-      "rule": "Jāvādi(b+11t mod27); differs from exact lane in 363/1860 states."
+      "rule": "Jāvādi(b+11t mod27); differs from exact lane in 363/1860 states.",
+      "explanation": "Y20 provides a quick estimate of the Moon’s nakṣatra at tithi boundaries between parvans.",
+      "implementation": "With t elapsed tithis after P (0…14), add 11t to the parvan lunar residue and use the Jāvādi mapping. Independently calculate exact lunar sectors using 603/620 sectors per tithi.",
+      "example": "P=36, t=10: mnemonic Jyeṣṭhā; exact Anurādhā with 114/124 sector parts. The mnemonic differs in 363 of 1860 tested states.",
+      "application": "Use the historical shortcut as a candidate and the exact lane to test narrative tithi–nakṣatra combinations.",
+      "qualification": "The shortcut is not exact at intermediate tithis. A matching mean model still does not establish observed sky positions.",
+      "related_section": "#completion",
+      "anchor": "rule-31"
     },
     {
       "number": 32,
@@ -558,7 +747,14 @@
       ],
       "printed_page": 60,
       "status": "approximate",
-      "rule": "(base+7t) mod603; nominal one-sector-per-tithi approximation, exact comparator separate."
+      "rule": "(base+7t) mod603; nominal one-sector-per-tithi approximation, exact comparator separate.",
+      "explanation": "R21/Y21 estimates the lunar nakṣatra-entry clock between parvans by adding seven kalās for each elapsed tithi.",
+      "implementation": "Take the parvan bhādānakalā clock and add 7t modulo603. Compare the absolute entry instant from exact mean lunar position; maintain day rollover separately.",
+      "example": "P=93,t=8: 447+56=503 kalās in the shortcut lane.",
+      "application": "Compare quick daily-entry computations with the exact mean-motion result before interpreting a textual timing claim.",
+      "qualification": "Like Y20, it assumes the nominal sector advance and differs from the exact lane in 363 of 1860 tested states.",
+      "related_section": "#completion",
+      "anchor": "rule-32"
     },
     {
       "number": 33,
@@ -570,7 +766,14 @@
       ],
       "printed_page": 61,
       "status": "textual",
-      "rule": "(94P−2t) mod124 day-parts; diurnal coordinate, not zodiac longitude."
+      "rule": "(94P−2t) mod124 day-parts; diurnal coordinate, not zodiac longitude.",
+      "explanation": "The tithi-ending rule gives the fraction of a reference civil day at which a tithi boundary occurs; it is expressed as a solar diurnal coordinate.",
+      "implementation": "Compute A=(94P−2t) mod124. Combine with the absolute mean boundary day floor((15P+t)×61/62).",
+      "example": "P=93,t=8: (8742−16) mod124=46 day-parts, i.e. 46/124 day after reference sunrise.",
+      "application": "Compare precise tithi-end statements or fractions of the civil day.",
+      "qualification": "This is a mean diurnal coordinate, not the Sun’s ecliptic longitude or actual local sunrise clock.",
+      "related_section": "#pdf-audit",
+      "anchor": "rule-33"
     },
     {
       "number": 34,
@@ -581,7 +784,14 @@
       ],
       "printed_page": 62,
       "status": "interpreted",
-      "rule": "S=P+(11P+9t)/124 sectors from epoch."
+      "rule": "S=P+(11P+9t)/124 sectors from epoch.",
+      "explanation": "Y25 supplies the Sun’s mean asterism position at a tithi boundary from parvan and tithi counts.",
+      "implementation": "Multiply P by 11 and t by 9, divide their sum by 124 and add the whole parvan term P. Separate whole sectors and the residual; reduce the whole sector modulo 27 for its name.",
+      "example": "P=93,t=8: S=93+(1023+72)/124=101+103/124 sectors from epoch.",
+      "application": "Find the solar sector and fractional position associated with a specified parvan and tithi.",
+      "qualification": "The adopted formula is exact within the mean model; actual solar motion is not uniform.",
+      "related_section": "#pdf-audit",
+      "anchor": "rule-34"
     },
     {
       "number": 35,
@@ -592,7 +802,14 @@
       ],
       "printed_page": 63,
       "status": "obscure",
-      "rule": "Exact start=instant−(b/9)(61/62) days; full wording involving eleven remains uncertain."
+      "rule": "Exact start=instant−(b/9)(61/62) days; full wording involving eleven remains uncertain.",
+      "explanation": "Y26 seeks the beginning of the Sun’s current nakṣatra transit. Its complement procedure is only partly recoverable from the wording.",
+      "implementation": "For fractional solar b/124, the elapsed tithis in that sector are b/9. Subtract their exact duration b/9×61/62 from the instant. Retain the equivalent complement calculation as a separate interpretation.",
+      "example": "P=93,t=8: b=103; subtract 6283/558 days. Entry is at solar sector 101, at 12322/9 elapsed days.",
+      "application": "Recover the mean entry instant and compare candidate translations of the division-and-complement clause.",
+      "qualification": "The final eleven expression is not definitively parsed. The exact equivalent is not a claim of a unique original algorithm.",
+      "related_section": "#difficult-readings",
+      "anchor": "rule-35"
     },
     {
       "number": 36,
@@ -604,7 +821,14 @@
       ],
       "printed_page": 64,
       "status": "approximate",
-      "rule": "Exact 124d/366 parts; rounded-third plus half-year step is one reconstruction. No inserted civil days."
+      "rule": "Exact 124d/366 parts; rounded-third plus half-year step is one reconstruction. No inserted civil days.",
+      "explanation": "R12/Y27 addresses the excess sidereal rotation over civil days. A simple third-per-day approximation requires an additional correction.",
+      "implementation": "Compute exact extra rotation 124d/366 angular parts within a 366-day year. Compare floor(d/3) or nearest-integer(d/3), each with floor(d/183) half-year steps.",
+      "example": "At d=122 exact = 124/3 parts; rounded-third-plus-step = 41. At d=366 exact and reconstructed total =124.",
+      "application": "Test sidereal versus civil-day descriptions and distinguish angular correction from inserted calendrical time.",
+      "qualification": "Neither integer rounding convention is proven as the unique historical algorithm; no civil day is inserted.",
+      "related_section": "#difficult-readings",
+      "anchor": "rule-36"
     },
     {
       "number": 37,
@@ -615,7 +839,14 @@
       ],
       "printed_page": 65,
       "status": "interpreted",
-      "rule": "900 schematic solar days, 915 civil days, 930 tithis per half-yuga; two extra lunations per yuga."
+      "rule": "900 schematic solar days, 915 civil days, 930 tithis per half-yuga; two extra lunations per yuga.",
+      "explanation": "The five-year system has 62 synodic months for 60 ordinary month positions. The verse explicitly locates two intercalary months at the middle and end.",
+      "implementation": "Use 31 lunations per half-yuga, including one extra. The chosen zero-based intercalary lunation indices are 30 and 61 modulo62; retain separate start, end and full-containment counts.",
+      "example": "First extra lunation begins at 27450/31 ≈885.484 days and ends at day 915. Second ends at day 1830.",
+      "application": "Count whole or overlapping additional months within a relative chronological interval using clearly defined endpoints.",
+      "qualification": "The intercalary positions follow the text broadly; month naming and exact scheduling are reconstruction choices.",
+      "related_section": "#deficit",
+      "anchor": "rule-37"
     },
     {
       "number": 38,
@@ -627,7 +858,14 @@
       ],
       "printed_page": 65,
       "status": "interpreted",
-      "rule": "Nominal deficit P/2 tithis; exact seasonal remainder (−15P) mod62. Not half-civil-day insertion."
+      "rule": "Nominal deficit P/2 tithis; exact seasonal remainder (−15P) mod62. Not half-civil-day insertion.",
+      "explanation": "Ṛtuśeṣa is the seasonal remainder: four ordinary parvans amount to 60 tithis, but the mean solar season is 62. The half-tithi accumulation is a commentarial interpretation.",
+      "implementation": "Track nominal raw accumulation P/2 and the completed four-parvan block deficit 2 floor(P/4) separately. Exact residual to the next seasonal boundary is (−15P) mod62.",
+      "example": "At P=93, raw accumulation=46½, completed-block deficit=46; seasonal remainder=31 tithis. At P=124 raw=62 and seasonal remainder=0.",
+      "application": "Investigate fractional calendar patterns while keeping seasonal deficit, intercalary months and actual elapsed days distinct.",
+      "qualification": "The Sanskrit says दिनभागानाम्, not an explicit अर्धतिथि compound; this rule does not insert half civil days.",
+      "related_section": "#philology",
+      "anchor": "rule-38"
     },
     {
       "number": 39,
@@ -639,7 +877,14 @@
       ],
       "printed_page": 66,
       "status": "textual",
-      "rule": "12+2x/61 muhūrtas; x elapsed from northward start or remaining to southward end."
+      "rule": "12+2x/61 muhūrtas; x elapsed from northward start or remaining to southward end.",
+      "explanation": "R22/Y40 computes the schematic duration of daylight for a particular parvan using the elapsed or remaining portion of the ayana.",
+      "implementation": "Let d be the exact parvan instant and x=min(d mod366,366−d mod366). Double x, divide by61, add12 muhūrtas; night is 30 minus daylight.",
+      "example": "P=93: d=1372½, x=91½, daylight=15 and night=15 muhūrtas.",
+      "application": "Translate day/night descriptions into the model’s seasonal time measure; compare fractional-day versus integer-day examples.",
+      "qualification": "This is a schematic daylight rule. The printed example and exact fractional calculation can use different rounding.",
+      "related_section": "#pdf-audit",
+      "anchor": "rule-39"
     },
     {
       "number": 40,
@@ -650,39 +895,118 @@
       ],
       "printed_page": 66,
       "status": "observation-dependent",
-      "rule": "Dark Caturdaśī with moonrise just after sunrise. Extra unreckoned day is commentary hypothesis, not a stated numerical instruction."
+      "rule": "Dark Caturdaśī with moonrise just after sunrise. Extra unreckoned day is commentary hypothesis, not a stated numerical instruction.",
+      "explanation": "R34 relates Upavasatha to Caturdaśī and the observed Moon entering daylight. The edition's note proposes a possible unreckoned day near the annual transition.",
+      "implementation": "Require an independently supplied tithi label and qualitative Moon-rise relation. Return eligible, ineligible or insufficient observation; use the separate clock mapping only for an explicitly selected correction experiment.",
+      "example": "Dark Caturdaśī (29) + observed just-after-sunrise relation → candidate under the adopted predicate. Missing rising observation → undetermined.",
+      "application": "Compare the textual ritual constraint with documented rising events and compare an optional reset against mean-period drift.",
+      "qualification": "No minute threshold is specified in the verse; no physical Moon-rise calculation or extra day is silently introduced.",
+      "related_section": "#observations",
+      "anchor": "rule-40"
     }
   ],
   "derived_tools": [
     {
       "title": "Sun–Moon phase transfer",
       "basis": "5,67,62 revolutions and 1830 days",
-      "rule": "E=(744/61)d mod360; T=(62/61)d."
+      "rule": "E=(744/61)d mod360; T=(62/61)d.",
+      "implementation": "Multiply elapsed d by 60/61 and 804/61 for epoch-relative Sun and Moon degrees; difference is 744d/61. Use signed elapsed days and modulo360.",
+      "example": "d=61: 62 tithis, Sun 60°, Moon 84° modulo360, elongation 24°.",
+      "application": "Transfer phase from a known anchor forward or backward; compare separately with a physical ephemeris.",
+      "anchor": "derived-rule-1"
     },
     {
       "title": "Exact sunrise anomaly counts",
       "basis": "Mean-motion model, not separate original verse rule",
-      "rule": "30 skipped tithis, zero repeated tithis and 21 repeated lunar sectors per yuga."
+      "rule": "30 skipped tithis, zero repeated tithis and 21 repeated lunar sectors per yuga.",
+      "implementation": "Compare integer tithi counts at adjacent civil-day boundaries; a jump of two skips one label. Compare lunar sector counts separately.",
+      "example": "Over 1830 reference sunrise intervals, 30 tithis are skipped, no tithis repeated, and 21 lunar nakṣatra repetitions occur.",
+      "application": "Test a narrative claim about repeated or omitted labels in the constant-rate model.",
+      "anchor": "derived-rule-2"
     },
     {
       "title": "Half-tithi versus half civil day",
       "basis": "Derived comparison",
-      "rule": "12 half-tithis=183/31 d; 12 half civil days=6 d."
+      "rule": "12 half-tithis=183/31 d; 12 half civil days=6 d.",
+      "implementation": "Convert 1/2 civil day and 61/124 day per half-tithi using exact fractions.",
+      "example": "12 half-tithis=183/31 days; 12 half-days=6 days; difference=3/31 day.",
+      "application": "Distinguish units before interpreting kṣapā and fractional-day statements.",
+      "anchor": "derived-rule-3"
     },
     {
       "title": "Four-yuga window",
       "basis": "Modern research extension",
-      "rule": "4×1830=7320 days; not an attested supercycle."
+      "rule": "4×1830=7320 days; not an attested supercycle.",
+      "implementation": "Repeat the 1830-day cycle four times, tracking absolute elapsed event indices and interval boundaries.",
+      "example": "20 schematic years, 7320 days, 248 lunations and 8 extra lunations.",
+      "application": "Investigate relative interval patterns; four yugas are a research window, not a textual supercycle.",
+      "anchor": "derived-rule-4"
     },
     {
       "title": "Observational day insertion",
       "basis": "Sastry p67 note4",
-      "rule": "1831 actual days with 1830 reckoned; separate correction lane."
+      "rule": "1831 actual days with 1830 reckoned; separate correction lane.",
+      "implementation": "Map elapsed 1831-day cycles to 1830 reckoned days; mark the extra day as unreckoned. Keep the original rates fixed.",
+      "example": "Actual day 1830 is unreckoned under the hypothesis; actual day 1831 maps to reckoned day 1830.",
+      "application": "Compare an optional observation-dependent correction; never silently change the original calendar.",
+      "anchor": "derived-rule-5"
     },
     {
       "title": "Mean-period drift",
       "basis": "Modern comparison only",
-      "rule": "Compare equal counts of periods; not an original Lagadha prescription."
+      "rule": "Compare equal counts of periods; not an original Lagadha prescription.",
+      "implementation": "Compare elapsed model days with modern mean duration for the same count of solar or lunar periods.",
+      "example": "Four yugas: tropical +15.1562 d, synodic −3.586072 d using the documented modern reference means.",
+      "application": "Quantify accumulation and choose external phase checks; not a prescription found in a Lagadha verse.",
+      "anchor": "derived-rule-6"
     }
-  ]
+  ],
+  "display": {
+    "title": "Rules Inventory",
+    "included_text_units": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "introductory_text_units": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "note": "Introduction and conclusion remain in the corpus and machine-readable crosswalk, but are not displayed as rules. Text 24 is an excluded interpolation, not an original rule."
+  }
 }

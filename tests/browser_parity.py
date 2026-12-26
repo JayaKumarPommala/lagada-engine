@@ -47,7 +47,7 @@ try:
         assert page.get_by_role('button',name='Collapse all',exact=True).count()==0
         page.get_by_role('button',name='Calendrical rules',exact=False).first.click()
         expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_be_hidden()
-        expect(page.locator('#atlas-nav a[data-section="rules"]')).to_be_visible()
+        expect(page.locator('#atlas-nav a[data-section="rule-inventory"]')).to_be_visible()
         assert page.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==1
         page.get_by_role('button',name='Start here',exact=False).first.click()
         expect(page.locator('#atlas-nav a[data-section="wheel"]')).to_be_visible()
@@ -151,8 +151,18 @@ try:
         navigate('source-library')
         assert page.locator('#reference-editions a').count()>=4
         navigate('rule-inventory')
-        assert page.locator('.inventory-table tbody tr').count()==40
+        assert page.locator('#rule-inventory article[data-rule-number]').count()==36
+        assert page.locator('#rule-inventory article.derived-guide').count()==6
+        assert page.locator('#rules-part-i').count()==0
+        assert page.locator('#atlas-nav a[data-section="rules"]').count()==0
         assert page.locator('#rule-inventory a[href="corpus.html#Y37"]').count()>=1
+        navigate('rule-appendix')
+        assert page.locator('#appendix-table tbody tr').count()==36
+        assert page.locator('#derived-appendix-table tbody tr').count()==6
+        page.locator('#appendix-table a[href="#rule-25"]').first.click()
+        expect(page.locator('#rule-inventory')).to_be_visible()
+        expect(page.locator('#rule-25')).to_be_visible()
+        assert page.locator('#rule-25 .worked-example').inner_text().find('P=93')>=0
         navigate('drift')
         assert page.locator('#drift-results tbody tr').count()==4
         assert page.locator('#drift-results tbody tr').first.locator('td').last.inner_text()=='15.156200'
