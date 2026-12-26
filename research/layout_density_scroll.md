@@ -1,0 +1,2 @@
+# Research card density and smooth scrolling
+Use the horizontal canvas on desktop: standard grids now use 3 equal columns, tablet uses 2, mobile uses 1. Wide panels retain full-row span. Source-library, overview cards and other research grids therefore wrap less and reduce vertical card height. Main research sections use light vertical scroll-snap proximity plus smooth scrolling; reduced-motion disables the animation and snapping. Browser test checks desktop card density, responsive single-column behavior and scroll behavior.
