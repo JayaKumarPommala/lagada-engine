@@ -64,6 +64,51 @@ try:
         assert page.locator('#difficult-readings .reading-masonry .floating-card').count()>=2
         assert page.locator('#exile .usecase-result').count()==1
         # Natural-height audit: no floating card may have a forced full-row height.
+        # Content-aware layout invariants: natural height, readable width, no artificial row stretching.
+        layout_targets=[
+            '#exile .floating-card',
+            '#completion .floating-card',
+            '#difficult-readings .floating-card',
+            '#javadi-visuva .floating-card',
+            '#drift .panel',
+            '#critical-apparatus .panel',
+            '#observations .panel'
+        ]
+        for width in (1440, 1180, 1024, 820, 560, 390):
+            page.set_viewport_size({'width':width,'height':900})
+            for selector in layout_targets:
+                els=page.locator(selector).all()
+                for el in els:
+                    box=el.bounding_box()
+                    assert box and box['width']>0 and box['height']>0,(selector,width,box)
+                    # No card may be narrower than 220px while two or more columns are active.
+                    if width>=820 and box['width']<220:
+                        raise AssertionError((selector,width,box))
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),width
+
+        # Masonry cards should not be artificially equalized by the first/second card.
+        page.set_viewport_size({'width':1440,'height':900})
+        for selector in ['#exile .floating-card','#completion .floating-card','#difficult-readings .floating-card','#javadi-visuva .floating-card']:
+            hs=[x.bounding_box()['height'] for x in page.locator(selector).all()]
+            if len(hs)>=3:
+                # Natural content height should be allowed to differ; reject a forced one-size row.
+                assert max(hs)-min(hs)>4, (selector,hs)
+
+        # Measure computed column width rather than relying only on media-query labels.
+        for width in (1440,1180,1024,820,560,390):
+            page.set_viewport_size({'width':width,'height':900})
+            cols=page.locator('#exile .masonry-grid').evaluate("e=>getComputedStyle(e).columnCount")
+            assert int(cols)==(3 if width>=1181 else 2 if width>=821 else 1),(width,cols)
+
+        # Special modules remain aligned pairs and are not converted to masonry.
+        page.set_viewport_size({'width':1440,'height':900})
+        page.goto('http://127.0.0.1:8765/docs/#wheel')
+        wv=page.locator('#wheel .module-visual').bounding_box(); wd=page.locator('#wheel .module-data').bounding_box()
+        assert abs(wv['x']-wd['x'])>200,(wv,wd)
+        page.goto('http://127.0.0.1:8765/docs/#kalacakra')
+        kv=page.locator('#kalacakra .module-visual').bounding_box(); kd=page.locator('#kalacakra .module-data').bounding_box()
+        assert abs(kv['x']-kd['x'])>200,(kv,kd)
+
         for selector in ['#exile .floating-card','#completion .floating-card','#difficult-readings .floating-card','#javadi-visuva .floating-card']:
             for el in page.locator(selector).all():
                 assert el.evaluate("e=>getComputedStyle(e).height") not in ('100%','auto') or el.bounding_box()['height']>0
