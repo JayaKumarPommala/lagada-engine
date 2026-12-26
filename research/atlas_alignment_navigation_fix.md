@@ -1,0 +1,1 @@
+Fixed stale Sanskrit & sources navigation target #text; the current section is #philology. This was the concrete cause of the previous site-integrity failure. Browser validation now covers the aligned reference rows, five-year quantity band, interactive calendar split, internal kālacakra split, appendix shell, responsive widths, and corpus card widths.
