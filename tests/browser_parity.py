@@ -31,6 +31,13 @@ try:
         page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('main > section:visible').count()==1
         assert page.locator('#overview').is_visible()
+        assert page.locator('.research-card').count()==10
+        assert page.locator('.research-card').first.locator('.research-icon svg').count()==1
+        assert page.locator('.research-card').first.locator('.research-metric').inner_text()!=''
+        page.set_viewport_size({'width':1440,'height':900})
+        assert page.evaluate("getComputedStyle(document.querySelector('.research-grid')).gridTemplateColumns.split(' ').length>=4")
+        page.set_viewport_size({'width':390,'height':844})
+        assert page.evaluate("getComputedStyle(document.querySelector('.research-grid')).gridTemplateColumns.split(' ').length===1")
         assert page.locator('#atlas-nav .group-toggle[aria-expanded="true"]').count()==0
         def navigate(section):
             link=page.locator(f'#atlas-nav a[data-section="{section}"]')

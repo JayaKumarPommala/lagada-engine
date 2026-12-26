@@ -1,0 +1,2 @@
+# Rich research card redesign
+The Overview “Explore the research” area now uses compact semantic cards with category kicker, icon, description, research metric, module label and directional action. Desktop uses five columns at wide widths, four below 1380, three on tablet, two on small screens and one on phones. Hover/focus treatment is subtle and accessible; reduced-motion disables card animation. No images or external UI dependencies are required.
