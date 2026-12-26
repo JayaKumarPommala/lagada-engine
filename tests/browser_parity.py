@@ -45,6 +45,16 @@ try:
         for v in page.locator('.verse-columns').all():
             assert v.bounding_box()['width']>300
 
+        expect(page.locator('#core .quantity-group')).to_be_visible()
+        assert page.locator('#core .quantity-group > .metric').count()==4
+        assert page.locator('#wheel .split-module').count()==1
+        assert page.locator('#kalacakra .split-module').count()==1
+        expect(page.locator('#rule-appendix .appendix-shell')).to_be_visible()
+        assert page.locator('#rule-appendix #appendix-table').count()==1
+        assert page.locator('#source-library .reference-grid > .panel').count()==4
+        for width in (1440,1024,390):
+            page.set_viewport_size({'width':width,'height':900})
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),width
         assert page.locator('.research-card').count()==10
         assert page.locator('.research-card').first.locator('.research-icon svg').count()==1
         assert page.locator('.research-card').first.locator('.research-metric').inner_text()!=''
