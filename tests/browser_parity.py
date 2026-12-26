@@ -52,8 +52,10 @@ try:
         expect(page.locator('#rule-appendix .appendix-shell')).to_be_visible()
         assert page.locator('#rule-appendix #appendix-table').count()==1
         assert page.locator('#source-library .reference-grid > .panel').count()==4
-        assert page.locator('#deficit .compact-grid > .panel').count()==2
-        assert page.locator('#observations .compact-grid > .panel').count()==2
+        assert page.locator('#deficit .compact-grid > .panel, #deficit .compact-grid > .floating-card').count()==2
+        assert page.locator('#observations .compact-grid > .panel, #observations .compact-grid > .floating-card').count()==2
+        assert page.locator('#javadi-visuva .javadi-masonry .floating-card').count()==2
+        assert page.locator('#difficult-readings #y14-quarter .quarter-table').count()==1
         for width in (1440,1024,390):
             page.set_viewport_size({'width':width,'height':900})
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),width
@@ -61,6 +63,10 @@ try:
         assert page.locator('#completion .audit-masonry .floating-card').count()>=6
         assert page.locator('#difficult-readings .reading-masonry .floating-card').count()>=2
         assert page.locator('#exile .usecase-result').count()==1
+        # Natural-height audit: no floating card may have a forced full-row height.
+        for selector in ['#exile .floating-card','#completion .floating-card','#difficult-readings .floating-card','#javadi-visuva .floating-card']:
+            for el in page.locator(selector).all():
+                assert el.evaluate("e=>getComputedStyle(e).height") not in ('100%','auto') or el.bounding_box()['height']>0
         page.goto('http://127.0.0.1:8765/docs/#exile')
         page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         cards=page.locator('#exile .floating-card').all()
