@@ -199,8 +199,8 @@ try:
         pattern_nav=page.locator('#atlas-nav [data-nav-group="Patterns"]')
         assert pattern_nav.locator('a[data-section] .nav-en').all_text_contents()==pattern_categories
         assert pattern_nav.locator('a').filter(has_text='Numerical architecture').count()==0
-        assert pattern_nav.locator('a[data-section] .nav-sa[lang="sa-Deva"]').count()==8
-        assert pattern_nav.locator('a[data-section] .nav-sa').all_text_contents()==["अङ्कगणितम्","शेषगणितम्","द्वयाधारगणना","मानपद्धतिः","कालसम्बन्धाः","सममितिः","पाठसम्बन्धाः","दोषपरीक्षणम्"]
+        assert page.locator('#atlas-nav .nav-sa').count()==0
+        assert not any(any('\u0900' <= ch <= '\u097f' for ch in label) for label in page.locator('#atlas-nav .nav-en').all_text_contents())
         # Build must use a content-versioned entry URL (also for local in-memory mode).
         import hashlib
         from pathlib import Path
