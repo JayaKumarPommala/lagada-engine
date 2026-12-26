@@ -31,6 +31,20 @@ try:
         page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('main > section:visible').count()==1
         assert page.locator('#overview').is_visible()
+        page.wait_for_function("document.documentElement.dataset.cardLayoutReady==='true'")
+        for sec in ['kalacakra','exile','drift','difficult-readings','critical-apparatus','observations','world-use-cases','source-library','rule-appendix']:
+            el=page.locator(f'#{sec}')
+            if el.count():
+                grids=el.locator(':scope > .card-grid').count()
+                panels=el.locator(':scope > .card-grid > .panel').count()
+                if grids:
+                    assert panels>=2,(sec,panels)
+        page.goto('http://127.0.0.1:8765/docs/corpus.html')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+        assert page.locator('.verse-columns').count()==81
+        for v in page.locator('.verse-columns').all():
+            assert v.bounding_box()['width']>300
+
         assert page.locator('.research-card').count()==10
         assert page.locator('.research-card').first.locator('.research-icon svg').count()==1
         assert page.locator('.research-card').first.locator('.research-metric').inner_text()!=''
