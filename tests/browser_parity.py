@@ -211,8 +211,18 @@ try:
             sid='patterns-'+category.lower()
             navigate(sid)
             expect(page.locator('#'+sid)).to_be_visible()
-            assert page.locator('#'+sid+' tr[data-pattern-id]').count()>0
-        assert page.locator('tr[data-pattern-id]').count()==42
+            assert page.locator('#'+sid+' article[data-pattern-id]').count()>0
+            for width in (1440,820,390):
+                page.set_viewport_size({'width':width,'height':900})
+                open_section(page,sid)
+                for formula in page.locator('#'+sid+' .pattern-equation math').all():
+                    z=formula.evaluate("""m=>{const r=m.getBoundingClientRect(),p=m.parentElement.getBoundingClientRect();return {w:r.width,h:r.height,available:p.width,scroll:m.parentElement.scrollWidth,client:m.parentElement.clientWidth}}""")
+                    assert z['w']>0 and 0<z['h']<160,(sid,width,z)
+                    assert z['w']<=z['available']+2 or z['scroll']>z['client'],(sid,width,z)
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(sid,width)
+            page.set_viewport_size({'width':1440,'height':900})
+
+        assert page.locator('article[data-pattern-id]').count()==42
         open_section(page,'patterns-arithmetic','patterns')
 
         open_section(page,'wheel')

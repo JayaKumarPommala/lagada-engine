@@ -9,7 +9,7 @@ class Rows(HTMLParser):
         super().__init__(); self.records=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
-        if tag=='tr' and 'data-pattern-id' in a:self.records.append(a['data-pattern-id'])
+        if tag=='article' and 'data-pattern-id' in a:self.records.append(a['data-pattern-id'])
 class PatternRegistryTests(unittest.TestCase):
     def test_registry(self):
         x=json.loads((ROOT/'docs/data/pattern_registry.json').read_text())
