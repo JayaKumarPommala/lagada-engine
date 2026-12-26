@@ -51,16 +51,34 @@ try:
         page.wait_for_function("document.documentElement.dataset.cardLayoutReady==='true'")
         expect(page.locator('#overview')).to_be_visible()
 
+        page.goto('http://127.0.0.1:8765/docs/#core')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         expect(page.locator('#core .quantity-group')).to_be_visible()
         assert page.locator('#core .quantity-group > .metric').count()==4
+        page.goto('http://127.0.0.1:8765/docs/#wheel')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('#wheel .split-module').count()==1
+        page.goto('http://127.0.0.1:8765/docs/#kalacakra')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('#kalacakra .split-module').count()==1
+        page.goto('http://127.0.0.1:8765/docs/#rule-appendix')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         expect(page.locator('#rule-appendix .appendix-shell')).to_be_visible()
         assert page.locator('#rule-appendix #appendix-table').count()==1
+        page.goto('http://127.0.0.1:8765/docs/#source-library')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('#source-library .reference-grid > .panel').count()==4
+        page.goto('http://127.0.0.1:8765/docs/#deficit')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('#deficit .compact-grid > .panel, #deficit .compact-grid > .floating-card').count()==2
+        page.goto('http://127.0.0.1:8765/docs/#observations')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('#observations .compact-grid > .panel, #observations .compact-grid > .floating-card').count()==2
+        page.goto('http://127.0.0.1:8765/docs/#javadi-visuva')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('#javadi-visuva .javadi-masonry .floating-card').count()==2
+        page.goto('http://127.0.0.1:8765/docs/#difficult-readings')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         assert page.locator('#difficult-readings #y14-quarter .quarter-table').count()==1
         for width in (1440,1024,390):
             page.set_viewport_size({'width':width,'height':900})

@@ -1,0 +1,1 @@
+Second browser-test sequencing correction: each atlas-specific assertion now navigates explicitly to its section hash before asserting visibility. The previous failure queried #core while #overview was still active; the app correctly hides inactive sections.
