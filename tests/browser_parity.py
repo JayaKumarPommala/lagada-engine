@@ -196,6 +196,17 @@ try:
         navigate('patterns-arithmetic')
         expect(page.locator('#atlas-nav [data-nav-group="Patterns"]')).to_be_visible()
         pattern_categories=["Arithmetic","Modular","Binary","Metrology","Temporal","Symmetry","Textual","Diagnostics"]
+        pattern_nav=page.locator('#atlas-nav [data-nav-group="Patterns"]')
+        assert pattern_nav.locator('a[data-section]').all_text_contents()==pattern_categories
+        assert pattern_nav.locator('a').filter(has_text='Numerical architecture').count()==0
+        # Build must use a content-versioned entry URL (also for local in-memory mode).
+        import hashlib
+        from pathlib import Path
+        built_docs=Path(__file__).resolve().parents[1]/'public'/'docs'
+        for filename,entry in (('index.html','atlas.js'),('corpus.html','corpus.js')):
+            version=hashlib.sha256((built_docs/'ui'/entry).read_bytes()).hexdigest()[:20]
+            assert f'./ui/{entry}?v={version}' in (built_docs/filename).read_text(encoding='utf-8')
+
         for category in pattern_categories:
             sid='patterns-'+category.lower()
             navigate(sid)

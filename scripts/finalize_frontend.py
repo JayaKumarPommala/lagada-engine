@@ -13,7 +13,10 @@ def main():
         text=target.read_text(encoding='utf-8')
         marker='<!-- Vite UI entry is injected into the staged Pages build. -->'
         assert text.count(marker)==1,name
-        target.write_text(text.replace(marker,f'<script type="module" src="./ui/{entry}"></script>'),encoding='utf-8')
+        # A stable entry filename is needed by local tools, but its URL must change
+        # whenever its bytes change so an old cached menu cannot override fresh HTML.
+        version=hashlib.sha256((docs/'ui'/entry).read_bytes()).hexdigest()[:20]
+        target.write_text(text.replace(marker,f'<script type="module" src="./ui/{entry}?v={version}"></script>'),encoding='utf-8')
     manifest={str(p.relative_to(public)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(public.rglob('*')) if p.is_file() and p.name!='manifest.json'}
     (public/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
     emit(log,logging.INFO,'frontend.bundled',files=len(manifest),entries=2)
