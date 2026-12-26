@@ -1,0 +1,1 @@
+Browser test fix: the natural-height loop previously measured cards from multiple atlas sections while only the last section was active. Hidden sections return bounding_box=None. The loop now maps each selector to its section route and navigates there before measuring. This is a harness correction, not a layout change.

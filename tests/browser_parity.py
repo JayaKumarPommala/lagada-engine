@@ -98,17 +98,30 @@ try:
             '#critical-apparatus .panel',
             '#observations .panel'
         ]
+        target_routes={
+            '#exile':'#exile',
+            '#completion':'#completion',
+            '#difficult-readings':'#difficult-readings',
+            '#javadi-visuva':'#javadi-visuva',
+            '#drift':'#drift',
+            '#critical-apparatus':'#critical-apparatus',
+            '#observations':'#observations'
+        }
         for width in (1440, 1180, 1024, 820, 560, 390):
             page.set_viewport_size({'width':width,'height':900})
             for selector in layout_targets:
+                route=target_routes[selector.split(' ')[0]]
+                page.goto('http://127.0.0.1:8765/docs/'+route)
+                page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+                page.wait_for_function("document.documentElement.dataset.cardLayoutReady==='true'")
                 els=page.locator(selector).all()
+                assert els,(selector,width,'no elements')
                 for el in els:
                     box=el.bounding_box()
                     assert box and box['width']>0 and box['height']>0,(selector,width,box)
-                    # No card may be narrower than 220px while two or more columns are active.
                     if width>=820 and box['width']<220:
                         raise AssertionError((selector,width,box))
-            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),width
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),(selector,width)
 
         # Masonry cards should not be artificially equalized by the first/second card.
         page.set_viewport_size({'width':1440,'height':900})
