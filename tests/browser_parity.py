@@ -110,6 +110,38 @@ try:
             assert a==e,(d,a,e)
         assert len(actual)==len(expected)
         emit(log,logging.INFO,'browser.calendar_parity.passed',states=len(actual),fields_per_state=13)
+        # Full atlas alignment sweep: open every major section at desktop, tablet and mobile widths.
+        alignment_sections=['overview','pdf-audit','extended','core','wheel','deficit','exile','drift','files','audit','kalacakra','javadi-visuva','completion','philology','corpus','difficult-readings','review-41','critical-apparatus','observations','world-use-cases','diagnostics','source-library','rule-inventory','rule-appendix']
+        for width in (1440,1024,390):
+            page.set_viewport_size({'width':width,'height':900})
+            for sid in alignment_sections:
+                page.goto(f'http://127.0.0.1:8765/docs/#{sid}')
+                page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+                sec=page.locator(f'#{sid}')
+                expect(sec).to_be_visible()
+                sb=sec.bounding_box(); mb=page.locator('#atlas-main').bounding_box()
+                assert sb and mb
+                assert sb['x'] >= mb['x']-1 and sb['x']+sb['width'] <= mb['x']+mb['width']+1,(sid,width,sb,mb)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth + 1'),(sid,width)
+        page.set_viewport_size({'width':1440,'height':900})
+        page.goto('http://127.0.0.1:8765/docs/#core')
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
+        qmetrics=page.locator('#core .quantity-group > .metric').all()
+        assert len(qmetrics)==4
+        qy=[m.bounding_box()['y'] for m in qmetrics]; assert max(qy)-min(qy)<2,qy
+        page.goto('http://127.0.0.1:8765/docs/#wheel')
+        wv=page.locator('#wheel .module-visual').bounding_box();wd=page.locator('#wheel .module-data').bounding_box()
+        assert abs(wv['y']-wd['y'])<8,(wv,wd)
+        page.goto('http://127.0.0.1:8765/docs/#kalacakra')
+        kv=page.locator('#kalacakra .module-visual').bounding_box();kd=page.locator('#kalacakra .module-data').bounding_box()
+        assert abs(kv['y']-kd['y'])<8,(kv,kd)
+        page.goto('http://127.0.0.1:8765/docs/#source-library')
+        refs=page.locator('#source-library .reference-grid > .panel').all(); assert len(refs)==4
+        rb=[x.bounding_box() for x in refs]; assert max(x['x'] for x in rb)-min(x['x'] for x in rb)<2
+        page.goto('http://127.0.0.1:8765/docs/#rule-appendix')
+        ap=page.locator('#rule-appendix .appendix-shell').bounding_box();mb=page.locator('#atlas-main').bounding_box()
+        assert abs(ap['x']-mb['x'])<2 and abs(ap['width']-mb['width'])<2,(ap,mb)
+
         old=page.locator('#state').inner_text()
         page.locator('#day').fill('')
         assert page.locator('#day-validation').inner_text()
