@@ -168,6 +168,33 @@ try:
         assert page.locator('#rule-25 .math-formula mo').all_text_contents().count('⌊')==1
         assert page.locator('#atlas-nav [data-nav-group="Calendrical rules"]').count()==0
         assert page.locator('#atlas-nav [data-nav-group="Rules Inventory"]').count()==1
+        assert page.locator('#atlas-nav a').filter(has_text='All rules').count()==0
+        assert page.locator('#atlas-nav [data-nav-group="Rules Inventory"] .sub-toggle').count()==0
+        # Render geometry, not only markup: catch full-width fractions and vertically stacked tokens.
+        def check_math(p):
+            p.goto('http://127.0.0.1:8765/docs/#rule-05')
+            expect(p.locator('#rule-05')).to_be_visible()
+            for width in (1440,390):
+                p.set_viewport_size({'width':width,'height':900})
+                geometry=p.locator('#rule-05 .math-formula math').evaluate("""m=>{let r=x=>{const b=x.getBoundingClientRect();return {x:b.x,y:b.y,w:b.width,h:b.height}};const f=m.querySelector('mfrac');return {math:r(m),tokens:[...m.children].map(r),fraction:r(f),numerator:r(f.firstElementChild),denominator:r(f.lastElementChild),line:r(m.parentElement)}}""")
+                z=geometry
+                assert z['fraction']['w']<z['math']['w']*.4,z
+                assert z['numerator']['y']<z['denominator']['y'],z
+                assert z['tokens'][0]['x']<z['tokens'][1]['x']<z['tokens'][2]['x']<z['tokens'][4]['x'],z
+                assert z['math']['h']<110,z
+                assert p.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width
+            p.set_viewport_size({'width':1440,'height':900})
+            p.goto('http://127.0.0.1:8765/docs/#rule-06')
+            expect(p.locator('#rule-06')).to_be_visible()
+            for m in p.locator('#rule-06 .math-formula math').all():
+                z=m.evaluate("m=>[...m.children].map(e=>{let b=e.getBoundingClientRect();return [b.x,b.y,b.width,b.height]})")
+                assert all(z[i][0]<z[i+1][0] for i in range(len(z)-1)),z
+            p.goto('http://127.0.0.1:8765/docs/#rule-25')
+            expect(p.locator('#rule-25')).to_be_visible()
+            z=p.locator('#rule-25 .math-formula math').last.evaluate("m=>{const r=e=>e.getBoundingClientRect();return [r(m).width,r(m.querySelector('mfrac')).width,r(m).height]}")
+            assert z[1]<z[0]*.5 and z[2]<110,z
+        check_math(page)
+        page.wait_for_function("document.documentElement.dataset.reactReady==='true'")
         navigate('drift')
         assert page.locator('#drift-results tbody tr').count()==4
         assert page.locator('#drift-results tbody tr').first.locator('td').last.inner_text()=='15.156200'
@@ -237,6 +264,7 @@ try:
         fallback.locator('#atlas-nav a[data-section="core"]').click()
         expect(fallback.locator('#core')).to_be_visible()
         expect(fallback.locator('#atlas-nav')).to_be_hidden()
+        check_math(fallback)
         fallback.close()
         emit(log,logging.INFO,'browser.navigation_fallback.passed')
         assert not errors,errors

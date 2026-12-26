@@ -14,3 +14,6 @@ class EquationDisplayTests(unittest.TestCase):
         self.assertIn('<mfrac><mi>B</mi><mn>60</mn></mfrac>',h)
         self.assertIn('<mo>⌊</mo>',h)
         self.assertNotIn('data-nav-group="Calendrical rules"',h)
+        self.assertNotIn('>All rules</a>',h)
+        self.assertIn('class="equation-line"><math',h)
+        self.assertNotIn('.worked-example math{display:block',h)
