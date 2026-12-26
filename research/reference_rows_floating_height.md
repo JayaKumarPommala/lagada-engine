@@ -1,0 +1,1 @@
+Reference-library rows now use a flex column with content-driven height. Each of the four horizontal sections is a floating card whose height is determined only by its content; no grid row stretching, fixed height, min-height or equal-height behavior remains. Width stays full, with responsive one-column internals on mobile.
