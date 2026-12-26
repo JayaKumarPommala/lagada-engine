@@ -164,6 +164,19 @@ try:
         assert len(actual)==len(expected)
         emit(log,logging.INFO,'browser.calendar_parity.passed',states=len(actual),fields_per_state=13)
         layout_sweep(page,log)
+        open_section(page,'deficit','correction-patterns')
+        for y in (0,1,2,3,4,5,13,18,1000):
+            page.locator('#correction-years').fill(str(y))
+            c=12*y;m,r=divmod(c,30);h=2*r
+            for key,value in [('omissions',6*y),('surplus',c),('months',m),('halves',h),('remainder',r),('binary',format(h,'06b'))]:
+                assert page.locator('#correction-'+key).inner_text()==str(value),(y,key)
+            from fractions import Fraction
+            assert page.locator('#correction-duration').inner_text()==str(Fraction(r*61,62)),y
+        page.locator('#correction-years').fill('-1')
+        assert page.locator('#correction-error').inner_text()
+        assert page.locator('#correction-surplus').inner_text()=='12000'
+        page.locator('#correction-years').fill('13')
+        assert not page.locator('#correction-error').inner_text()
         open_section(page,'wheel')
         print("old=page.locator('#state').inner_text()",flush=True)
         old=page.locator('#state').inner_text()
