@@ -2,7 +2,7 @@
   "schema_version": 1,
   "scope": "Classical muhūrta supplement to the 42-entry Lagadha/epic registry; source-specific research, not active engine rules",
   "provenance": "User-supplied LMVM ISA Audit transcript, including audit of a26efe3; 28 December 2026",
-  "verification": "Arithmetic identities checked against supplied tables; digital primary-text witnesses not independently collated; no engine regression run.",
+  "verification": "Dagdha and Vāravelā identities checked against supplied tables; corrected Vārapravṛtti algebra and benchmark checked with exact integer/rational relationships. Digital primary-text witnesses not independently collated; no engine regression run.",
   "records": [
     {
       "id": "CM01",
@@ -83,15 +83,57 @@
       "sources": [
         "Muhūrtadīpaka 1.7 and commentary"
       ],
-      "formula": "V=N/2+D+14.25; D+N=60; V-60=D/2-15.75; displacement_minutes=30*h-378",
-      "domain": "D,N in ghaṭikās; h daylight hours",
+      "formula": "Uniform: V=N/2+D+14.25 ghaṭikās; D+N=60; V-60=D/2-15.75. Scaled hypothesis: S=D+N=r1-r0; b1=r0+D+N/2+19*S/80; b1-r1=19*S/80-N/2=(D-N)/4-S/80=D/2-21*S/80",
+      "domain": "Uniform D,N in ghaṭikās; scaled D,N,S in same rational time units; r0<s0<r1",
       "context_policies": [
-        "enclosing_sunrise",
+        "enclosing_sunrise_sunday_zero",
         "dipaka_vara_pravritti_1_7"
       ],
       "status": "provisional_interpretation",
-      "limitations": "Operational time origin and printed collation pending; not active weekday policy.",
-      "anchor": "model-dipaka"
+      "limitations": "Scaled ghaṭikā policy and fixed-clock alternative are research hypotheses, not activated rules; operational time origin and printed collation pending. Incorrect (D-N)/2-S/80 simplification and -18 min nonuniform benchmark superseded.",
+      "anchor": "model-dipaka",
+      "conditional_invariant": "b1=r1 iff D/S=21/40 iff D:N=21:19",
+      "benchmarks": [
+        {
+          "span_hours": 24,
+          "daylight_hours": 10,
+          "offset_minutes": -78
+        },
+        {
+          "span_hours": 24,
+          "daylight_hours": 12,
+          "offset_minutes": -18
+        },
+        {
+          "span_hours": 24,
+          "daylight_hours": "63/5",
+          "offset_minutes": 0
+        },
+        {
+          "span_hours": 24,
+          "daylight_hours": 14,
+          "offset_minutes": 42
+        },
+        {
+          "span_hours": 25,
+          "daylight_hours": 11,
+          "offset_minutes": "-255/4",
+          "b1_days_from_r0": "383/384",
+          "offset_days": "-17/384"
+        }
+      ],
+      "fixed_clock_alternative": {
+        "formula": "b1-r1=19/80 uniform day-N/2",
+        "status": "separate unverified interpretation"
+      },
+      "adapter_requirements": [
+        "Validate strict sunrise/sunset ordering and maximum span for both adjacent cycles",
+        "Require b0<b1",
+        "Half-open ownership [b0,b1)",
+        "Resolve adjacent weekday when observations suffice; otherwise unavailable",
+        "Preserve weekday policy, span limit and calendar convention in context identity",
+        "Do not shift physical daylight/nighttime partitions with weekday identity"
+      ]
     },
     {
       "id": "CM04",
@@ -116,7 +158,10 @@
       ],
       "status": "reported_source_confirmed",
       "limitations": "Implementation candidate; slot boundary semantics pending.",
-      "anchor": "model-dipaka"
+      "anchor": "model-dipaka",
+      "derived_formula": "1+((3*W+3) mod 8)",
+      "derived_invariant": "gcd(3,8)=1; W=0..6 occupies slots 2..8; hypothetical W=7 produces slot 1, not an eighth weekday",
+      "verification": "All seven source entries reproduced by affine modulo-8 compression; source array remains canonical"
     },
     {
       "id": "CM05",
@@ -132,7 +177,8 @@
       "domain": "W=0..6 Sunday first; one-based muhūrta",
       "status": "derived_identity_verified",
       "limitations": "Implementation candidate only.",
-      "anchor": "model-dipaka"
+      "anchor": "model-dipaka",
+      "derived_invariant": "K_day(W)-K_night(W)=1; combined numeric slots partition 1..14 into even and odd classes"
     },
     {
       "id": "CM06",
@@ -148,7 +194,8 @@
       "domain": "W=0..6 Sunday first; one-based muhūrta",
       "status": "derived_identity_verified",
       "limitations": "Implementation candidate only.",
-      "anchor": "model-dipaka"
+      "anchor": "model-dipaka",
+      "derived_invariant": "K_day(W)-K_night(W)=1; combined numeric slots partition 1..14 into even and odd classes"
     },
     {
       "id": "CM07",
